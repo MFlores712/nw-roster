@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-28T23:25:13Z",
+  "updated_at": "2026-11-28T23:30:13Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -215,6 +215,17 @@
       "last_seen": "2025-06-11"
     },
     {
+      "profile_id": 1485562,
+      "tag": "MrOsoVC8",
+      "clan": "VENÓN",
+      "cur_1v1": 2289,
+      "max_1v1": 2394,
+      "cur_tg": 1851,
+      "max_tg": 2099,
+      "last_1v1": "2026-11-28",
+      "last_tg": "2026-11-22"
+    },
+    {
       "profile_id": 13138746,
       "tag": "FraKTal_Black",
       "clan": "hK",
@@ -224,22 +235,6 @@
       "max_tg": 2010,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-11-28"
-    },
-    {
-      "profile_id": 1485562,
-      "tag": "MrOsoVC8",
-      "clan": "VENÓN",
-      "cur_1v1": 2272,
-      "max_1v1": 2394,
-      "cur_tg": 1851,
-      "max_tg": 2099,
-      "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-22",
-      "live": {
-        "match": 524299834,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 3816609,
@@ -585,7 +580,12 @@
       "cur_tg": 1571,
       "max_tg": 1588,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-28"
+      "last_tg": "2026-11-28",
+      "live": {
+        "match": 524304679,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13241217,
