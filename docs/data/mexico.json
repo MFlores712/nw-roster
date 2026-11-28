@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-28T21:10:12Z",
+  "updated_at": "2026-11-28T21:15:12Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -342,7 +342,13 @@
       "cur_tg": 1865,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-11-28"
+      "last_tg": "2026-11-28",
+      "live": {
+        "match": 524278286,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "Zoschenko17"
+      }
     },
     {
       "profile_id": 1947348,
