@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-11-28T23:20:10Z",
+  "updated_at": "2026-11-28T23:25:13Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -104,17 +104,12 @@
     {
       "profile_id": 3244108,
       "tag": "Legendario",
-      "cur_1v1": 2104,
+      "cur_1v1": 2118,
       "max_1v1": 2174,
       "cur_tg": 1616,
       "max_tg": 1834,
-      "last_1v1": "2026-11-26",
-      "last_tg": "2026-11-22",
-      "live": {
-        "match": 524299928,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-11-28",
+      "last_tg": "2026-11-22"
     },
     {
       "profile_id": 12167914,
@@ -161,7 +156,13 @@
       "cur_tg": 1815,
       "max_tg": 1843,
       "last_tg": "2026-11-27",
-      "last_1v1": "2026-11-28"
+      "last_1v1": "2026-11-28",
+      "live": {
+        "match": 524303588,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "CTM | Lelouch ELO bajito"
+      }
     },
     {
       "profile_id": 633255,
@@ -218,7 +219,12 @@
       "cur_tg": 1438,
       "max_tg": 1581,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-19"
+      "last_tg": "2026-11-19",
+      "live": {
+        "match": 524303563,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1865687,
