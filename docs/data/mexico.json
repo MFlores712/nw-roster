@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-28T22:45:14Z",
+  "updated_at": "2026-11-28T22:55:09Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -513,22 +513,6 @@
       "last_1v1": "2026-10-13"
     },
     {
-      "profile_id": 4764520,
-      "tag": "BooMBastic_",
-      "clan": "KH",
-      "cur_1v1": 1941,
-      "max_1v1": 2060,
-      "cur_tg": 1667,
-      "max_tg": 1813,
-      "last_tg": "2026-11-27",
-      "last_1v1": "2026-11-28",
-      "live": {
-        "match": 524296218,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
       "cur_1v1": 1940,
@@ -537,6 +521,17 @@
       "max_tg": 1755,
       "last_1v1": "2026-09-16",
       "last_tg": "2026-09-16"
+    },
+    {
+      "profile_id": 4764520,
+      "tag": "BooMBastic_",
+      "clan": "KH",
+      "cur_1v1": 1932,
+      "max_1v1": 2060,
+      "cur_tg": 1667,
+      "max_tg": 1813,
+      "last_tg": "2026-11-27",
+      "last_1v1": "2026-11-28"
     },
     {
       "profile_id": 2969449,
