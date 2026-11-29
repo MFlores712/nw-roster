@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-11-29T17:25:10Z",
+  "updated_at": "2026-11-29T17:30:13Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -131,7 +131,12 @@
       "cur_tg": 1485,
       "max_tg": 1719,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-28"
+      "last_tg": "2026-11-28",
+      "live": {
+        "match": 524476016,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2366434,
