@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-29T23:15:12Z",
+  "updated_at": "2026-11-29T23:25:10Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -314,17 +314,12 @@
     {
       "profile_id": 5803221,
       "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2146,
+      "cur_1v1": 2132,
       "max_1v1": 2255,
       "cur_tg": 1618,
       "max_tg": 1654,
       "last_tg": "2026-11-22",
-      "last_1v1": "2026-11-29",
-      "live": {
-        "match": 524546026,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-11-29"
     },
     {
       "profile_id": 917863,
@@ -360,6 +355,17 @@
       "last_tg": "2026-11-29"
     },
     {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2102,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-11-29",
+      "last_tg": "2026-11-24"
+    },
+    {
       "profile_id": 1947348,
       "tag": "themariach1",
       "clan": "nW",
@@ -369,22 +375,6 @@
       "max_tg": 2034,
       "last_1v1": "2026-07-08",
       "last_tg": "2026-11-22"
-    },
-    {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2090,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 524541244,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13215279,
@@ -595,17 +585,12 @@
     {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 1836,
+      "cur_1v1": 1845,
       "max_1v1": 2003,
       "cur_tg": 1571,
       "max_tg": 1588,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-28",
-      "live": {
-        "match": 524546293,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-28"
     },
     {
       "profile_id": 13241217,
