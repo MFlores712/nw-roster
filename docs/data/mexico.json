@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-29T21:30:14Z",
+  "updated_at": "2026-11-29T21:35:10Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -167,13 +167,7 @@
       "cur_tg": 1845,
       "max_tg": 1907,
       "last_1v1": "2026-11-11",
-      "last_tg": "2026-10-14",
-      "live": {
-        "match": 524521471,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "Volg"
-      }
+      "last_tg": "2026-10-14"
     },
     {
       "profile_id": 312774,
@@ -229,7 +223,12 @@
       "cur_tg": 1851,
       "max_tg": 2099,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-22"
+      "last_tg": "2026-11-22",
+      "live": {
+        "match": 524527202,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13138746,
@@ -353,13 +352,7 @@
       "cur_tg": 1900,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524525381,
-        "game": "Unranked",
-        "format": "2v2",
-        "account": "SynfonY__"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 1947348,
@@ -632,7 +625,12 @@
       "cur_tg": 1571,
       "max_tg": 1588,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-28"
+      "last_tg": "2026-11-28",
+      "live": {
+        "match": 524527087,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     }
   ],
   "show_top": 45,
