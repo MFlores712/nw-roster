@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-11-29T14:40:11Z",
+  "updated_at": "2026-11-29T15:00:18Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -70,21 +70,6 @@
       "last_tg": "2026-11-19"
     },
     {
-      "profile_id": 2955183,
-      "tag": "JOLIAT",
-      "cur_1v1": 2078,
-      "max_1v1": 2095,
-      "cur_tg": 1544,
-      "max_tg": 1710,
-      "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524442147,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1743420,
       "tag": "OliverAtom",
       "clan": "NuMa",
@@ -94,6 +79,16 @@
       "max_tg": 1772,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-11-24"
+    },
+    {
+      "profile_id": 2955183,
+      "tag": "JOLIAT",
+      "cur_1v1": 2061,
+      "max_1v1": 2095,
+      "cur_tg": 1544,
+      "max_tg": 1710,
+      "last_1v1": "2026-11-29",
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 5368998,
