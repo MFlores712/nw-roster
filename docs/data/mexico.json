@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-29T03:55:16Z",
+  "updated_at": "2026-11-29T04:05:09Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -223,7 +223,12 @@
       "cur_tg": 1895,
       "max_tg": 2010,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-28"
+      "last_tg": "2026-11-28",
+      "live": {
+        "match": 524350201,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1485562,
@@ -306,15 +311,10 @@
       "clan": "Ux",
       "cur_1v1": 2164,
       "max_1v1": 2176,
-      "cur_tg": 1605,
+      "cur_tg": 1618,
       "max_tg": 1820,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524347366,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 917863,
@@ -399,15 +399,10 @@
       "clan": "VL",
       "cur_1v1": 2055,
       "max_1v1": 2089,
-      "cur_tg": 1821,
+      "cur_tg": 1797,
       "max_tg": 1919,
       "last_1v1": "2026-06-27",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524346314,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 1708286,
@@ -615,14 +610,14 @@
     {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 1814,
+      "cur_1v1": 1829,
       "max_1v1": 2003,
       "cur_tg": 1571,
       "max_tg": 1588,
       "last_1v1": "2026-11-29",
       "last_tg": "2026-11-28",
       "live": {
-        "match": 524340504,
+        "match": 524350282,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
