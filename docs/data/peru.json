@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-11-29T06:55:09Z",
+  "updated_at": "2026-11-29T07:00:19Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -141,7 +141,12 @@
       "cur_tg": 1686,
       "max_tg": 1843,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-23"
+      "last_tg": "2026-11-23",
+      "live": {
+        "match": 524374643,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13518993,
@@ -195,12 +200,12 @@
       "clan": "CTM",
       "cur_1v1": 1902,
       "max_1v1": 1902,
-      "cur_tg": 1375,
+      "cur_tg": 1386,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
       "last_tg": "2026-11-29",
       "live": {
-        "match": 524372407,
+        "match": 524375028,
         "game": "Team Random Map",
         "format": "2v2"
       }
@@ -224,7 +229,12 @@
       "cur_tg": 1526,
       "max_tg": 1657,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-10-26"
+      "last_tg": "2026-10-26",
+      "live": {
+        "match": 524374643,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     }
   ],
   "show_top": 15
