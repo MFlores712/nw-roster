@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-11-29T00:45:12Z",
+  "updated_at": "2026-11-29T00:50:12Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -40,17 +40,12 @@
     {
       "profile_id": 3216208,
       "tag": "Dimo",
-      "cur_1v1": 2578,
+      "cur_1v1": 2576,
       "max_1v1": 2623,
       "cur_tg": 1917,
       "max_tg": 1935,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-27",
-      "live": {
-        "match": 524314480,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-27"
     },
     {
       "profile_id": 9558892,
@@ -156,7 +151,12 @@
       "cur_tg": 1686,
       "max_tg": 1843,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-23"
+      "last_tg": "2026-11-23",
+      "live": {
+        "match": 524316958,
+        "game": "Team Death Match",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13518993,
@@ -205,15 +205,10 @@
       "tag": "_The_Oldergold",
       "cur_1v1": 1926,
       "max_1v1": 1992,
-      "cur_tg": 1560,
+      "cur_tg": 1566,
       "max_tg": 1719,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-28",
-      "live": {
-        "match": 524313990,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 1865687,
@@ -235,7 +230,12 @@
       "cur_tg": 1438,
       "max_tg": 1581,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-19"
+      "last_tg": "2026-11-19",
+      "live": {
+        "match": 524317444,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3034651,
