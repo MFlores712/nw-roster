@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-11-29T02:40:18Z",
+  "updated_at": "2026-11-29T02:45:11Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -40,14 +40,14 @@
     {
       "profile_id": 3216208,
       "tag": "Dimo",
-      "cur_1v1": 2541,
+      "cur_1v1": 2539,
       "max_1v1": 2623,
       "cur_tg": 1917,
       "max_tg": 1935,
       "last_1v1": "2026-11-29",
       "last_tg": "2026-11-27",
       "live": {
-        "match": 524334047,
+        "match": 524336633,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -151,12 +151,7 @@
       "cur_tg": 1686,
       "max_tg": 1843,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-23",
-      "live": {
-        "match": 524333615,
-        "game": "Team Death Match",
-        "format": "3v3"
-      }
+      "last_tg": "2026-11-23"
     },
     {
       "profile_id": 13518993,
@@ -181,7 +176,13 @@
       "cur_tg": 1815,
       "max_tg": 1843,
       "last_tg": "2026-11-27",
-      "last_1v1": "2026-11-29"
+      "last_1v1": "2026-11-29",
+      "live": {
+        "match": 524336260,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "CTM | Lelouch ELO bajito"
+      }
     },
     {
       "profile_id": 4210400,
