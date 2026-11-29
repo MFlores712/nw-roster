@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-11-29T03:45:11Z",
+  "updated_at": "2026-11-29T03:50:15Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -185,21 +185,6 @@
       }
     },
     {
-      "profile_id": 4234652,
-      "tag": "_The_Oldergold",
-      "cur_1v1": 1934,
-      "max_1v1": 1992,
-      "cur_tg": 1566,
-      "max_tg": 1719,
-      "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524342056,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4210400,
       "tag": "Darwiz1233",
       "clan": "LE",
@@ -209,6 +194,16 @@
       "max_tg": 2009,
       "last_tg": "2026-10-12",
       "last_1v1": "2026-10-01"
+    },
+    {
+      "profile_id": 4234652,
+      "tag": "_The_Oldergold",
+      "cur_1v1": 1920,
+      "max_1v1": 1992,
+      "cur_tg": 1566,
+      "max_tg": 1719,
+      "last_1v1": "2026-11-29",
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 1865687,
