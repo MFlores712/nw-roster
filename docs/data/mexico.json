@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-29T02:40:18Z",
+  "updated_at": "2026-11-29T02:55:10Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -215,22 +215,6 @@
       "last_seen": "2025-06-11"
     },
     {
-      "profile_id": 1485562,
-      "tag": "MrOsoVC8",
-      "clan": "VENÓN",
-      "cur_1v1": 2273,
-      "max_1v1": 2394,
-      "cur_tg": 1851,
-      "max_tg": 2099,
-      "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-22",
-      "live": {
-        "match": 524334300,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13138746,
       "tag": "FraKTal_Black",
       "clan": "hK",
@@ -240,6 +224,17 @@
       "max_tg": 2010,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-11-28"
+    },
+    {
+      "profile_id": 1485562,
+      "tag": "MrOsoVC8",
+      "clan": "VENÓN",
+      "cur_1v1": 2256,
+      "max_1v1": 2394,
+      "cur_tg": 1851,
+      "max_tg": 2099,
+      "last_1v1": "2026-11-29",
+      "last_tg": "2026-11-22"
     },
     {
       "profile_id": 3816609,
@@ -314,17 +309,12 @@
     {
       "profile_id": 5803221,
       "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2144,
+      "cur_1v1": 2155,
       "max_1v1": 2255,
       "cur_tg": 1618,
       "max_tg": 1654,
       "last_tg": "2026-11-22",
-      "last_1v1": "2026-11-29",
-      "live": {
-        "match": 524336097,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-11-29"
     },
     {
       "profile_id": 917863,
@@ -398,15 +388,10 @@
       "clan": "SotC",
       "cur_1v1": 2060,
       "max_1v1": 2098,
-      "cur_tg": 1741,
+      "cur_tg": 1725,
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524335352,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 400111,
