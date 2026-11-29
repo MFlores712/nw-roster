@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-29T05:20:18Z",
+  "updated_at": "2026-11-29T05:25:14Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -306,21 +306,6 @@
       "last_tg": "2026-11-18"
     },
     {
-      "profile_id": 5803221,
-      "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2175,
-      "max_1v1": 2255,
-      "cur_tg": 1618,
-      "max_tg": 1654,
-      "last_tg": "2026-11-22",
-      "last_1v1": "2026-11-29",
-      "live": {
-        "match": 524356907,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2850920,
       "tag": "Chimtzin",
       "clan": "Ux",
@@ -334,6 +319,21 @@
         "match": 524359787,
         "game": "Team Random Map",
         "format": "2v2"
+      }
+    },
+    {
+      "profile_id": 5803221,
+      "tag": "Mahmoud Ahmadinejad",
+      "cur_1v1": 2152,
+      "max_1v1": 2255,
+      "cur_tg": 1618,
+      "max_tg": 1654,
+      "last_tg": "2026-11-22",
+      "last_1v1": "2026-11-29",
+      "live": {
+        "match": 524362758,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
@@ -406,7 +406,12 @@
       "cur_tg": 1704,
       "max_tg": 1860,
       "last_1v1": "2026-11-25",
-      "last_tg": "2026-11-29"
+      "last_tg": "2026-11-29",
+      "live": {
+        "match": 524362289,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1261126,
