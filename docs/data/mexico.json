@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-29T22:35:11Z",
+  "updated_at": "2026-11-29T22:45:11Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -90,17 +90,12 @@
       "profile_id": 13099159,
       "tag": "Uzzi",
       "clan": "Ux",
-      "cur_1v1": 2648,
-      "max_1v1": 2655,
+      "cur_1v1": 2658,
+      "max_1v1": 2658,
       "cur_tg": 1770,
       "max_tg": 1999,
-      "last_1v1": "2026-11-11",
-      "last_tg": "2026-11-27",
-      "live": {
-        "match": 524533721,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-11-29",
+      "last_tg": "2026-11-27"
     },
     {
       "profile_id": 9449579,
@@ -319,12 +314,7 @@
       "cur_tg": 1618,
       "max_tg": 1820,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524537025,
-        "game": "Unranked",
-        "format": "2v2"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 5803221,
@@ -391,9 +381,9 @@
       "last_1v1": "2026-11-27",
       "last_tg": "2026-11-24",
       "live": {
-        "match": 524537310,
-        "game": "Unranked",
-        "format": "FFA"
+        "match": 524541244,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
@@ -616,12 +606,7 @@
       "cur_tg": 1727,
       "max_tg": 1737,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 524537025,
-        "game": "Unranked",
-        "format": "2v2"
-      }
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 233625,
@@ -645,7 +630,12 @@
       "cur_tg": 1571,
       "max_tg": 1588,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-28"
+      "last_tg": "2026-11-28",
+      "live": {
+        "match": 524541000,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     }
   ],
   "show_top": 45,
