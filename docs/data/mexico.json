@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-29T05:45:11Z",
+  "updated_at": "2026-11-29T05:50:12Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -123,7 +123,12 @@
       "cur_tg": 2085,
       "max_tg": 2190,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-29"
+      "last_tg": "2026-11-29",
+      "live": {
+        "match": 524365633,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4221810,
@@ -231,15 +236,10 @@
       "clan": "hK",
       "cur_1v1": 2249,
       "max_1v1": 2273,
-      "cur_tg": 1903,
+      "cur_tg": 1886,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524361531,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 4412109,
@@ -362,13 +362,7 @@
       "cur_tg": 1887,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524361531,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "CL | Stalingrado"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 1947348,
@@ -398,12 +392,12 @@
       "clan": "MZTK",
       "cur_1v1": 2073,
       "max_1v1": 2093,
-      "cur_tg": 1704,
+      "cur_tg": 1687,
       "max_tg": 1860,
       "last_1v1": "2026-11-25",
       "last_tg": "2026-11-29",
       "live": {
-        "match": 524362289,
+        "match": 524366095,
         "game": "Team Random Map",
         "format": "4v4"
       }
