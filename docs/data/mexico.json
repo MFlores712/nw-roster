@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-29T23:05:10Z",
+  "updated_at": "2026-11-29T23:10:12Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -101,7 +101,12 @@
       "cur_tg": 2146,
       "max_tg": 2151,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16"
+      "last_tg": "2026-11-16",
+      "live": {
+        "match": 524545083,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2920057,
@@ -145,7 +150,12 @@
       "cur_tg": 2215,
       "max_tg": 2227,
       "last_tg": "2026-11-16",
-      "last_1v1": "2026-10-31"
+      "last_1v1": "2026-10-31",
+      "live": {
+        "match": 524545083,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 580573,
@@ -583,6 +593,16 @@
       "last_tg": "2026-11-24"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1836,
+      "max_1v1": 2003,
+      "cur_tg": 1571,
+      "max_tg": 1588,
+      "last_1v1": "2026-11-29",
+      "last_tg": "2026-11-28"
+    },
+    {
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
@@ -606,21 +626,6 @@
       "max_tg": 1871,
       "last_tg": "2026-09-28",
       "last_1v1": "2026-10-12"
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1803,
-      "max_1v1": 2003,
-      "cur_tg": 1571,
-      "max_tg": 1588,
-      "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-28",
-      "live": {
-        "match": 524543636,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     }
   ],
   "show_top": 45,
