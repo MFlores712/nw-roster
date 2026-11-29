@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-11-29T00:15:13Z",
+  "updated_at": "2026-11-29T00:25:10Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -63,9 +63,9 @@
       "last_1v1": "2026-11-28",
       "last_tg": "2026-11-28",
       "live": {
-        "match": 524310755,
+        "match": 524312809,
         "game": "Unranked",
-        "format": "1v1"
+        "format": "2v3"
       }
     },
     {
@@ -158,30 +158,9 @@
       "last_1v1": "2026-11-27",
       "last_tg": "2026-11-23",
       "live": {
-        "match": 524312145,
+        "match": 524313775,
         "game": "Team Death Match",
         "format": "4v4"
-      }
-    },
-    {
-      "profile_id": 2366434,
-      "via": {
-        "id": 3265324,
-        "listed_last": "2026-07-01"
-      },
-      "tag": "Lelouch",
-      "clan": "CTM",
-      "cur_1v1": 1969,
-      "max_1v1": 2222,
-      "cur_tg": 1815,
-      "max_tg": 1843,
-      "last_tg": "2026-11-27",
-      "last_1v1": "2026-11-29",
-      "live": {
-        "match": 524310988,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | Lelouch ELO bajito"
       }
     },
     {
@@ -193,6 +172,27 @@
       "max_tg": 1703,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-11-21"
+    },
+    {
+      "profile_id": 2366434,
+      "via": {
+        "id": 3265324,
+        "listed_last": "2026-07-01"
+      },
+      "tag": "Lelouch",
+      "clan": "CTM",
+      "cur_1v1": 1949,
+      "max_1v1": 2222,
+      "cur_tg": 1815,
+      "max_tg": 1843,
+      "last_tg": "2026-11-27",
+      "last_1v1": "2026-11-29",
+      "live": {
+        "match": 524313689,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "CTM | Lelouch ELO bajito"
+      }
     },
     {
       "profile_id": 4210400,
@@ -215,9 +215,9 @@
       "last_1v1": "2026-11-28",
       "last_tg": "2026-11-28",
       "live": {
-        "match": 524311087,
-        "game": "Team Empire Wars",
-        "format": "2v2"
+        "match": 524313990,
+        "game": "Team Random Map",
+        "format": "3v3"
       }
     },
     {
