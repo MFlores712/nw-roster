@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-11-29T00:00:15Z",
+  "updated_at": "2026-11-29T00:05:14Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -61,7 +61,12 @@
       "cur_tg": 1748,
       "max_tg": 1846,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-28"
+      "last_tg": "2026-11-28",
+      "live": {
+        "match": 524310755,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4706179,
@@ -104,7 +109,12 @@
       "cur_tg": 1622,
       "max_tg": 1670,
       "last_tg": "2026-11-01",
-      "last_1v1": "2026-11-28"
+      "last_1v1": "2026-11-28",
+      "live": {
+        "match": 524310253,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12167914,
@@ -156,14 +166,14 @@
       },
       "tag": "Lelouch",
       "clan": "CTM",
-      "cur_1v1": 1990,
+      "cur_1v1": 1969,
       "max_1v1": 2222,
       "cur_tg": 1815,
       "max_tg": 1843,
       "last_tg": "2026-11-27",
-      "last_1v1": "2026-11-28",
+      "last_1v1": "2026-11-29",
       "live": {
-        "match": 524308476,
+        "match": 524310988,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "CTM | Lelouch ELO bajito"
