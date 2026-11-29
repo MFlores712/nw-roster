@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-11-29T00:55:09Z",
+  "updated_at": "2026-11-29T01:05:09Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -85,15 +85,10 @@
       "tag": "JOLIAT",
       "cur_1v1": 2066,
       "max_1v1": 2095,
-      "cur_tg": 1583,
+      "cur_tg": 1570,
       "max_tg": 1710,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524313851,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 5368998,
@@ -179,17 +174,12 @@
       "profile_id": 5981761,
       "tag": "Alexander the conqueror",
       "clan": "AiM",
-      "cur_1v1": 1853,
+      "cur_1v1": 1838,
       "max_1v1": 1903,
       "cur_tg": 1455,
       "max_tg": 1630,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-28",
-      "live": {
-        "match": 524317955,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-28"
     },
     {
       "profile_id": 10733016,
