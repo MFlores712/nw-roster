@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-11-29T05:05:09Z",
+  "updated_at": "2026-11-29T05:35:15Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:15Z",
     "ranks": {
@@ -117,15 +117,10 @@
       "clan": "NuMa",
       "cur_1v1": 1990,
       "max_1v1": 2001,
-      "cur_tg": 1840,
+      "cur_tg": 1826,
       "max_tg": 1893,
       "last_tg": "2026-11-29",
-      "last_1v1": "2026-11-25",
-      "live": {
-        "match": 524359552,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-11-25"
     },
     {
       "profile_id": 1062980,
@@ -197,15 +192,10 @@
       "clan": "CLB",
       "cur_1v1": 1783,
       "max_1v1": 1889,
-      "cur_tg": 1768,
+      "cur_tg": 1756,
       "max_tg": 1855,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524359552,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 2134856,
