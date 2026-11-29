@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-11-29T22:55:08Z",
+  "updated_at": "2026-11-29T23:00:17Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -159,6 +159,16 @@
       "last_tg": "2026-11-23"
     },
     {
+      "profile_id": 4234652,
+      "tag": "_The_Oldergold",
+      "cur_1v1": 1977,
+      "max_1v1": 1992,
+      "cur_tg": 1537,
+      "max_tg": 1719,
+      "last_1v1": "2026-11-29",
+      "last_tg": "2026-11-29"
+    },
+    {
       "profile_id": 13518993,
       "tag": "Tatanos",
       "cur_1v1": 1968,
@@ -167,21 +177,6 @@
       "max_tg": 1703,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-11-21"
-    },
-    {
-      "profile_id": 4234652,
-      "tag": "_The_Oldergold",
-      "cur_1v1": 1966,
-      "max_1v1": 1992,
-      "cur_tg": 1537,
-      "max_tg": 1719,
-      "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524541383,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4210400,
@@ -214,7 +209,12 @@
       "cur_tg": 1438,
       "max_tg": 1581,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-19"
+      "last_tg": "2026-11-19",
+      "live": {
+        "match": 524543502,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3034651,
