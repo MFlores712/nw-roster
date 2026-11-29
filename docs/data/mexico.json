@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-29T17:50:12Z",
+  "updated_at": "2026-11-29T17:55:11Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -79,7 +79,12 @@
       "cur_tg": 1666,
       "max_tg": 1885,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-27"
+      "last_tg": "2026-11-27",
+      "live": {
+        "match": 524481377,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13099159,
@@ -112,7 +117,12 @@
       "cur_tg": 2153,
       "max_tg": 2254,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-29"
+      "last_tg": "2026-11-29",
+      "live": {
+        "match": 524480171,
+        "game": "Unranked",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 401359,
@@ -471,7 +481,12 @@
       "cur_tg": 1733,
       "max_tg": 1750,
       "last_tg": "2026-11-22",
-      "last_1v1": "2026-10-24"
+      "last_1v1": "2026-10-24",
+      "live": {
+        "match": 524480171,
+        "game": "Unranked",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 235877,
@@ -504,7 +519,13 @@
       "cur_tg": 1701,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-11-28"
+      "last_tg": "2026-11-28",
+      "live": {
+        "match": 524481419,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "jax_teller"
+      }
     },
     {
       "profile_id": 2986966,
@@ -591,12 +612,7 @@
       "cur_tg": 1727,
       "max_tg": 1737,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 524477319,
-        "game": "Unranked",
-        "format": "2v2"
-      }
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 3254820,
