@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-11-30T02:55:10Z",
+  "updated_at": "2026-11-30T03:10:12Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -42,15 +42,10 @@
       "tag": "Dimo",
       "cur_1v1": 2525,
       "max_1v1": 2623,
-      "cur_tg": 1927,
-      "max_tg": 1935,
+      "cur_tg": 1939,
+      "max_tg": 1939,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-30",
-      "live": {
-        "match": 524581221,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-11-30"
     },
     {
       "profile_id": 9558892,
@@ -61,7 +56,12 @@
       "cur_tg": 1767,
       "max_tg": 1846,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-30"
+      "last_tg": "2026-11-30",
+      "live": {
+        "match": 524582205,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4706179,
@@ -163,15 +163,10 @@
       "tag": "Tempo",
       "cur_1v1": 1998,
       "max_1v1": 2177,
-      "cur_tg": 1698,
+      "cur_tg": 1717,
       "max_tg": 1843,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-30",
-      "live": {
-        "match": 524581221,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-11-30"
     },
     {
       "profile_id": 4234652,
