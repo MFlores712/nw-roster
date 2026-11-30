@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-11-30T01:20:16Z",
+  "updated_at": "2026-11-30T01:30:13Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -47,7 +47,7 @@
       "last_1v1": "2026-11-28",
       "last_tg": "2026-09-05",
       "live": {
-        "match": 524565922,
+        "match": 524567909,
         "game": "Team Random Map",
         "format": "3v3",
         "account": "NuMa | AngelR2"
@@ -126,7 +126,12 @@
       "cur_tg": 1832,
       "max_tg": 1893,
       "last_tg": "2026-11-30",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 524567776,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 1062980,
