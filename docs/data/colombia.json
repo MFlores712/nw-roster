@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-11-30T02:10:11Z",
+  "updated_at": "2026-11-30T02:15:10Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -45,13 +45,7 @@
       "cur_tg": 1788,
       "max_tg": 1828,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-09-05",
-      "live": {
-        "match": 524573892,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "NuMa | AngelR2"
-      }
+      "last_tg": "2026-09-05"
     },
     {
       "profile_id": 13267917,
@@ -134,15 +128,10 @@
       "clan": "NuMa",
       "cur_1v1": 1990,
       "max_1v1": 2001,
-      "cur_tg": 1810,
+      "cur_tg": 1819,
       "max_tg": 1893,
       "last_tg": "2026-11-30",
-      "last_1v1": "2026-11-25",
-      "live": {
-        "match": 524573892,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-25"
     },
     {
       "profile_id": 1062980,
@@ -206,23 +195,23 @@
       "cur_tg": 1395,
       "max_tg": 1630,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-29"
+      "last_tg": "2026-11-29",
+      "live": {
+        "match": 524574393,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12722189,
       "tag": "PEGASO",
       "clan": "CLB",
-      "cur_1v1": 1752,
+      "cur_1v1": 1733,
       "max_1v1": 1889,
       "cur_tg": 1756,
       "max_tg": 1855,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524572012,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 2134856,
