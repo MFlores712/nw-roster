@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-30T20:35:10Z",
+  "updated_at": "2026-11-30T20:40:11Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -112,7 +112,12 @@
       "cur_tg": 2158,
       "max_tg": 2254,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-30"
+      "last_tg": "2026-11-30",
+      "live": {
+        "match": 524717114,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 401359,
@@ -277,7 +282,12 @@
       "cur_tg": 1942,
       "max_tg": 2050,
       "last_1v1": "2026-11-14",
-      "last_tg": "2026-11-30"
+      "last_tg": "2026-11-30",
+      "live": {
+        "match": 524716039,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 5803221,
@@ -450,7 +460,7 @@
       "profile_id": 358501,
       "tag": "El Claut_One",
       "clan": "VENÓN",
-      "cur_1v1": 1994,
+      "cur_1v1": 1999,
       "max_1v1": 2115,
       "cur_tg": 1749,
       "max_tg": 1820,
@@ -584,7 +594,12 @@
       "cur_tg": 1571,
       "max_tg": 1588,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-28"
+      "last_tg": "2026-11-28",
+      "live": {
+        "match": 524715948,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2926018,
