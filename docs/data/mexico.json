@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-30T22:15:12Z",
+  "updated_at": "2026-11-30T22:20:15Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -175,22 +175,6 @@
       "last_tg": "2026-10-14"
     },
     {
-      "profile_id": 310739,
-      "tag": "Don Tonayán",
-      "clan": "hK",
-      "cur_1v1": 2355,
-      "max_1v1": 2484,
-      "cur_tg": 1806,
-      "max_tg": 1959,
-      "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 524731561,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 312774,
       "tag": "Keno_",
       "clan": "hK",
@@ -200,6 +184,22 @@
       "max_tg": 2072,
       "last_tg": "2026-10-26",
       "last_1v1": "2026-10-24"
+    },
+    {
+      "profile_id": 310739,
+      "tag": "Don Tonayán",
+      "clan": "hK",
+      "cur_1v1": 2339,
+      "max_1v1": 2484,
+      "cur_tg": 1806,
+      "max_tg": 1959,
+      "last_1v1": "2026-11-30",
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 524736478,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12723994,
@@ -410,15 +410,10 @@
       "clan": "VL",
       "cur_1v1": 2055,
       "max_1v1": 2089,
-      "cur_tg": 1767,
+      "cur_tg": 1779,
       "max_tg": 1919,
       "last_1v1": "2026-06-27",
-      "last_tg": "2026-11-30",
-      "live": {
-        "match": 524729854,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-11-30"
     },
     {
       "profile_id": 1708286,

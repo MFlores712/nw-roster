@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-11-30T22:15:12Z",
+  "updated_at": "2026-11-30T22:20:15Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -37,6 +37,17 @@
       "last_tg": "2026-10-27"
     },
     {
+      "profile_id": 13267917,
+      "tag": "Manuel",
+      "clan": "nW",
+      "cur_1v1": 2366,
+      "max_1v1": 2495,
+      "cur_tg": 1840,
+      "max_tg": 1945,
+      "last_1v1": "2026-11-30",
+      "last_tg": "2026-11-26"
+    },
+    {
       "profile_id": 6838238,
       "tag": "AngelR",
       "clan": "NuMa",
@@ -48,22 +59,6 @@
       "last_tg": "2026-09-05",
       "live": {
         "match": 524734606,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
-      "profile_id": 13267917,
-      "tag": "Manuel",
-      "clan": "nW",
-      "cur_1v1": 2350,
-      "max_1v1": 2495,
-      "cur_tg": 1840,
-      "max_tg": 1945,
-      "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 524731561,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -105,12 +100,12 @@
       "tag": "Matazombies",
       "cur_1v1": 2011,
       "max_1v1": 2011,
-      "cur_tg": 1827,
+      "cur_tg": 1812,
       "max_tg": 1975,
       "last_tg": "2026-11-30",
       "last_1v1": "2026-11-27",
       "live": {
-        "match": 524729854,
+        "match": 524736376,
         "game": "Team Random Map",
         "format": "4v4"
       }
