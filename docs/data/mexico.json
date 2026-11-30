@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-30T21:05:11Z",
+  "updated_at": "2026-11-30T21:15:12Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -279,15 +279,10 @@
       "clan": "VN",
       "cur_1v1": 2189,
       "max_1v1": 2301,
-      "cur_tg": 1924,
+      "cur_tg": 1933,
       "max_tg": 2050,
       "last_1v1": "2026-11-14",
-      "last_tg": "2026-11-30",
-      "live": {
-        "match": 524720791,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-11-30"
     },
     {
       "profile_id": 5803221,
@@ -322,22 +317,6 @@
       "last_tg": "2026-11-26"
     },
     {
-      "profile_id": 2850920,
-      "tag": "Chimtzin",
-      "clan": "Ux",
-      "cur_1v1": 2126,
-      "max_1v1": 2176,
-      "cur_tg": 1618,
-      "max_tg": 1820,
-      "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524721728,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 917863,
       "tag": "Romell13",
       "clan": "hK",
@@ -347,6 +326,22 @@
       "max_tg": 1838,
       "last_1v1": "2026-11-26",
       "last_tg": "2026-11-05"
+    },
+    {
+      "profile_id": 2850920,
+      "tag": "Chimtzin",
+      "clan": "Ux",
+      "cur_1v1": 2103,
+      "max_1v1": 2176,
+      "cur_tg": 1618,
+      "max_tg": 1820,
+      "last_1v1": "2026-11-30",
+      "last_tg": "2026-11-29",
+      "live": {
+        "match": 524723619,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2876835,
@@ -368,13 +363,7 @@
       "cur_tg": 1900,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524719111,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CL | Stalingrado"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 1947348,
@@ -420,9 +409,9 @@
       "last_1v1": "2026-06-27",
       "last_tg": "2026-11-30",
       "live": {
-        "match": 524720845,
+        "match": 524724140,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
