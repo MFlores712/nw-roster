@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-30T23:10:12Z",
+  "updated_at": "2026-11-30T23:15:12Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -107,17 +107,12 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2585,
+      "cur_1v1": 2615,
       "max_1v1": 2703,
       "cur_tg": 2158,
       "max_tg": 2254,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-30",
-      "live": {
-        "match": 524739824,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-30"
     },
     {
       "profile_id": 401359,
@@ -352,7 +347,12 @@
       "cur_tg": 1618,
       "max_tg": 1820,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-29"
+      "last_tg": "2026-11-29",
+      "live": {
+        "match": 524745060,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2876835,
@@ -374,7 +374,13 @@
       "cur_tg": 1900,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-11-29"
+      "last_tg": "2026-11-29",
+      "live": {
+        "match": 524745029,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "CL | Stalingrado"
+      }
     },
     {
       "profile_id": 1947348,
@@ -474,6 +480,17 @@
       "last_1v1": "2026-10-24"
     },
     {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 1972,
+      "max_1v1": 2115,
+      "cur_tg": 1749,
+      "max_tg": 1820,
+      "last_tg": "2026-11-23",
+      "last_1v1": "2026-11-30"
+    },
+    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -483,22 +500,6 @@
       "max_tg": 1798,
       "last_1v1": "2026-09-29",
       "last_tg": "2026-11-30"
-    },
-    {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 1962,
-      "max_1v1": 2115,
-      "cur_tg": 1749,
-      "max_tg": 1820,
-      "last_tg": "2026-11-23",
-      "last_1v1": "2026-11-30",
-      "live": {
-        "match": 524738387,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 3285258,
