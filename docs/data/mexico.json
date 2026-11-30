@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-30T20:05:09Z",
+  "updated_at": "2026-11-30T20:10:12Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -274,15 +274,10 @@
       "clan": "VN",
       "cur_1v1": 2189,
       "max_1v1": 2301,
-      "cur_tg": 1922,
+      "cur_tg": 1932,
       "max_tg": 2050,
       "last_1v1": "2026-11-14",
-      "last_tg": "2026-11-30",
-      "live": {
-        "match": 524708813,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-11-30"
     },
     {
       "profile_id": 5803221,
@@ -358,13 +353,7 @@
       "cur_tg": 1900,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524704161,
-        "game": "Team Random Map",
-        "format": "2v2",
-        "account": "CL | Stalingrado"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 1947348,
@@ -455,7 +444,12 @@
       "cur_tg": 1657,
       "max_tg": 1865,
       "last_tg": "2026-11-30",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 524709932,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 358501,
@@ -521,7 +515,12 @@
       "cur_tg": 1507,
       "max_tg": 1824,
       "last_tg": "2026-11-30",
-      "last_1v1": "2026-10-13"
+      "last_1v1": "2026-10-13",
+      "live": {
+        "match": 524709932,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 467847,
