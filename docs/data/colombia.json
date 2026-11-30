@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-11-30T02:05:12Z",
+  "updated_at": "2026-11-30T02:10:11Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -45,7 +45,13 @@
       "cur_tg": 1788,
       "max_tg": 1828,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-09-05"
+      "last_tg": "2026-09-05",
+      "live": {
+        "match": 524573892,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "NuMa | AngelR2"
+      }
     },
     {
       "profile_id": 13267917,
@@ -131,7 +137,12 @@
       "cur_tg": 1810,
       "max_tg": 1893,
       "last_tg": "2026-11-30",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 524573892,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1062980,
@@ -190,17 +201,12 @@
       "profile_id": 5981761,
       "tag": "Alexander the conqueror",
       "clan": "AiM",
-      "cur_1v1": 1780,
+      "cur_1v1": 1794,
       "max_1v1": 1903,
       "cur_tg": 1395,
       "max_tg": 1630,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524569713,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 12722189,
