@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-30T05:05:12Z",
+  "updated_at": "2026-11-30T05:10:11Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -93,10 +93,21 @@
       "last_tg": "2026-11-27"
     },
     {
+      "profile_id": 9449579,
+      "tag": "Miauricio",
+      "clan": "VENÓN",
+      "cur_1v1": 2635,
+      "max_1v1": 2635,
+      "cur_tg": 2146,
+      "max_tg": 2151,
+      "last_1v1": "2026-11-27",
+      "last_tg": "2026-11-16"
+    },
+    {
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2654,
+      "cur_1v1": 2629,
       "max_1v1": 2703,
       "cur_tg": 2158,
       "max_tg": 2254,
@@ -107,17 +118,6 @@
         "game": "1v1 Random Map",
         "format": "1v1"
       }
-    },
-    {
-      "profile_id": 9449579,
-      "tag": "Miauricio",
-      "clan": "VENÓN",
-      "cur_1v1": 2635,
-      "max_1v1": 2635,
-      "cur_tg": 2146,
-      "max_tg": 2151,
-      "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16"
     },
     {
       "profile_id": 401359,
@@ -141,7 +141,7 @@
       "last_1v1": "2026-11-15",
       "last_tg": "2026-11-21",
       "live": {
-        "match": 524594038,
+        "match": 524598076,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "The_Fury"
@@ -579,20 +579,9 @@
       "last_1v1": "2026-10-16"
     },
     {
-      "profile_id": 2926018,
-      "tag": "PerezPodrido",
-      "clan": "SotC",
-      "cur_1v1": 1897,
-      "max_1v1": 2039,
-      "cur_tg": 1732,
-      "max_tg": 1888,
-      "last_1v1": "2026-11-26",
-      "last_tg": "2026-11-24"
-    },
-    {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 1886,
+      "cur_1v1": 1905,
       "max_1v1": 2003,
       "cur_tg": 1571,
       "max_tg": 1588,
@@ -603,6 +592,17 @@
         "game": "1v1 Random Map",
         "format": "1v1"
       }
+    },
+    {
+      "profile_id": 2926018,
+      "tag": "PerezPodrido",
+      "clan": "SotC",
+      "cur_1v1": 1897,
+      "max_1v1": 2039,
+      "cur_tg": 1732,
+      "max_tg": 1888,
+      "last_1v1": "2026-11-26",
+      "last_tg": "2026-11-24"
     },
     {
       "profile_id": 13241217,
