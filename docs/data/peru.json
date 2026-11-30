@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-11-30T00:55:09Z",
+  "updated_at": "2026-11-30T01:00:17Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -40,17 +40,12 @@
     {
       "profile_id": 3216208,
       "tag": "Dimo",
-      "cur_1v1": 2503,
+      "cur_1v1": 2504,
       "max_1v1": 2623,
       "cur_tg": 1917,
       "max_tg": 1935,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-27",
-      "live": {
-        "match": 524560168,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-27"
     },
     {
       "profile_id": 9558892,
@@ -192,12 +187,7 @@
       "cur_tg": 1537,
       "max_tg": 1719,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524558696,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 13518993,
