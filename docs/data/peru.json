@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-11-30T17:25:10Z",
+  "updated_at": "2026-11-30T17:35:10Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -120,7 +120,12 @@
       "cur_tg": 1725,
       "max_tg": 1840,
       "last_tg": "2026-11-30",
-      "last_1v1": "2026-09-24"
+      "last_1v1": "2026-09-24",
+      "live": {
+        "match": 524681472,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4229962,
@@ -204,7 +209,7 @@
       "profile_id": 4167535,
       "tag": "Dia franptom",
       "clan": "LE",
-      "cur_1v1": 1877,
+      "cur_1v1": 1896,
       "max_1v1": 2001,
       "cur_tg": 1438,
       "max_tg": 1581,
