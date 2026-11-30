@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-30T23:50:16Z",
+  "updated_at": "2026-11-30T23:55:10Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -197,22 +197,6 @@
       }
     },
     {
-      "profile_id": 310739,
-      "tag": "Don Tonayán",
-      "clan": "hK",
-      "cur_1v1": 2337,
-      "max_1v1": 2484,
-      "cur_tg": 1806,
-      "max_tg": 1959,
-      "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 524749614,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12723994,
       "tag": "PuNii",
       "clan": "VENÓN",
@@ -222,6 +206,17 @@
       "max_tg": 1959,
       "last_tg": "2026-11-08",
       "last_1v1": "2026-11-09"
+    },
+    {
+      "profile_id": 310739,
+      "tag": "Don Tonayán",
+      "clan": "hK",
+      "cur_1v1": 2319,
+      "max_1v1": 2484,
+      "cur_tg": 1806,
+      "max_tg": 1959,
+      "last_1v1": "2026-11-30",
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 9666666,
