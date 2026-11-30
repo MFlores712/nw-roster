@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-30T17:05:10Z",
+  "updated_at": "2026-11-30T17:20:13Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -290,22 +290,6 @@
       "last_1v1": "2026-11-30"
     },
     {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2137,
-      "max_1v1": 2348,
-      "cur_tg": 1867,
-      "max_tg": 1907,
-      "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 524675718,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2934597,
       "tag": "Sgt.Pepper",
       "clan": "nW",
@@ -315,6 +299,17 @@
       "max_tg": 1747,
       "last_1v1": "2026-11-29",
       "last_tg": "2026-11-24"
+    },
+    {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2128,
+      "max_1v1": 2348,
+      "cur_tg": 1867,
+      "max_tg": 1907,
+      "last_1v1": "2026-11-30",
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 2850920,
@@ -510,7 +505,13 @@
       "cur_tg": 1543,
       "max_tg": 1824,
       "last_tg": "2026-11-30",
-      "last_1v1": "2026-10-13"
+      "last_1v1": "2026-10-13",
+      "live": {
+        "match": 524679352,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "eFotboll"
+      }
     },
     {
       "profile_id": 467847,
