@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-11-30T03:55:16Z",
+  "updated_at": "2026-11-30T04:00:16Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:16Z",
     "ranks": {
@@ -45,7 +45,12 @@
       "cur_tg": 1946,
       "max_tg": 1946,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-30"
+      "last_tg": "2026-11-30",
+      "live": {
+        "match": 524590066,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 9558892,
@@ -156,7 +161,12 @@
       "cur_tg": 1730,
       "max_tg": 1843,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-30"
+      "last_tg": "2026-11-30",
+      "live": {
+        "match": 524590066,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4234652,
@@ -203,12 +213,7 @@
       "cur_tg": 1396,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524587263,
-        "game": "Team Empire Wars",
-        "format": "4v4"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 4167535,
