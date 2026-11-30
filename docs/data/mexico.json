@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-30T21:45:11Z",
+  "updated_at": "2026-11-30T21:50:14Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -107,14 +107,14 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2602,
+      "cur_1v1": 2593,
       "max_1v1": 2703,
       "cur_tg": 2158,
       "max_tg": 2254,
       "last_1v1": "2026-11-30",
       "last_tg": "2026-11-30",
       "live": {
-        "match": 524726225,
+        "match": 524731181,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -358,7 +358,13 @@
       "cur_tg": 1900,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-11-29"
+      "last_tg": "2026-11-29",
+      "live": {
+        "match": 524730332,
+        "game": "Unranked",
+        "format": "2v1",
+        "account": "CL | Stalingrado"
+      }
     },
     {
       "profile_id": 1947348,
@@ -452,22 +458,6 @@
       "last_1v1": "2026-11-25"
     },
     {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 1999,
-      "max_1v1": 2115,
-      "cur_tg": 1749,
-      "max_tg": 1820,
-      "last_tg": "2026-11-23",
-      "last_1v1": "2026-11-30",
-      "live": {
-        "match": 524728897,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 6501299,
       "tag": "ShutAzarquay",
       "clan": "nW",
@@ -477,6 +467,17 @@
       "max_tg": 1750,
       "last_tg": "2026-11-22",
       "last_1v1": "2026-10-24"
+    },
+    {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 1976,
+      "max_1v1": 2115,
+      "cur_tg": 1749,
+      "max_tg": 1820,
+      "last_tg": "2026-11-23",
+      "last_1v1": "2026-11-30"
     },
     {
       "profile_id": 235877,
