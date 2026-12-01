@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-01T03:20:13Z",
+  "updated_at": "2026-12-01T03:25:11Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -42,12 +42,12 @@
       "tag": "Dimo",
       "cur_1v1": 2519,
       "max_1v1": 2623,
-      "cur_tg": 1926,
+      "cur_tg": 1918,
       "max_tg": 1946,
       "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-30",
+      "last_tg": "2026-12-01",
       "live": {
-        "match": 524778919,
+        "match": 524783298,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -93,7 +93,12 @@
       "cur_tg": 1652,
       "max_tg": 1834,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-30"
+      "last_tg": "2026-11-30",
+      "live": {
+        "match": 524783298,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1359694,
@@ -125,12 +130,7 @@
       "cur_tg": 1710,
       "max_tg": 1840,
       "last_tg": "2026-12-01",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 524777879,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 4229962,
@@ -169,12 +169,12 @@
       "tag": "Tempo",
       "cur_1v1": 1998,
       "max_1v1": 2177,
-      "cur_tg": 1720,
+      "cur_tg": 1716,
       "max_tg": 1843,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-30",
+      "last_tg": "2026-12-01",
       "live": {
-        "match": 524778919,
+        "match": 524783298,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -203,17 +203,12 @@
       "profile_id": 4167535,
       "tag": "Dia franptom",
       "clan": "LE",
-      "cur_1v1": 1934,
+      "cur_1v1": 1940,
       "max_1v1": 2001,
       "cur_tg": 1438,
       "max_tg": 1581,
       "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-19",
-      "live": {
-        "match": 524779045,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-19"
     },
     {
       "profile_id": 4210400,
