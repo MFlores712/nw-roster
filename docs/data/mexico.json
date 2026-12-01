@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-01T11:15:12Z",
+  "updated_at": "2026-12-01T11:50:12Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -279,6 +279,17 @@
       "last_1v1": "2026-12-01"
     },
     {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2191,
+      "max_1v1": 2348,
+      "cur_tg": 1867,
+      "max_tg": 1907,
+      "last_1v1": "2026-12-01",
+      "last_tg": "2026-11-26"
+    },
+    {
       "profile_id": 757886,
       "tag": "DarK_KnighT_",
       "clan": "VN",
@@ -288,22 +299,6 @@
       "max_tg": 2050,
       "last_1v1": "2026-11-14",
       "last_tg": "2026-11-30"
-    },
-    {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2170,
-      "max_1v1": 2348,
-      "cur_tg": 1867,
-      "max_tg": 1907,
-      "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 524825385,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2934597,
