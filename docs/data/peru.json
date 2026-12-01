@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-01T04:40:12Z",
+  "updated_at": "2026-12-01T04:50:14Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -53,15 +53,10 @@
       "clan": "LE",
       "cur_1v1": 2515,
       "max_1v1": 2515,
-      "cur_tg": 1767,
+      "cur_tg": 1780,
       "max_tg": 1846,
       "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-30",
-      "live": {
-        "match": 524791206,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 4706179,
@@ -90,15 +85,10 @@
       "tag": "Legendario",
       "cur_1v1": 2099,
       "max_1v1": 2174,
-      "cur_tg": 1662,
+      "cur_tg": 1678,
       "max_tg": 1834,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 524791206,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 1359694,
@@ -132,15 +122,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1714,
+      "cur_tg": 1698,
       "max_tg": 1840,
       "last_tg": "2026-12-01",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 524791206,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 4229962,
@@ -163,16 +148,10 @@
       "clan": "CTM",
       "cur_1v1": 2018,
       "max_1v1": 2222,
-      "cur_tg": 1829,
+      "cur_tg": 1835,
       "max_tg": 1851,
       "last_tg": "2026-12-01",
-      "last_1v1": "2026-11-30",
-      "live": {
-        "match": 524789691,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | Lelouch ELO bajito"
-      }
+      "last_1v1": "2026-11-30"
     },
     {
       "profile_id": 633255,
@@ -182,12 +161,18 @@
       "cur_tg": 1706,
       "max_tg": 1843,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 524792196,
-        "game": "Team Death Match",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-01"
+    },
+    {
+      "profile_id": 4167535,
+      "tag": "Dia franptom",
+      "clan": "LE",
+      "cur_1v1": 1974,
+      "max_1v1": 2001,
+      "cur_tg": 1438,
+      "max_tg": 1581,
+      "last_1v1": "2026-12-01",
+      "last_tg": "2026-11-19"
     },
     {
       "profile_id": 13518993,
@@ -198,22 +183,6 @@
       "max_tg": 1703,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-11-21"
-    },
-    {
-      "profile_id": 4167535,
-      "tag": "Dia franptom",
-      "clan": "LE",
-      "cur_1v1": 1962,
-      "max_1v1": 2001,
-      "cur_tg": 1438,
-      "max_tg": 1581,
-      "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-19",
-      "live": {
-        "match": 524791128,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4234652,
@@ -242,15 +211,10 @@
       "clan": "CTM",
       "cur_1v1": 1902,
       "max_1v1": 1902,
-      "cur_tg": 1535,
+      "cur_tg": 1549,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 524789691,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 3034651,
