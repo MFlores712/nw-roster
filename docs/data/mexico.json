@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-01T16:00:18Z",
+  "updated_at": "2026-12-01T16:10:14Z",
   "baseline": {
     "taken_at": "2026-12-01T14:00:23Z",
     "ranks": {
@@ -263,6 +263,17 @@
       "last_tg": "2026-11-26"
     },
     {
+      "profile_id": 4412109,
+      "tag": "HGB",
+      "clan": "hK",
+      "cur_1v1": 2227,
+      "max_1v1": 2365,
+      "cur_tg": 2122,
+      "max_tg": 2122,
+      "last_1v1": "2026-12-01",
+      "last_tg": "2026-11-21"
+    },
+    {
       "profile_id": 310739,
       "tag": "Don Tonayán",
       "clan": "hK",
@@ -272,22 +283,6 @@
       "max_tg": 1959,
       "last_1v1": "2026-12-01",
       "last_tg": "2026-11-26"
-    },
-    {
-      "profile_id": 4412109,
-      "tag": "HGB",
-      "clan": "hK",
-      "cur_1v1": 2221,
-      "max_1v1": 2365,
-      "cur_tg": 2122,
-      "max_tg": 2122,
-      "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-21",
-      "live": {
-        "match": 524862398,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 5803221,
@@ -528,22 +523,6 @@
       "last_tg": "2026-09-16"
     },
     {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 1933,
-      "max_1v1": 2115,
-      "cur_tg": 1749,
-      "max_tg": 1820,
-      "last_tg": "2026-11-23",
-      "last_1v1": "2026-12-01",
-      "live": {
-        "match": 524863389,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4764520,
       "tag": "BooMBastic_",
       "clan": "KH",
@@ -574,6 +553,22 @@
       "max_tg": 1606,
       "last_1v1": "2026-12-01",
       "last_tg": "2026-12-01"
+    },
+    {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 1924,
+      "max_1v1": 2115,
+      "cur_tg": 1749,
+      "max_tg": 1820,
+      "last_tg": "2026-11-23",
+      "last_1v1": "2026-12-01",
+      "live": {
+        "match": 524866681,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 324005,
