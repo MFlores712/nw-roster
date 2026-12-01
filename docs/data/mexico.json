@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-01T04:05:10Z",
+  "updated_at": "2026-12-01T04:10:13Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -74,17 +74,12 @@
       "profile_id": 5984120,
       "tag": "Combitooo",
       "clan": "Ux",
-      "cur_1v1": 2724,
+      "cur_1v1": 2733,
       "max_1v1": 2790,
       "cur_tg": 1675,
       "max_tg": 1885,
       "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524784279,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 13099159,
@@ -220,10 +215,21 @@
       "last_tg": "2026-11-26"
     },
     {
+      "profile_id": 13138746,
+      "tag": "FraKTal_Black",
+      "clan": "hK",
+      "cur_1v1": 2263,
+      "max_1v1": 2273,
+      "cur_tg": 1908,
+      "max_tg": 2010,
+      "last_1v1": "2026-11-29",
+      "last_tg": "2026-11-29"
+    },
+    {
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
-      "cur_1v1": 2266,
+      "cur_1v1": 2243,
       "max_1v1": 2365,
       "cur_tg": 2122,
       "max_tg": 2122,
@@ -234,17 +240,6 @@
         "game": "1v1 Random Map",
         "format": "1v1"
       }
-    },
-    {
-      "profile_id": 13138746,
-      "tag": "FraKTal_Black",
-      "clan": "hK",
-      "cur_1v1": 2263,
-      "max_1v1": 2273,
-      "cur_tg": 1908,
-      "max_tg": 2010,
-      "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 9031952,
@@ -368,13 +363,7 @@
       "cur_tg": 1900,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524786464,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CL | Stalingrado"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 1947348,
@@ -612,7 +601,12 @@
       "cur_tg": 1727,
       "max_tg": 1737,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-26"
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 524788957,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 233625,
