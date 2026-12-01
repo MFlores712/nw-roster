@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-01T23:00:19Z",
+  "updated_at": "2026-12-01T23:05:19Z",
   "baseline": {
     "taken_at": "2026-12-01T14:00:23Z",
     "ranks": {
@@ -61,7 +61,13 @@
       "cur_tg": 1788,
       "max_tg": 1828,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-09-05"
+      "last_tg": "2026-09-05",
+      "live": {
+        "match": 524944177,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "NuMa | Empire"
+      }
     },
     {
       "profile_id": 2825261,
@@ -195,17 +201,12 @@
       "profile_id": 12722189,
       "tag": "PEGASO",
       "clan": "CLB",
-      "cur_1v1": 1744,
+      "cur_1v1": 1763,
       "max_1v1": 1889,
       "cur_tg": 1756,
       "max_tg": 1855,
       "last_1v1": "2026-12-01",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 524940487,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 2134856,
