@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-01T18:10:14Z",
+  "updated_at": "2026-12-01T18:15:15Z",
   "baseline": {
     "taken_at": "2026-12-01T14:00:23Z",
     "ranks": {
@@ -491,22 +491,6 @@
       "last_tg": "2026-11-29"
     },
     {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 1955,
-      "max_1v1": 2115,
-      "cur_tg": 1749,
-      "max_tg": 1820,
-      "last_tg": "2026-11-23",
-      "last_1v1": "2026-12-01",
-      "live": {
-        "match": 524884716,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2986966,
       "tag": "JPGP",
       "clan": "VL",
@@ -516,6 +500,17 @@
       "max_tg": 1824,
       "last_tg": "2026-12-01",
       "last_1v1": "2026-10-13"
+    },
+    {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 1950,
+      "max_1v1": 2115,
+      "cur_tg": 1749,
+      "max_tg": 1820,
+      "last_tg": "2026-11-23",
+      "last_1v1": "2026-12-01"
     },
     {
       "profile_id": 467847,
