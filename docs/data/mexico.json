@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-01T01:30:17Z",
+  "updated_at": "2026-12-01T01:45:11Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -259,6 +259,16 @@
       "last_tg": "2026-11-26"
     },
     {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2190,
+      "max_1v1": 2331,
+      "cur_tg": 1931,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-01",
+      "last_tg": "2026-11-26"
+    },
+    {
       "profile_id": 757886,
       "tag": "DarK_KnighT_",
       "clan": "VN",
@@ -268,21 +278,6 @@
       "max_tg": 2050,
       "last_1v1": "2026-11-14",
       "last_tg": "2026-11-30"
-    },
-    {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2185,
-      "max_1v1": 2331,
-      "cur_tg": 1931,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 524763254,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 5803221,
@@ -477,7 +472,12 @@
       "cur_tg": 1595,
       "max_tg": 1798,
       "last_1v1": "2026-09-29",
-      "last_tg": "2026-11-30"
+      "last_tg": "2026-11-30",
+      "live": {
+        "match": 524767814,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 3285258,
@@ -510,13 +510,7 @@
       "cur_tg": 1538,
       "max_tg": 1824,
       "last_tg": "2026-11-30",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 524763477,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "eFotboll"
-      }
+      "last_1v1": "2026-10-13"
     },
     {
       "profile_id": 467847,
@@ -553,17 +547,12 @@
     {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 1923,
+      "cur_1v1": 1914,
       "max_1v1": 2003,
       "cur_tg": 1589,
       "max_tg": 1606,
       "last_1v1": "2026-12-01",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 524765477,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 324005,
