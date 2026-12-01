@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-01T02:20:13Z",
+  "updated_at": "2026-12-01T02:25:11Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -38,6 +38,16 @@
       "last_tg": "2026-07-16"
     },
     {
+      "profile_id": 3216208,
+      "tag": "Dimo",
+      "cur_1v1": 2516,
+      "max_1v1": 2623,
+      "cur_tg": 1926,
+      "max_tg": 1946,
+      "last_1v1": "2026-12-01",
+      "last_tg": "2026-11-30"
+    },
+    {
       "profile_id": 9558892,
       "tag": "WilliamS",
       "clan": "LE",
@@ -47,21 +57,6 @@
       "max_tg": 1846,
       "last_1v1": "2026-12-01",
       "last_tg": "2026-11-30"
-    },
-    {
-      "profile_id": 3216208,
-      "tag": "Dimo",
-      "cur_1v1": 2497,
-      "max_1v1": 2623,
-      "cur_tg": 1926,
-      "max_tg": 1946,
-      "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-30",
-      "live": {
-        "match": 524770102,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4706179,
