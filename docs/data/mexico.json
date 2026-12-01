@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-01T05:00:20Z",
+  "updated_at": "2026-12-01T05:15:13Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -101,13 +101,7 @@
       "cur_tg": 2146,
       "max_tg": 2151,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16",
-      "live": {
-        "match": 524794969,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "VENÓN | Mauricio"
-      }
+      "last_tg": "2026-11-16"
     },
     {
       "profile_id": 2920057,
@@ -192,15 +186,10 @@
       "clan": "VENÓN",
       "cur_1v1": 2337,
       "max_1v1": 2377,
-      "cur_tg": 1915,
+      "cur_tg": 1901,
       "max_tg": 1959,
-      "last_tg": "2026-11-08",
-      "last_1v1": "2026-11-09",
-      "live": {
-        "match": 524794969,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-01",
+      "last_1v1": "2026-11-09"
     },
     {
       "profile_id": 9666666,
@@ -350,15 +339,10 @@
       "clan": "nW",
       "cur_1v1": 2103,
       "max_1v1": 2152,
-      "cur_tg": 1805,
+      "cur_tg": 1791,
       "max_tg": 1844,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-21",
-      "live": {
-        "match": 524792217,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 9770338,
@@ -369,7 +353,13 @@
       "cur_tg": 1900,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-11-29"
+      "last_tg": "2026-11-29",
+      "live": {
+        "match": 524796157,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "CL | Stalingrado"
+      }
     },
     {
       "profile_id": 1947348,
@@ -616,14 +606,14 @@
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
-      "cur_1v1": 1817,
+      "cur_1v1": 1803,
       "max_1v1": 1997,
       "cur_tg": 1727,
       "max_tg": 1737,
       "last_1v1": "2026-12-01",
       "last_tg": "2026-11-26",
       "live": {
-        "match": 524792886,
+        "match": 524796359,
         "game": "1v1 Random Map",
         "format": "1v1"
       }

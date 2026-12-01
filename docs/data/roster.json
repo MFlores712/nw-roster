@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2026-12-01T04:35:13Z",
+  "updated_at": "2026-12-01T05:15:13Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -66,15 +66,10 @@
       "country": "Mexico",
       "cur_1v1": 2103,
       "max_1v1": 2152,
-      "cur_tg": 1805,
+      "cur_tg": 1791,
       "max_tg": 1844,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-21",
-      "live": {
-        "match": 524792217,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 1947348,
@@ -93,15 +88,10 @@
       "country": "Peru",
       "cur_1v1": 2060,
       "max_1v1": 2123,
-      "cur_tg": 1622,
+      "cur_tg": 1613,
       "max_tg": 1670,
-      "last_tg": "2026-11-01",
-      "last_1v1": "2026-12-01",
-      "live": {
-        "match": 524792217,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-01",
+      "last_1v1": "2026-12-01"
     },
     {
       "profile_id": 6501299,
