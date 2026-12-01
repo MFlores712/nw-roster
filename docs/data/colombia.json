@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-01T00:45:15Z",
+  "updated_at": "2026-12-01T00:55:10Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -56,7 +56,13 @@
       "cur_tg": 1788,
       "max_tg": 1828,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-09-05"
+      "last_tg": "2026-09-05",
+      "live": {
+        "match": 524759924,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "NuMa | Empire"
+      }
     },
     {
       "profile_id": 2825261,
@@ -176,22 +182,6 @@
       "last_1v1": "2026-11-29"
     },
     {
-      "profile_id": 12722189,
-      "tag": "PEGASO",
-      "clan": "CLB",
-      "cur_1v1": 1782,
-      "max_1v1": 1889,
-      "cur_tg": 1756,
-      "max_tg": 1855,
-      "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524756507,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 5981761,
       "tag": "Alexander the conqueror",
       "clan": "AiM",
@@ -200,6 +190,17 @@
       "cur_tg": 1395,
       "max_tg": 1630,
       "last_1v1": "2026-11-30",
+      "last_tg": "2026-11-29"
+    },
+    {
+      "profile_id": 12722189,
+      "tag": "PEGASO",
+      "clan": "CLB",
+      "cur_1v1": 1770,
+      "max_1v1": 1889,
+      "cur_tg": 1756,
+      "max_tg": 1855,
+      "last_1v1": "2026-12-01",
       "last_tg": "2026-11-29"
     },
     {
