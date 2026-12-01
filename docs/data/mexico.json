@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-01T05:30:13Z",
+  "updated_at": "2026-12-01T05:35:18Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:30Z",
     "ranks": {
@@ -218,17 +218,12 @@
       "profile_id": 310739,
       "tag": "Don Tonayán",
       "clan": "hK",
-      "cur_1v1": 2295,
+      "cur_1v1": 2274,
       "max_1v1": 2484,
       "cur_tg": 1806,
       "max_tg": 1959,
       "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 524796653,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 13138746,
@@ -621,17 +616,12 @@
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
-      "cur_1v1": 1803,
+      "cur_1v1": 1783,
       "max_1v1": 1997,
       "cur_tg": 1727,
       "max_tg": 1737,
       "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 524796359,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-26"
     }
   ],
   "show_top": 45,
