@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-01T16:05:14Z",
+  "updated_at": "2026-12-01T16:15:12Z",
   "baseline": {
     "taken_at": "2026-12-01T14:00:23Z",
     "ranks": {
@@ -38,28 +38,23 @@
       "last_tg": "2026-07-16"
     },
     {
-      "profile_id": 9558892,
-      "tag": "WilliamS",
-      "clan": "LE",
-      "cur_1v1": 2522,
-      "max_1v1": 2522,
-      "cur_tg": 1780,
-      "max_tg": 1846,
-      "last_1v1": "2026-12-01",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 524864938,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 3216208,
       "tag": "Dimo",
       "cur_1v1": 2519,
       "max_1v1": 2623,
       "cur_tg": 1912,
       "max_tg": 1946,
+      "last_1v1": "2026-12-01",
+      "last_tg": "2026-12-01"
+    },
+    {
+      "profile_id": 9558892,
+      "tag": "WilliamS",
+      "clan": "LE",
+      "cur_1v1": 2514,
+      "max_1v1": 2522,
+      "cur_tg": 1780,
+      "max_tg": 1846,
       "last_1v1": "2026-12-01",
       "last_tg": "2026-12-01"
     },
@@ -169,6 +164,17 @@
       "last_tg": "2026-12-01"
     },
     {
+      "profile_id": 4167535,
+      "tag": "Dia franptom",
+      "clan": "LE",
+      "cur_1v1": 1972,
+      "max_1v1": 2001,
+      "cur_tg": 1438,
+      "max_tg": 1581,
+      "last_1v1": "2026-12-01",
+      "last_tg": "2026-11-19"
+    },
+    {
       "profile_id": 13518993,
       "tag": "Tatanos",
       "cur_1v1": 1968,
@@ -177,22 +183,6 @@
       "max_tg": 1703,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-11-21"
-    },
-    {
-      "profile_id": 4167535,
-      "tag": "Dia franptom",
-      "clan": "LE",
-      "cur_1v1": 1958,
-      "max_1v1": 2001,
-      "cur_tg": 1438,
-      "max_tg": 1581,
-      "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-19",
-      "live": {
-        "match": 524862625,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4234652,
