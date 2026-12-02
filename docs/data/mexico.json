@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T22:00:20Z",
+  "updated_at": "2026-12-02T22:05:11Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -98,15 +98,10 @@
       "clan": "Ux",
       "cur_1v1": 2640,
       "max_1v1": 2703,
-      "cur_tg": 2114,
+      "cur_tg": 2119,
       "max_tg": 2254,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525131036,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 9449579,
@@ -567,6 +562,17 @@
       }
     },
     {
+      "profile_id": 2926018,
+      "tag": "PerezPodrido",
+      "clan": "SotC",
+      "cur_1v1": 1910,
+      "max_1v1": 2039,
+      "cur_tg": 1804,
+      "max_tg": 1888,
+      "last_1v1": "2026-12-02",
+      "last_tg": "2026-12-02"
+    },
+    {
       "profile_id": 324005,
       "tag": "Lord Farquaad",
       "clan": "VN",
@@ -592,22 +598,6 @@
       "max_tg": 1805,
       "last_tg": "2026-11-28",
       "last_1v1": "2026-10-16"
-    },
-    {
-      "profile_id": 2926018,
-      "tag": "PerezPodrido",
-      "clan": "SotC",
-      "cur_1v1": 1893,
-      "max_1v1": 2039,
-      "cur_tg": 1804,
-      "max_tg": 1888,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525130688,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13241217,
