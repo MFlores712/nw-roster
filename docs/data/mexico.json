@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T19:25:12Z",
+  "updated_at": "2026-12-02T19:30:17Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -295,15 +295,10 @@
       "clan": "nW",
       "cur_1v1": 2222,
       "max_1v1": 2348,
-      "cur_tg": 1860,
+      "cur_tg": 1851,
       "max_tg": 1907,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525100855,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 757886,
@@ -314,7 +309,12 @@
       "cur_tg": 1949,
       "max_tg": 2050,
       "last_1v1": "2026-11-14",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525104976,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2850920,
@@ -369,13 +369,7 @@
       "cur_tg": 1934,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525098839,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 1947348,
@@ -408,7 +402,12 @@
       "cur_tg": 1824,
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525105134,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 400111,
@@ -585,7 +584,12 @@
       "cur_tg": 1855,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525104976,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12472496,
