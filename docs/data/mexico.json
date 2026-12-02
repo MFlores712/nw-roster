@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T22:05:11Z",
+  "updated_at": "2026-12-02T22:10:13Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -101,7 +101,12 @@
       "cur_tg": 2119,
       "max_tg": 2254,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525135705,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 9449579,
@@ -353,13 +358,7 @@
       "cur_tg": 1934,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525131879,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 1947348,
@@ -555,7 +554,7 @@
       "last_tg": "2026-10-16",
       "last_1v1": "2026-09-18",
       "live": {
-        "match": 525133368,
+        "match": 525135957,
         "game": "Quick Play 1v1 Random Map",
         "format": "1v1",
         "account": "James P. Solivan"
@@ -603,17 +602,12 @@
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
-      "cur_1v1": 1867,
+      "cur_1v1": 1888,
       "max_1v1": 1997,
       "cur_tg": 1727,
       "max_tg": 1737,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 525129638,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 233625,
