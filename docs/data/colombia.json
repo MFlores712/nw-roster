@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-02T00:40:12Z",
+  "updated_at": "2026-12-02T00:45:11Z",
   "baseline": {
     "taken_at": "2026-12-01T14:00:23Z",
     "ranks": {
@@ -200,17 +200,12 @@
     {
       "profile_id": 2134856,
       "tag": "Jacko",
-      "cur_1v1": 1729,
+      "cur_1v1": 1742,
       "max_1v1": 1867,
       "cur_tg": 1119,
       "max_tg": 1119,
-      "last_1v1": "2026-11-25",
-      "last_tg": "2025-03-14",
-      "live": {
-        "match": 524955132,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-02",
+      "last_tg": "2025-03-14"
     }
   ],
   "show_top": 15
