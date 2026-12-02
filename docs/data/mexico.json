@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T23:20:14Z",
+  "updated_at": "2026-12-02T23:25:10Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -101,7 +101,12 @@
       "cur_tg": 2126,
       "max_tg": 2254,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525147309,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 9449579,
@@ -162,7 +167,12 @@
       "cur_tg": 1891,
       "max_tg": 1974,
       "last_1v1": "2026-11-26",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525147380,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2295504,
@@ -186,7 +196,7 @@
       "last_tg": "2026-10-26",
       "last_1v1": "2026-10-24",
       "live": {
-        "match": 525142678,
+        "match": 525147703,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "hK | RanDoM"
@@ -452,15 +462,10 @@
       "tag": "__Chino",
       "cur_1v1": 2010,
       "max_1v1": 2010,
-      "cur_tg": 1610,
-      "max_tg": 1610,
+      "cur_tg": 1625,
+      "max_tg": 1625,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525143746,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 278380,
@@ -583,20 +588,26 @@
       "last_tg": "2026-12-02"
     },
     {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1915,
+      "max_1v1": 1997,
+      "cur_tg": 1727,
+      "max_tg": 1737,
+      "last_1v1": "2026-12-02",
+      "last_tg": "2026-11-26"
+    },
+    {
       "profile_id": 324005,
       "tag": "Lord Farquaad",
       "clan": "VN",
       "cur_1v1": 1909,
       "max_1v1": 1929,
-      "cur_tg": 1847,
+      "cur_tg": 1852,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525144886,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 12472496,
@@ -608,22 +619,6 @@
       "max_tg": 1805,
       "last_tg": "2026-11-28",
       "last_1v1": "2026-10-16"
-    },
-    {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1899,
-      "max_1v1": 1997,
-      "cur_tg": 1727,
-      "max_tg": 1737,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 525143719,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 233625,
