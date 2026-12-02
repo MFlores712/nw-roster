@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T23:00:16Z",
+  "updated_at": "2026-12-02T23:05:11Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -167,7 +167,12 @@
       "cur_tg": 1885,
       "max_tg": 1974,
       "last_1v1": "2026-11-26",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525144305,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2295504,
@@ -301,15 +306,10 @@
       "clan": "nW",
       "cur_1v1": 2222,
       "max_1v1": 2348,
-      "cur_tg": 1851,
+      "cur_tg": 1835,
       "max_tg": 1907,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525139955,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 757886,
@@ -323,22 +323,6 @@
       "last_tg": "2026-12-02"
     },
     {
-      "profile_id": 2850920,
-      "tag": "Chimtzin",
-      "clan": "Ux",
-      "cur_1v1": 2134,
-      "max_1v1": 2176,
-      "cur_tg": 1618,
-      "max_tg": 1820,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 525141406,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2934597,
       "tag": "Sgt.Pepper",
       "clan": "nW",
@@ -348,6 +332,17 @@
       "max_tg": 1747,
       "last_1v1": "2026-12-02",
       "last_tg": "2026-11-24"
+    },
+    {
+      "profile_id": 2850920,
+      "tag": "Chimtzin",
+      "clan": "Ux",
+      "cur_1v1": 2124,
+      "max_1v1": 2176,
+      "cur_tg": 1618,
+      "max_tg": 1820,
+      "last_1v1": "2026-12-02",
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 917863,
