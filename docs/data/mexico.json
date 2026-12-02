@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T18:25:13Z",
+  "updated_at": "2026-12-02T18:30:19Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -63,14 +63,14 @@
       "profile_id": 2776293,
       "tag": "Kingstone",
       "clan": "Oni",
-      "cur_1v1": 2738,
+      "cur_1v1": 2719,
       "max_1v1": 2867,
       "cur_tg": 2152,
       "max_tg": 2169,
       "last_tg": "2026-10-08",
       "last_1v1": "2026-12-02",
       "live": {
-        "match": 525088739,
+        "match": 525093463,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -228,7 +228,12 @@
       "cur_tg": 1806,
       "max_tg": 1959,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-11-26"
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 525093588,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9031952,
@@ -569,7 +574,7 @@
       "last_tg": "2026-10-16",
       "last_1v1": "2026-09-18",
       "live": {
-        "match": 525088303,
+        "match": 525093824,
         "game": "Quick Play 1v1 Random Map",
         "format": "1v1",
         "account": "James P. Solivan"
@@ -577,7 +582,7 @@
     },
     {
       "profile_id": 324005,
-      "tag": "Dry",
+      "tag": "Lord Farquaad",
       "clan": "VN",
       "cur_1v1": 1909,
       "max_1v1": 1929,
@@ -626,17 +631,12 @@
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
-      "cur_1v1": 1808,
+      "cur_1v1": 1824,
       "max_1v1": 1997,
       "cur_tg": 1727,
       "max_tg": 1737,
-      "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 525091106,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-02",
+      "last_tg": "2026-11-26"
     }
   ],
   "show_top": 45,
