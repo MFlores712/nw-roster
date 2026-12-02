@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T18:40:15Z",
+  "updated_at": "2026-12-02T18:45:14Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -225,6 +225,16 @@
       "last_tg": "2026-11-29"
     },
     {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2256,
+      "max_1v1": 2331,
+      "cur_tg": 1931,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-02",
+      "last_tg": "2026-11-26"
+    },
+    {
       "profile_id": 310739,
       "tag": "Don Tonayán",
       "clan": "hK",
@@ -236,21 +246,6 @@
       "last_tg": "2026-11-26",
       "live": {
         "match": 525093588,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2244,
-      "max_1v1": 2331,
-      "cur_tg": 1931,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 525090984,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
