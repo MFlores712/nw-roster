@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T00:00:18Z",
+  "updated_at": "2026-12-02T00:05:12Z",
   "baseline": {
     "taken_at": "2026-12-01T14:00:23Z",
     "ranks": {
@@ -183,13 +183,7 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24",
-      "live": {
-        "match": 524950940,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "hK | RanDoM"
-      }
+      "last_1v1": "2026-10-24"
     },
     {
       "profile_id": 12723994,
@@ -323,6 +317,17 @@
       "last_tg": "2026-11-24"
     },
     {
+      "profile_id": 2850920,
+      "tag": "Chimtzin",
+      "clan": "Ux",
+      "cur_1v1": 2134,
+      "max_1v1": 2176,
+      "cur_tg": 1618,
+      "max_tg": 1820,
+      "last_1v1": "2026-12-02",
+      "last_tg": "2026-11-29"
+    },
+    {
       "profile_id": 917863,
       "tag": "Romell13",
       "clan": "hK",
@@ -332,22 +337,6 @@
       "max_tg": 1838,
       "last_1v1": "2026-11-26",
       "last_tg": "2026-11-05"
-    },
-    {
-      "profile_id": 2850920,
-      "tag": "Chimtzin",
-      "clan": "Ux",
-      "cur_1v1": 2116,
-      "max_1v1": 2176,
-      "cur_tg": 1618,
-      "max_tg": 1820,
-      "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 524950616,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2876835,
