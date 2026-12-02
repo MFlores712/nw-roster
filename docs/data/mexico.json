@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T20:10:11Z",
+  "updated_at": "2026-12-02T20:15:12Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -117,7 +117,13 @@
       "cur_tg": 2146,
       "max_tg": 2151,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16"
+      "last_tg": "2026-11-16",
+      "live": {
+        "match": 525112697,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "VENÓN | Mauricio"
+      }
     },
     {
       "profile_id": 401359,
@@ -303,12 +309,7 @@
       "cur_tg": 1924,
       "max_tg": 2050,
       "last_1v1": "2026-11-14",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525104976,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 2850920,
@@ -402,7 +403,12 @@
       "cur_tg": 1802,
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525113077,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 400111,
@@ -455,7 +461,12 @@
       "cur_tg": 1672,
       "max_tg": 1865,
       "last_tg": "2026-12-01",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 525112526,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 3254820,
@@ -525,7 +536,12 @@
       "cur_tg": 1558,
       "max_tg": 1824,
       "last_tg": "2026-12-02",
-      "last_1v1": "2026-10-13"
+      "last_1v1": "2026-10-13",
+      "live": {
+        "match": 525112526,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 467847,
@@ -590,12 +606,7 @@
       "cur_tg": 1832,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525104976,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 12472496,
@@ -628,7 +639,12 @@
       "cur_tg": 1804,
       "max_tg": 1888,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525113510,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 233625,
