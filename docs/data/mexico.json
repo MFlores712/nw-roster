@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T20:40:14Z",
+  "updated_at": "2026-12-02T20:45:14Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -551,7 +551,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 525119724,
+        "game": "Quick Play 1v1 Random Map",
+        "format": "1v1",
+        "account": "James P. Solivan"
+      }
     },
     {
       "profile_id": 358501,
@@ -592,6 +598,17 @@
       "last_1v1": "2026-10-16"
     },
     {
+      "profile_id": 2926018,
+      "tag": "PerezPodrido",
+      "clan": "SotC",
+      "cur_1v1": 1864,
+      "max_1v1": 2039,
+      "cur_tg": 1804,
+      "max_tg": 1888,
+      "last_1v1": "2026-12-02",
+      "last_tg": "2026-12-02"
+    },
+    {
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
@@ -601,22 +618,6 @@
       "max_tg": 1737,
       "last_1v1": "2026-12-02",
       "last_tg": "2026-11-26"
-    },
-    {
-      "profile_id": 2926018,
-      "tag": "PerezPodrido",
-      "clan": "SotC",
-      "cur_1v1": 1845,
-      "max_1v1": 2039,
-      "cur_tg": 1804,
-      "max_tg": 1888,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525113510,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 233625,
