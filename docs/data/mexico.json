@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T03:50:17Z",
+  "updated_at": "2026-12-02T04:00:18Z",
   "baseline": {
     "taken_at": "2026-12-01T14:00:23Z",
     "ranks": {
@@ -458,21 +458,6 @@
       "last_1v1": "2026-10-24"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1971,
-      "max_1v1": 2003,
-      "cur_tg": 1585,
-      "max_tg": 1606,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 524986187,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -515,6 +500,21 @@
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
       "last_tg": "2026-11-29"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1959,
+      "max_1v1": 2003,
+      "cur_tg": 1585,
+      "max_tg": 1606,
+      "last_1v1": "2026-12-02",
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 524989092,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2986966,
