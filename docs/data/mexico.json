@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T19:20:14Z",
+  "updated_at": "2026-12-02T19:25:12Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -464,6 +464,16 @@
       "last_1v1": "2026-11-25"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1992,
+      "max_1v1": 2003,
+      "cur_tg": 1585,
+      "max_tg": 1606,
+      "last_1v1": "2026-12-02",
+      "last_tg": "2026-12-02"
+    },
+    {
       "profile_id": 6501299,
       "tag": "ShutAzarquay",
       "clan": "nW",
@@ -486,21 +496,6 @@
       "last_1v1": "2026-12-02",
       "live": {
         "match": 525102174,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1975,
-      "max_1v1": 2003,
-      "cur_tg": 1585,
-      "max_tg": 1606,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525097230,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
