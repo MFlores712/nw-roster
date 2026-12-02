@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-02T01:10:12Z",
+  "updated_at": "2026-12-02T01:20:13Z",
   "baseline": {
     "taken_at": "2026-12-01T14:00:23Z",
     "ranks": {
@@ -56,7 +56,12 @@
       "cur_tg": 1760,
       "max_tg": 1846,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-01"
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 524964160,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4706179,
@@ -94,17 +99,12 @@
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "nW",
-      "cur_1v1": 2065,
+      "cur_1v1": 2050,
       "max_1v1": 2123,
       "cur_tg": 1613,
       "max_tg": 1670,
       "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-02",
-      "live": {
-        "match": 524960153,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-02"
     },
     {
       "profile_id": 12167914,
@@ -115,7 +115,13 @@
       "cur_tg": 2022,
       "max_tg": 2022,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-11-26"
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 524964977,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "CL_lorecs_diavlo"
+      }
     },
     {
       "profile_id": 6090060,
