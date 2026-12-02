@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T19:50:12Z",
+  "updated_at": "2026-12-02T19:55:13Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -178,13 +178,7 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24",
-      "live": {
-        "match": 525102858,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "hK | RanDoM"
-      }
+      "last_1v1": "2026-10-24"
     },
     {
       "profile_id": 12723994,
@@ -366,7 +360,7 @@
       "last_1v1": "2026-11-17",
       "last_tg": "2026-12-02",
       "live": {
-        "match": 525107623,
+        "match": 525110176,
         "game": "Team Random Map",
         "format": "4v4",
         "account": "SynfonY17"
@@ -471,7 +465,12 @@
       "cur_tg": 1585,
       "max_tg": 1606,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525110182,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 6501299,
