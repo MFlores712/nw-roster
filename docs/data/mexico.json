@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T19:15:14Z",
+  "updated_at": "2026-12-02T19:20:14Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -63,14 +63,14 @@
       "profile_id": 2776293,
       "tag": "Kingstone",
       "clan": "Oni",
-      "cur_1v1": 2735,
+      "cur_1v1": 2750,
       "max_1v1": 2867,
       "cur_tg": 2152,
       "max_tg": 2169,
       "last_tg": "2026-10-08",
       "last_1v1": "2026-12-02",
       "live": {
-        "match": 525098463,
+        "match": 525103453,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -84,12 +84,7 @@
       "cur_tg": 1700,
       "max_tg": 1885,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 525099090,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 13099159,
@@ -188,7 +183,13 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24"
+      "last_1v1": "2026-10-24",
+      "live": {
+        "match": 525102858,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "hK | RanDoM"
+      }
     },
     {
       "profile_id": 12723994,
@@ -310,15 +311,10 @@
       "clan": "VN",
       "cur_1v1": 2189,
       "max_1v1": 2301,
-      "cur_tg": 1936,
+      "cur_tg": 1949,
       "max_tg": 2050,
       "last_1v1": "2026-11-14",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525095800,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 2850920,
@@ -591,15 +587,10 @@
       "clan": "VN",
       "cur_1v1": 1909,
       "max_1v1": 1929,
-      "cur_tg": 1839,
+      "cur_tg": 1855,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 525095800,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 12472496,
@@ -611,6 +602,17 @@
       "max_tg": 1805,
       "last_tg": "2026-11-28",
       "last_1v1": "2026-10-16"
+    },
+    {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1851,
+      "max_1v1": 1997,
+      "cur_tg": 1727,
+      "max_tg": 1737,
+      "last_1v1": "2026-12-02",
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 2926018,
@@ -636,22 +638,6 @@
       "max_tg": 1871,
       "last_tg": "2026-09-28",
       "last_1v1": "2026-10-12"
-    },
-    {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1824,
-      "max_1v1": 1997,
-      "cur_tg": 1727,
-      "max_tg": 1737,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 525098306,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     }
   ],
   "show_top": 45,
