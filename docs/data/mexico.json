@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T02:00:17Z",
+  "updated_at": "2026-12-02T02:05:11Z",
   "baseline": {
     "taken_at": "2026-12-01T14:00:23Z",
     "ranks": {
@@ -123,7 +123,12 @@
       "cur_tg": 2088,
       "max_tg": 2190,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-29"
+      "last_tg": "2026-11-29",
+      "live": {
+        "match": 524971876,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 4221810,
@@ -552,7 +557,12 @@
       "cur_tg": 1678,
       "max_tg": 1813,
       "last_tg": "2026-12-02",
-      "last_1v1": "2026-11-28"
+      "last_1v1": "2026-11-28",
+      "live": {
+        "match": 524971964,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2969449,
@@ -591,14 +601,14 @@
       "profile_id": 2926018,
       "tag": "PerezPodrido",
       "clan": "SotC",
-      "cur_1v1": 1861,
+      "cur_1v1": 1846,
       "max_1v1": 2039,
       "cur_tg": 1745,
       "max_tg": 1888,
       "last_1v1": "2026-12-02",
       "last_tg": "2026-12-01",
       "live": {
-        "match": 524968173,
+        "match": 524972238,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
