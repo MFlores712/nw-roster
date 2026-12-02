@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-02T17:00:21Z",
+  "updated_at": "2026-12-02T17:05:17Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -68,7 +68,12 @@
       "cur_tg": 2152,
       "max_tg": 2169,
       "last_tg": "2026-10-08",
-      "last_1v1": "2026-12-02"
+      "last_1v1": "2026-12-02",
+      "live": {
+        "match": 525079101,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 5984120,
@@ -263,22 +268,6 @@
       "last_tg": "2026-11-26"
     },
     {
-      "profile_id": 310739,
-      "tag": "Don Tonayán",
-      "clan": "hK",
-      "cur_1v1": 2231,
-      "max_1v1": 2484,
-      "cur_tg": 1806,
-      "max_tg": 1959,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 525075159,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
@@ -288,6 +277,22 @@
       "max_tg": 2122,
       "last_1v1": "2026-12-01",
       "last_tg": "2026-11-21"
+    },
+    {
+      "profile_id": 310739,
+      "tag": "Don Tonayán",
+      "clan": "hK",
+      "cur_1v1": 2216,
+      "max_1v1": 2484,
+      "cur_tg": 1806,
+      "max_tg": 1959,
+      "last_1v1": "2026-12-02",
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 525079290,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3816609,
