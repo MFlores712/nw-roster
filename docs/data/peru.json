@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T03:45:20Z",
+  "updated_at": "2026-12-03T03:50:14Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -83,14 +83,14 @@
     {
       "profile_id": 3244108,
       "tag": "Legendario",
-      "cur_1v1": 2085,
+      "cur_1v1": 2095,
       "max_1v1": 2174,
       "cur_tg": 1678,
       "max_tg": 1834,
-      "last_1v1": "2026-12-02",
+      "last_1v1": "2026-12-03",
       "last_tg": "2026-12-01",
       "live": {
-        "match": 525184243,
+        "match": 525186322,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -192,17 +192,12 @@
     {
       "profile_id": 4234652,
       "tag": "_The_Oldergold",
-      "cur_1v1": 1947,
+      "cur_1v1": 1937,
       "max_1v1": 1995,
       "cur_tg": 1537,
       "max_tg": 1719,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 525184243,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 4210400,
