@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-03T18:20:16Z",
+  "updated_at": "2026-12-03T18:25:10Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -112,7 +112,13 @@
       "cur_tg": 2146,
       "max_tg": 2151,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16"
+      "last_tg": "2026-11-16",
+      "live": {
+        "match": 525289373,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "VENÓN | Mauricio"
+      }
     },
     {
       "profile_id": 401359,
