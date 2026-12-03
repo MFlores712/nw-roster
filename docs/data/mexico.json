@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-03T19:25:21Z",
+  "updated_at": "2026-12-03T19:30:16Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -226,6 +226,21 @@
       "last_tg": "2026-11-26"
     },
     {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2268,
+      "max_1v1": 2331,
+      "cur_tg": 1931,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 525302166,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 13138746,
       "tag": "FraKTal_Black",
       "clan": "hK",
@@ -235,21 +250,6 @@
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
       "last_tg": "2026-12-03"
-    },
-    {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2256,
-      "max_1v1": 2331,
-      "cur_tg": 1931,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 525299396,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1485562,
@@ -279,15 +279,10 @@
       "clan": "VN",
       "cur_1v1": 2204,
       "max_1v1": 2301,
-      "cur_tg": 1928,
+      "cur_tg": 1914,
       "max_tg": 2050,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525294253,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 5803221,
@@ -404,15 +399,10 @@
       "clan": "SotC",
       "cur_1v1": 2060,
       "max_1v1": 2098,
-      "cur_tg": 1817,
+      "cur_tg": 1826,
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525295129,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 400111,
