@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T18:55:10Z",
+  "updated_at": "2026-12-03T19:00:19Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -42,14 +42,14 @@
       "tag": "Dimo",
       "cur_1v1": 2534,
       "max_1v1": 2623,
-      "cur_tg": 1881,
+      "cur_tg": 1863,
       "max_tg": 1946,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-01",
+      "last_tg": "2026-12-03",
       "live": {
-        "match": 525291390,
+        "match": 525296232,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "2v2"
       }
     },
     {
@@ -122,15 +122,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1764,
+      "cur_tg": 1772,
       "max_tg": 1840,
       "last_tg": "2026-12-03",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 525292008,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 633255,
@@ -140,7 +135,12 @@
       "cur_tg": 1706,
       "max_tg": 1843,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-01"
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 525295934,
+        "game": "Team Death Match",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2366434,
