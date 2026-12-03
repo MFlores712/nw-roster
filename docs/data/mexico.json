@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-03T00:20:16Z",
+  "updated_at": "2026-12-03T00:25:12Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -101,7 +101,12 @@
       "cur_tg": 2130,
       "max_tg": 2254,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525155866,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 9449579,
@@ -112,13 +117,7 @@
       "cur_tg": 2146,
       "max_tg": 2151,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16",
-      "live": {
-        "match": 525152439,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "VENÓN | Mauricio"
-      }
+      "last_tg": "2026-11-16"
     },
     {
       "profile_id": 401359,
@@ -315,17 +314,12 @@
       "profile_id": 2850920,
       "tag": "Chimtzin",
       "clan": "Ux",
-      "cur_1v1": 2134,
+      "cur_1v1": 2142,
       "max_1v1": 2176,
       "cur_tg": 1618,
       "max_tg": 1820,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 525152906,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 2934597,
@@ -434,7 +428,12 @@
       "cur_tg": 1823,
       "max_tg": 1997,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-27"
+      "last_tg": "2026-11-27",
+      "live": {
+        "match": 525155824,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2291749,
