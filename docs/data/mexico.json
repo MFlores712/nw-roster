@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-03T21:20:12Z",
+  "updated_at": "2026-12-03T21:25:10Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -268,15 +268,10 @@
       "clan": "VN",
       "cur_1v1": 2204,
       "max_1v1": 2301,
-      "cur_tg": 1922,
+      "cur_tg": 1940,
       "max_tg": 2050,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525316277,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 5803221,
@@ -435,15 +430,10 @@
       "clan": "VN",
       "cur_1v1": 2015,
       "max_1v1": 2121,
-      "cur_tg": 1835,
+      "cur_tg": 1856,
       "max_tg": 1997,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525316277,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 2291749,
@@ -499,22 +489,6 @@
       "last_tg": "2026-12-03"
     },
     {
-      "profile_id": 2926018,
-      "tag": "PerezPodrido",
-      "clan": "SotC",
-      "cur_1v1": 1961,
-      "max_1v1": 2039,
-      "cur_tg": 1830,
-      "max_tg": 1888,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525317743,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 3285258,
       "tag": "Kiss",
       "clan": "MZTK",
@@ -546,6 +520,17 @@
       "max_tg": 1824,
       "last_tg": "2026-12-03",
       "last_1v1": "2026-10-13"
+    },
+    {
+      "profile_id": 2926018,
+      "tag": "PerezPodrido",
+      "clan": "SotC",
+      "cur_1v1": 1951,
+      "max_1v1": 2039,
+      "cur_tg": 1830,
+      "max_tg": 1888,
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 358501,
