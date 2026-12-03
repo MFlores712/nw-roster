@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T14:40:14Z",
+  "updated_at": "2026-12-03T14:55:19Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -133,6 +133,17 @@
       "last_tg": "2026-12-01"
     },
     {
+      "profile_id": 4167535,
+      "tag": "Dia franptom",
+      "clan": "LE",
+      "cur_1v1": 1994,
+      "max_1v1": 2001,
+      "cur_tg": 1438,
+      "max_tg": 1581,
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-11-19"
+    },
+    {
       "profile_id": 2366434,
       "via": {
         "id": 3265324,
@@ -151,22 +162,6 @@
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "CTM | Lelouch ELO bajito"
-      }
-    },
-    {
-      "profile_id": 4167535,
-      "tag": "Dia franptom",
-      "clan": "LE",
-      "cur_1v1": 1976,
-      "max_1v1": 2001,
-      "cur_tg": 1438,
-      "max_tg": 1581,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-11-19",
-      "live": {
-        "match": 525252231,
-        "game": "1v1 Random Map",
-        "format": "1v1"
       }
     },
     {
