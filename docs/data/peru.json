@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T02:25:10Z",
+  "updated_at": "2026-12-03T02:30:16Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -150,17 +150,12 @@
     {
       "profile_id": 633255,
       "tag": "Tempo",
-      "cur_1v1": 1982,
+      "cur_1v1": 1976,
       "max_1v1": 2177,
       "cur_tg": 1706,
       "max_tg": 1843,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 525171118,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 4229962,
