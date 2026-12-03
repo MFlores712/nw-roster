@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-03T00:40:13Z",
+  "updated_at": "2026-12-03T00:45:21Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -174,17 +174,12 @@
       "profile_id": 12722189,
       "tag": "PEGASO",
       "clan": "CLB",
-      "cur_1v1": 1791,
+      "cur_1v1": 1802,
       "max_1v1": 1889,
       "cur_tg": 1691,
       "max_tg": 1855,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525155268,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 12930522,
