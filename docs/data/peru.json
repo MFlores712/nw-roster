@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T17:45:12Z",
+  "updated_at": "2026-12-03T17:50:13Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -135,7 +135,12 @@
       "cur_tg": 1706,
       "max_tg": 1843,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-01"
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 525282799,
+        "game": "Team Death Match",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 2366434,
