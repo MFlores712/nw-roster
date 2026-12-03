@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T16:50:15Z",
+  "updated_at": "2026-12-03T17:00:20Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -122,15 +122,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1776,
+      "cur_tg": 1787,
       "max_tg": 1840,
       "last_tg": "2026-12-03",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 525271907,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 633255,
@@ -150,18 +145,23 @@
       },
       "tag": "Lelouch",
       "clan": "CTM",
-      "cur_1v1": 1974,
+      "cur_1v1": 1992,
       "max_1v1": 2222,
       "cur_tg": 1799,
       "max_tg": 1851,
       "last_tg": "2026-12-03",
+      "last_1v1": "2026-12-03"
+    },
+    {
+      "profile_id": 4167535,
+      "tag": "Dia franptom",
+      "clan": "LE",
+      "cur_1v1": 1973,
+      "max_1v1": 2001,
+      "cur_tg": 1438,
+      "max_tg": 1581,
       "last_1v1": "2026-12-03",
-      "live": {
-        "match": 525272294,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | Lelouch ELO bajito"
-      }
+      "last_tg": "2026-11-19"
     },
     {
       "profile_id": 4229962,
@@ -183,22 +183,6 @@
       "max_tg": 1703,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-11-21"
-    },
-    {
-      "profile_id": 4167535,
-      "tag": "Dia franptom",
-      "clan": "LE",
-      "cur_1v1": 1958,
-      "max_1v1": 2001,
-      "cur_tg": 1438,
-      "max_tg": 1581,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-11-19",
-      "live": {
-        "match": 525271816,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4234652,
@@ -230,13 +214,7 @@
       "cur_tg": 1533,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525273260,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | VaccumDestroyer"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 3034651,
