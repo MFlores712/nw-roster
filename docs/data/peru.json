@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T16:10:13Z",
+  "updated_at": "2026-12-03T16:15:24Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -138,22 +138,6 @@
       "last_tg": "2026-12-01"
     },
     {
-      "profile_id": 4167535,
-      "tag": "Dia franptom",
-      "clan": "LE",
-      "cur_1v1": 1993,
-      "max_1v1": 2001,
-      "cur_tg": 1438,
-      "max_tg": 1581,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-11-19",
-      "live": {
-        "match": 525265012,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2366434,
       "via": {
         "id": 3265324,
@@ -174,14 +158,30 @@
       "clan": "LvSP",
       "cur_1v1": 1972,
       "max_1v1": 2139,
-      "cur_tg": 1462,
+      "cur_tg": 1478,
       "max_tg": 1719,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-01",
+      "last_tg": "2026-12-03",
       "live": {
-        "match": 525262193,
+        "match": 525267602,
         "game": "Team Random Map",
         "format": "4v4"
+      }
+    },
+    {
+      "profile_id": 4167535,
+      "tag": "Dia franptom",
+      "clan": "LE",
+      "cur_1v1": 1970,
+      "max_1v1": 2001,
+      "cur_tg": 1438,
+      "max_tg": 1581,
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-11-19",
+      "live": {
+        "match": 525267550,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
