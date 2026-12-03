@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T02:00:18Z",
+  "updated_at": "2026-12-03T02:05:11Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -53,15 +53,10 @@
       "clan": "LE",
       "cur_1v1": 2468,
       "max_1v1": 2522,
-      "cur_tg": 1760,
+      "cur_tg": 1744,
       "max_tg": 1846,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 525166096,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 4706179,
@@ -150,17 +145,12 @@
     {
       "profile_id": 633255,
       "tag": "Tempo",
-      "cur_1v1": 1997,
+      "cur_1v1": 1982,
       "max_1v1": 2177,
       "cur_tg": 1706,
       "max_tg": 1843,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 525168249,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 4229962,
