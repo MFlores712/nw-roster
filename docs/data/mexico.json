@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-03T18:00:20Z",
+  "updated_at": "2026-12-03T18:10:13Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -184,13 +184,7 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24",
-      "live": {
-        "match": 525282384,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "hK | RanDoM"
-      }
+      "last_1v1": "2026-10-24"
     },
     {
       "profile_id": 12723994,
@@ -422,21 +416,6 @@
       "last_1v1": "2026-03-21"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 2023,
-      "max_1v1": 2023,
-      "cur_tg": 1628,
-      "max_tg": 1628,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525282874,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1249720,
       "tag": "Lice_Slide",
       "clan": "VN",
@@ -446,6 +425,16 @@
       "max_tg": 1997,
       "last_1v1": "2026-12-03",
       "last_tg": "2026-11-27"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 2015,
+      "max_1v1": 2023,
+      "cur_tg": 1628,
+      "max_tg": 1628,
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 2291749,
