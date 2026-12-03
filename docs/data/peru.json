@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T02:15:12Z",
+  "updated_at": "2026-12-03T02:20:11Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -56,7 +56,12 @@
       "cur_tg": 1744,
       "max_tg": 1846,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525172689,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 4706179,
@@ -219,13 +224,7 @@
       "cur_tg": 1533,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525169781,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | VaccumDestroyer"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 3034651,
