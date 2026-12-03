@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-03T16:45:15Z",
+  "updated_at": "2026-12-03T17:10:12Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -474,6 +474,16 @@
       "last_tg": "2026-12-03"
     },
     {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1961,
+      "max_1v1": 2078,
+      "cur_tg": 1648,
+      "max_tg": 1755,
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-09-16"
+    },
+    {
       "profile_id": 2926018,
       "tag": "PerezPodrido",
       "clan": "SotC",
@@ -516,21 +526,6 @@
       "max_tg": 1824,
       "last_tg": "2026-12-03",
       "last_1v1": "2026-10-13"
-    },
-    {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1949,
-      "max_1v1": 2078,
-      "cur_tg": 1648,
-      "max_tg": 1755,
-      "last_1v1": "2026-12-01",
-      "last_tg": "2026-09-16",
-      "live": {
-        "match": 525272080,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 358501,
