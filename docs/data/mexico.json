@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-03T02:30:16Z",
+  "updated_at": "2026-12-03T02:40:12Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -270,7 +270,12 @@
       "cur_tg": 1807,
       "max_tg": 2024,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525175959,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4412109,
@@ -431,6 +436,16 @@
       "last_1v1": "2026-03-21"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 2023,
+      "max_1v1": 2023,
+      "cur_tg": 1625,
+      "max_tg": 1625,
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-12-02"
+    },
+    {
       "profile_id": 1249720,
       "tag": "Lice_Slide",
       "clan": "VN",
@@ -450,21 +465,6 @@
       "max_tg": 1705,
       "last_1v1": "2026-11-21",
       "last_tg": "2026-11-20"
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 2010,
-      "max_1v1": 2010,
-      "cur_tg": 1625,
-      "max_tg": 1625,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525170936,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 278380,
@@ -554,36 +554,15 @@
       "last_1v1": "2026-12-03"
     },
     {
-      "profile_id": 2926018,
-      "tag": "PerezPodrido",
-      "clan": "SotC",
-      "cur_1v1": 1941,
-      "max_1v1": 2039,
-      "cur_tg": 1804,
-      "max_tg": 1888,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525170936,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4764520,
       "tag": "BooMBastic_",
       "clan": "KH",
       "cur_1v1": 1932,
       "max_1v1": 2060,
-      "cur_tg": 1668,
+      "cur_tg": 1680,
       "max_tg": 1813,
       "last_tg": "2026-12-03",
-      "last_1v1": "2026-11-28",
-      "live": {
-        "match": 525174554,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-11-28"
     },
     {
       "profile_id": 2969449,
@@ -594,12 +573,22 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18",
+      "last_1v1": "2026-09-18"
+    },
+    {
+      "profile_id": 2926018,
+      "tag": "PerezPodrido",
+      "clan": "SotC",
+      "cur_1v1": 1928,
+      "max_1v1": 2039,
+      "cur_tg": 1804,
+      "max_tg": 1888,
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-12-02",
       "live": {
-        "match": 525171271,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL]CemenTox"
+        "match": 525176274,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
