@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T04:10:12Z",
+  "updated_at": "2026-12-03T04:15:20Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -96,22 +96,6 @@
       "last_tg": "2026-12-01"
     },
     {
-      "profile_id": 1359694,
-      "tag": "AtilA",
-      "clan": "nW",
-      "cur_1v1": 2051,
-      "max_1v1": 2123,
-      "cur_tg": 1613,
-      "max_tg": 1670,
-      "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-03",
-      "live": {
-        "match": 525186454,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12167914,
       "tag": "lorecs",
       "clan": "CL",
@@ -142,6 +126,17 @@
         "game": "Team Random Map",
         "format": "4v4"
       }
+    },
+    {
+      "profile_id": 1359694,
+      "tag": "AtilA",
+      "clan": "nW",
+      "cur_1v1": 2030,
+      "max_1v1": 2123,
+      "cur_tg": 1613,
+      "max_tg": 1670,
+      "last_tg": "2026-12-01",
+      "last_1v1": "2026-12-03"
     },
     {
       "profile_id": 2366434,
@@ -203,17 +198,12 @@
     {
       "profile_id": 4234652,
       "tag": "_The_Oldergold",
-      "cur_1v1": 1937,
+      "cur_1v1": 1958,
       "max_1v1": 1995,
       "cur_tg": 1537,
       "max_tg": 1719,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 525186454,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 4210400,
