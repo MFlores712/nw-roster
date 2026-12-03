@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-03T21:05:18Z",
+  "updated_at": "2026-12-03T21:20:12Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -45,7 +45,12 @@
       "cur_tg": 1824,
       "max_tg": 1945,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525324830,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 6838238,
@@ -165,22 +170,6 @@
       "last_1v1": "2026-10-09"
     },
     {
-      "profile_id": 12930522,
-      "tag": "Kevin",
-      "clan": "VENÓN",
-      "cur_1v1": 1805,
-      "max_1v1": 1908,
-      "cur_tg": 1787,
-      "max_tg": 1893,
-      "last_tg": "2026-12-03",
-      "last_1v1": "2026-12-03",
-      "live": {
-        "match": 525319147,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12722189,
       "tag": "PEGASO",
       "clan": "CLB",
@@ -190,6 +179,17 @@
       "max_tg": 1855,
       "last_1v1": "2026-12-03",
       "last_tg": "2026-12-03"
+    },
+    {
+      "profile_id": 12930522,
+      "tag": "Kevin",
+      "clan": "VENÓN",
+      "cur_1v1": 1787,
+      "max_1v1": 1908,
+      "cur_tg": 1787,
+      "max_tg": 1893,
+      "last_tg": "2026-12-03",
+      "last_1v1": "2026-12-03"
     },
     {
       "profile_id": 5981761,
