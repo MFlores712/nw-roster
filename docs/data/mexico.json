@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-03T02:10:14Z",
+  "updated_at": "2026-12-03T02:15:12Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -131,15 +131,10 @@
       "clan": "hK",
       "cur_1v1": 2439,
       "max_1v1": 2439,
-      "cur_tg": 2159,
+      "cur_tg": 2131,
       "max_tg": 2159,
       "last_1v1": "2026-11-15",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525168793,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 2598146,
@@ -278,15 +273,10 @@
       "clan": "hK",
       "cur_1v1": 2227,
       "max_1v1": 2365,
-      "cur_tg": 2142,
+      "cur_tg": 2115,
       "max_tg": 2142,
       "last_1v1": "2026-12-01",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525168793,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 757886,
@@ -593,7 +583,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 525171271,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]CemenTox"
+      }
     },
     {
       "profile_id": 13241217,
@@ -615,7 +611,13 @@
       "cur_tg": 1872,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525172508,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "EXILE | Don MessiRonaldo"
+      }
     },
     {
       "profile_id": 12472496,
