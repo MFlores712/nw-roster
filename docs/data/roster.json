@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2026-12-03T14:45:14Z",
+  "updated_at": "2026-12-03T15:05:13Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -39,10 +39,21 @@
       "last_tg": "2026-12-03"
     },
     {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "country": "Mexico",
+      "cur_1v1": 2122,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-11-24"
+    },
+    {
       "profile_id": 3816609,
       "tag": "iamkaito",
       "country": "Mexico",
-      "cur_1v1": 2134,
+      "cur_1v1": 2120,
       "max_1v1": 2348,
       "cur_tg": 1820,
       "max_tg": 1907,
@@ -53,17 +64,6 @@
         "game": "1v1 Random Map",
         "format": "1v1"
       }
-    },
-    {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "country": "Mexico",
-      "cur_1v1": 2122,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-11-24"
     },
     {
       "profile_id": 2876835,
