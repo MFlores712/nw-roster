@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T02:45:11Z",
+  "updated_at": "2026-12-03T02:50:12Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -53,15 +53,10 @@
       "clan": "LE",
       "cur_1v1": 2468,
       "max_1v1": 2522,
-      "cur_tg": 1744,
+      "cur_tg": 1766,
       "max_tg": 1846,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525172689,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 4706179,
@@ -130,7 +125,12 @@
       "cur_tg": 1813,
       "max_tg": 1840,
       "last_tg": "2026-12-03",
-      "last_1v1": "2026-09-24"
+      "last_1v1": "2026-09-24",
+      "live": {
+        "match": 525177922,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2366434,
@@ -155,7 +155,12 @@
       "cur_tg": 1706,
       "max_tg": 1843,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-01"
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 525177596,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4229962,
