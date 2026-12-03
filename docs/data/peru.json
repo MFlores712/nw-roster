@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T23:40:12Z",
+  "updated_at": "2026-12-03T23:45:11Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -149,21 +149,6 @@
       "last_1v1": "2026-12-03"
     },
     {
-      "profile_id": 633255,
-      "tag": "Tempo",
-      "cur_1v1": 1992,
-      "max_1v1": 2177,
-      "cur_tg": 1706,
-      "max_tg": 1843,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 525346050,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4229962,
       "tag": "Réyiman",
       "clan": "LvSP",
@@ -173,6 +158,16 @@
       "max_tg": 1719,
       "last_1v1": "2026-12-03",
       "last_tg": "2026-12-03"
+    },
+    {
+      "profile_id": 633255,
+      "tag": "Tempo",
+      "cur_1v1": 1972,
+      "max_1v1": 2177,
+      "cur_tg": 1706,
+      "max_tg": 1843,
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 13518993,
