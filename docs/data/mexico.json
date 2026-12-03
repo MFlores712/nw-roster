@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-03T02:50:12Z",
+  "updated_at": "2026-12-03T02:55:11Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -268,15 +268,10 @@
       "clan": "nW",
       "cur_1v1": 2236,
       "max_1v1": 2289,
-      "cur_tg": 1807,
+      "cur_tg": 1794,
       "max_tg": 2024,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525175959,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 4412109,
@@ -607,7 +602,13 @@
       "cur_tg": 1872,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525178451,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "EXILE | Don MessiRonaldo"
+      }
     },
     {
       "profile_id": 12472496,
