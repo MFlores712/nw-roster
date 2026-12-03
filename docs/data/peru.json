@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T16:00:23Z",
+  "updated_at": "2026-12-03T16:05:10Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -159,6 +159,21 @@
       }
     },
     {
+      "profile_id": 2366434,
+      "via": {
+        "id": 3265324,
+        "listed_last": "2026-07-01"
+      },
+      "tag": "Lelouch",
+      "clan": "CTM",
+      "cur_1v1": 1974,
+      "max_1v1": 2222,
+      "cur_tg": 1799,
+      "max_tg": 1851,
+      "last_tg": "2026-12-03",
+      "last_1v1": "2026-12-03"
+    },
+    {
       "profile_id": 4229962,
       "tag": "Réyiman",
       "clan": "LvSP",
@@ -183,27 +198,6 @@
       "max_tg": 1703,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-11-21"
-    },
-    {
-      "profile_id": 2366434,
-      "via": {
-        "id": 3265324,
-        "listed_last": "2026-07-01"
-      },
-      "tag": "Lelouch",
-      "clan": "CTM",
-      "cur_1v1": 1952,
-      "max_1v1": 2222,
-      "cur_tg": 1799,
-      "max_tg": 1851,
-      "last_tg": "2026-12-03",
-      "last_1v1": "2026-12-03",
-      "live": {
-        "match": 525262279,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | Lelouch ELO bajito"
-      }
     },
     {
       "profile_id": 4234652,
