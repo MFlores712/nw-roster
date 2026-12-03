@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-03T01:35:10Z",
+  "updated_at": "2026-12-03T01:40:12Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -131,15 +131,10 @@
       "clan": "hK",
       "cur_1v1": 2439,
       "max_1v1": 2439,
-      "cur_tg": 2139,
-      "max_tg": 2139,
+      "cur_tg": 2159,
+      "max_tg": 2159,
       "last_1v1": "2026-11-15",
-      "last_tg": "2026-11-21",
-      "live": {
-        "match": 525161399,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 2598146,
@@ -283,15 +278,10 @@
       "clan": "hK",
       "cur_1v1": 2227,
       "max_1v1": 2365,
-      "cur_tg": 2122,
-      "max_tg": 2122,
+      "cur_tg": 2142,
+      "max_tg": 2142,
       "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-21",
-      "live": {
-        "match": 525161399,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 757886,
@@ -572,7 +562,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 525166375,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]CemenTox"
+      }
     },
     {
       "profile_id": 2926018,
@@ -583,7 +579,12 @@
       "cur_tg": 1804,
       "max_tg": 1888,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525166765,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13241217,
