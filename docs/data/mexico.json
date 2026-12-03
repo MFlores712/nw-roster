@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-03T22:25:11Z",
+  "updated_at": "2026-12-03T22:30:14Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -79,7 +79,12 @@
       "cur_tg": 1700,
       "max_tg": 1885,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-01"
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 525337483,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13099159,
@@ -190,7 +195,7 @@
       "last_tg": "2026-10-26",
       "last_1v1": "2026-10-24",
       "live": {
-        "match": 525334862,
+        "match": 525337603,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "hK | RanDoM"
@@ -319,7 +324,7 @@
       "profile_id": 3816609,
       "tag": "iamkaito",
       "clan": "nW",
-      "cur_1v1": 2136,
+      "cur_1v1": 2146,
       "max_1v1": 2348,
       "cur_tg": 1820,
       "max_tg": 1907,
@@ -384,7 +389,13 @@
       "cur_tg": 1934,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525337515,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "SynfonY17"
+      }
     },
     {
       "profile_id": 1947348,
