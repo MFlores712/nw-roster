@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-03T20:10:13Z",
+  "updated_at": "2026-12-03T20:15:11Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -204,6 +204,16 @@
       "last_seen": "2025-06-11"
     },
     {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2274,
+      "max_1v1": 2331,
+      "cur_tg": 1931,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-11-26"
+    },
+    {
       "profile_id": 310739,
       "tag": "Don Tonayán",
       "clan": "hK",
@@ -224,21 +234,6 @@
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
       "last_tg": "2026-12-03"
-    },
-    {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2254,
-      "max_1v1": 2331,
-      "cur_tg": 1931,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 525305201,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1485562,
@@ -271,7 +266,12 @@
       "cur_tg": 1919,
       "max_tg": 2050,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525311357,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 5803221,
@@ -433,7 +433,12 @@
       "cur_tg": 1830,
       "max_tg": 1997,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525311357,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2291749,
@@ -468,6 +473,16 @@
       "last_1v1": "2026-10-24"
     },
     {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1975,
+      "max_1v1": 2078,
+      "cur_tg": 1648,
+      "max_tg": 1755,
+      "last_1v1": "2026-12-03",
+      "last_tg": "2026-09-16"
+    },
+    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -477,21 +492,6 @@
       "max_tg": 1798,
       "last_1v1": "2026-09-29",
       "last_tg": "2026-12-03"
-    },
-    {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1961,
-      "max_1v1": 2078,
-      "cur_tg": 1648,
-      "max_tg": 1755,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-09-16",
-      "live": {
-        "match": 525306987,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2926018,
