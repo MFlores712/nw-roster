@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-03T03:05:12Z",
+  "updated_at": "2026-12-03T03:15:17Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:20Z",
     "ranks": {
@@ -91,6 +91,17 @@
       "last_tg": "2026-12-01"
     },
     {
+      "profile_id": 1359694,
+      "tag": "AtilA",
+      "clan": "nW",
+      "cur_1v1": 2051,
+      "max_1v1": 2123,
+      "cur_tg": 1613,
+      "max_tg": 1670,
+      "last_tg": "2026-12-01",
+      "last_1v1": "2026-12-03"
+    },
+    {
       "profile_id": 12167914,
       "tag": "lorecs",
       "clan": "CL",
@@ -102,35 +113,14 @@
       "last_tg": "2026-11-26"
     },
     {
-      "profile_id": 1359694,
-      "tag": "AtilA",
-      "clan": "nW",
-      "cur_1v1": 2042,
-      "max_1v1": 2123,
-      "cur_tg": 1613,
-      "max_tg": 1670,
-      "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-03",
-      "live": {
-        "match": 525176862,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 6090060,
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1813,
+      "cur_tg": 1797,
       "max_tg": 1840,
       "last_tg": "2026-12-03",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 525177922,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 2366434,
@@ -150,17 +140,12 @@
     {
       "profile_id": 633255,
       "tag": "Tempo",
-      "cur_1v1": 1976,
+      "cur_1v1": 1997,
       "max_1v1": 2177,
       "cur_tg": 1706,
       "max_tg": 1843,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 525177596,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 4229962,
