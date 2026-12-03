@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-03T18:15:25Z",
+  "updated_at": "2026-12-03T18:20:16Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -134,7 +134,13 @@
       "cur_tg": 2140,
       "max_tg": 2159,
       "last_1v1": "2026-11-15",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525288909,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "The_Fury"
+      }
     },
     {
       "profile_id": 2598146,
