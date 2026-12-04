@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-04T01:50:12Z",
+  "updated_at": "2026-12-04T01:55:10Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -56,7 +56,12 @@
       "cur_tg": 1766,
       "max_tg": 1846,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525367892,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4706179,
@@ -88,7 +93,13 @@
       "cur_tg": 1678,
       "max_tg": 1834,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-01"
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 525367892,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "LE | dabighead"
+      }
     },
     {
       "profile_id": 1359694,
@@ -110,7 +121,13 @@
       "cur_tg": 2022,
       "max_tg": 2022,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-11-26"
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 525368021,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "CL_lorecs_diavlo"
+      }
     },
     {
       "profile_id": 6090060,
