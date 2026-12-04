@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T19:40:12Z",
+  "updated_at": "2026-12-04T19:45:12Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -277,7 +277,12 @@
       "cur_tg": 1928,
       "max_tg": 2050,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525514992,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 5803221,
@@ -383,15 +388,10 @@
       "clan": "SotC",
       "cur_1v1": 2060,
       "max_1v1": 2098,
-      "cur_tg": 1746,
+      "cur_tg": 1764,
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525508901,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-04"
     },
     {
       "profile_id": 400111,
@@ -533,15 +533,10 @@
       "clan": "SotC",
       "cur_1v1": 1951,
       "max_1v1": 2039,
-      "cur_tg": 1830,
+      "cur_tg": 1845,
       "max_tg": 1888,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525508901,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-04"
     },
     {
       "profile_id": 358501,
