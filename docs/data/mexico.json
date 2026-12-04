@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T04:55:10Z",
+  "updated_at": "2026-12-04T05:05:09Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -74,17 +74,12 @@
       "profile_id": 5984120,
       "tag": "Combitooo",
       "clan": "Ux",
-      "cur_1v1": 2747,
+      "cur_1v1": 2726,
       "max_1v1": 2790,
       "cur_tg": 1700,
       "max_tg": 1885,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 525392193,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 13099159,
@@ -112,17 +107,12 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2611,
+      "cur_1v1": 2616,
       "max_1v1": 2703,
       "cur_tg": 2141,
       "max_tg": 2254,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525392466,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-04",
+      "last_tg": "2026-12-04"
     },
     {
       "profile_id": 401359,
@@ -402,7 +392,12 @@
       "cur_tg": 1826,
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525394385,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 400111,
@@ -574,13 +569,7 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18",
-      "live": {
-        "match": 525389686,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL]CemenTox"
-      }
+      "last_1v1": "2026-09-18"
     },
     {
       "profile_id": 324005,
@@ -608,14 +597,14 @@
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
-      "cur_1v1": 1905,
+      "cur_1v1": 1887,
       "max_1v1": 1997,
       "cur_tg": 1686,
       "max_tg": 1737,
       "last_1v1": "2026-12-04",
       "last_tg": "2026-12-04",
       "live": {
-        "match": 525393501,
+        "match": 525394724,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
