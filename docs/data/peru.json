@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-04T01:10:14Z",
+  "updated_at": "2026-12-04T01:21:04Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -93,7 +93,13 @@
       "cur_tg": 1678,
       "max_tg": 1834,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-01"
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 525362481,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "LE | dabighead"
+      }
     },
     {
       "profile_id": 1359694,
@@ -104,7 +110,12 @@
       "cur_tg": 1613,
       "max_tg": 1670,
       "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-04"
+      "last_1v1": "2026-12-04",
+      "live": {
+        "match": 525362895,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12167914,
@@ -226,13 +237,7 @@
       "cur_tg": 1533,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525360003,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | VaccumDestroyer"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 3034651,
