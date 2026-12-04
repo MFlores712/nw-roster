@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T01:00:34Z",
+  "updated_at": "2026-12-04T01:05:35Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -79,7 +79,12 @@
       "cur_tg": 1700,
       "max_tg": 1885,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-01"
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 525360930,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13099159,
@@ -101,13 +106,7 @@
       "cur_tg": 2146,
       "max_tg": 2151,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16",
-      "live": {
-        "match": 525358586,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "[GDL] Chuchito"
-      }
+      "last_tg": "2026-11-16"
     },
     {
       "profile_id": 2920057,
@@ -140,7 +139,12 @@
       "cur_tg": 2098,
       "max_tg": 2159,
       "last_1v1": "2026-11-15",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525360566,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2598146,
@@ -288,7 +292,12 @@
       "cur_tg": 2082,
       "max_tg": 2142,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525360566,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 5803221,
@@ -369,13 +378,7 @@
       "cur_tg": 1934,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525358586,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 1947348,
@@ -530,7 +533,12 @@
       "cur_tg": 1728,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-11-29"
+      "last_tg": "2026-11-29",
+      "live": {
+        "match": 525360194,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2986966,
@@ -599,15 +607,10 @@
       "clan": "Ux",
       "cur_1v1": 1915,
       "max_1v1": 1997,
-      "cur_tg": 1714,
+      "cur_tg": 1695,
       "max_tg": 1737,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525357214,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-04"
     },
     {
       "profile_id": 324005,
