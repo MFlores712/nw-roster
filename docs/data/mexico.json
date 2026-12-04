@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T00:05:14Z",
+  "updated_at": "2026-12-04T00:10:20Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -353,7 +353,13 @@
       "cur_tg": 1934,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525352541,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "SynfonY17"
+      }
     },
     {
       "profile_id": 1947348,
@@ -438,7 +444,12 @@
       "cur_tg": 1705,
       "max_tg": 1705,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-20"
+      "last_tg": "2026-11-20",
+      "live": {
+        "match": 525349860,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 278380,
@@ -569,7 +580,12 @@
       "cur_tg": 1727,
       "max_tg": 1737,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-11-26"
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 525352515,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 324005,
