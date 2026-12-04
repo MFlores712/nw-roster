@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T02:20:11Z",
+  "updated_at": "2026-12-04T02:25:10Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -306,22 +306,6 @@
       "last_tg": "2026-12-02"
     },
     {
-      "profile_id": 2850920,
-      "tag": "Chimtzin",
-      "clan": "Ux",
-      "cur_1v1": 2135,
-      "max_1v1": 2176,
-      "cur_tg": 1618,
-      "max_tg": 1820,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 525369514,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 917863,
       "tag": "Romell13",
       "clan": "hK",
@@ -342,6 +326,17 @@
       "max_tg": 1747,
       "last_1v1": "2026-12-03",
       "last_tg": "2026-11-24"
+    },
+    {
+      "profile_id": 2850920,
+      "tag": "Chimtzin",
+      "clan": "Ux",
+      "cur_1v1": 2114,
+      "max_1v1": 2176,
+      "cur_tg": 1618,
+      "max_tg": 1820,
+      "last_1v1": "2026-12-04",
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 2876835,
@@ -531,15 +526,10 @@
       "clan": "VL",
       "cur_1v1": 1952,
       "max_1v1": 1972,
-      "cur_tg": 1634,
+      "cur_tg": 1654,
       "max_tg": 1824,
-      "last_tg": "2026-12-03",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 525369476,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-04",
+      "last_1v1": "2026-10-13"
     },
     {
       "profile_id": 2926018,
@@ -583,7 +573,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 525371676,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]CemenTox"
+      }
     },
     {
       "profile_id": 13241217,
@@ -605,7 +601,13 @@
       "cur_tg": 1872,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525372758,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "EXILE | Don MessiRonaldo"
+      }
     },
     {
       "profile_id": 12472496,
