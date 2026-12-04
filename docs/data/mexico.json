@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T02:50:12Z",
+  "updated_at": "2026-12-04T02:55:10Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -337,17 +337,12 @@
       "profile_id": 2850920,
       "tag": "Chimtzin",
       "clan": "Ux",
-      "cur_1v1": 2114,
+      "cur_1v1": 2122,
       "max_1v1": 2176,
       "cur_tg": 1618,
       "max_tg": 1820,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 525374084,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 2876835,
@@ -388,15 +383,10 @@
       "clan": "MZTK",
       "cur_1v1": 2073,
       "max_1v1": 2093,
-      "cur_tg": 1640,
+      "cur_tg": 1655,
       "max_tg": 1860,
       "last_1v1": "2026-11-25",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525374080,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-04"
     },
     {
       "profile_id": 1261126,
@@ -446,22 +436,6 @@
       }
     },
     {
-      "profile_id": 1249720,
-      "tag": "Lice_Slide",
-      "clan": "VN",
-      "cur_1v1": 2019,
-      "max_1v1": 2121,
-      "cur_tg": 1856,
-      "max_tg": 1997,
-      "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525374333,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2291749,
       "tag": "Biner",
       "cur_1v1": 2008,
@@ -470,6 +444,17 @@
       "max_tg": 1705,
       "last_1v1": "2026-12-04",
       "last_tg": "2026-11-20"
+    },
+    {
+      "profile_id": 1249720,
+      "tag": "Lice_Slide",
+      "clan": "VN",
+      "cur_1v1": 2004,
+      "max_1v1": 2121,
+      "cur_tg": 1856,
+      "max_tg": 1997,
+      "last_1v1": "2026-12-04",
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 278380,
