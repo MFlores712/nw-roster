@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-04T00:15:22Z",
+  "updated_at": "2026-12-04T00:20:13Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -94,17 +94,12 @@
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "nW",
-      "cur_1v1": 2063,
+      "cur_1v1": 2076,
       "max_1v1": 2123,
       "cur_tg": 1613,
       "max_tg": 1670,
       "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-03",
-      "live": {
-        "match": 525351409,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-04"
     },
     {
       "profile_id": 12167914,
@@ -160,21 +155,6 @@
       "last_tg": "2026-12-03"
     },
     {
-      "profile_id": 633255,
-      "tag": "Tempo",
-      "cur_1v1": 1972,
-      "max_1v1": 2177,
-      "cur_tg": 1706,
-      "max_tg": 1843,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 525350231,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4167535,
       "tag": "Dia franptom",
       "clan": "LE",
@@ -199,6 +179,16 @@
         "game": "1v1 Random Map",
         "format": "1v1"
       }
+    },
+    {
+      "profile_id": 633255,
+      "tag": "Tempo",
+      "cur_1v1": 1962,
+      "max_1v1": 2177,
+      "cur_tg": 1706,
+      "max_tg": 1843,
+      "last_1v1": "2026-12-04",
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 4234652,
@@ -230,13 +220,7 @@
       "cur_tg": 1533,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525352261,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | VaccumDestroyer"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 3034651,
