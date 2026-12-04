@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T22:45:12Z",
+  "updated_at": "2026-12-04T22:50:12Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -79,7 +79,12 @@
       "cur_tg": 1700,
       "max_tg": 1885,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-01"
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 525553576,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13099159,
@@ -134,7 +139,13 @@
       "cur_tg": 2111,
       "max_tg": 2159,
       "last_1v1": "2026-11-15",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525554251,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "The_Fury"
+      }
     },
     {
       "profile_id": 2598146,
@@ -363,13 +374,7 @@
       "cur_tg": 1934,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525549843,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 1947348,
@@ -479,21 +484,6 @@
       "last_tg": "2026-09-16"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1965,
-      "max_1v1": 2032,
-      "cur_tg": 1622,
-      "max_tg": 1628,
-      "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525546612,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -547,6 +537,21 @@
       "max_tg": 1888,
       "last_1v1": "2026-12-04",
       "last_tg": "2026-12-04"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1942,
+      "max_1v1": 2032,
+      "cur_tg": 1622,
+      "max_tg": 1628,
+      "last_1v1": "2026-12-04",
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525553878,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 358501,
