@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T04:25:09Z",
+  "updated_at": "2026-12-04T04:30:13Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -139,7 +139,13 @@
       "cur_tg": 2111,
       "max_tg": 2159,
       "last_1v1": "2026-11-15",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525390400,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "The_Fury"
+      }
     },
     {
       "profile_id": 2598146,
@@ -292,17 +298,12 @@
     {
       "profile_id": 5803221,
       "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2192,
+      "cur_1v1": 2201,
       "max_1v1": 2255,
       "cur_tg": 1618,
       "max_tg": 1654,
       "last_tg": "2026-11-22",
-      "last_1v1": "2026-12-04",
-      "live": {
-        "match": 525386926,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-04"
     },
     {
       "profile_id": 3816609,
@@ -578,22 +579,12 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
-    },
-    {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1915,
-      "max_1v1": 1997,
-      "cur_tg": 1686,
-      "max_tg": 1737,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-04",
+      "last_1v1": "2026-09-18",
       "live": {
-        "match": 525389052,
-        "game": "1v1 Random Map",
-        "format": "1v1"
+        "match": 525389686,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]CemenTox"
       }
     },
     {
@@ -617,6 +608,22 @@
       "max_tg": 1805,
       "last_tg": "2026-11-28",
       "last_1v1": "2026-10-16"
+    },
+    {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1898,
+      "max_1v1": 1997,
+      "cur_tg": 1686,
+      "max_tg": 1737,
+      "last_1v1": "2026-12-04",
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525390247,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 233625,
