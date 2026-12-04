@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-04T20:50:11Z",
+  "updated_at": "2026-12-04T20:55:09Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -88,7 +88,13 @@
       "cur_tg": 1633,
       "max_tg": 1710,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525529903,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Alvaro_Uribest"
+      }
     },
     {
       "profile_id": 5368998,
@@ -120,7 +126,12 @@
       "cur_tg": 1821,
       "max_tg": 1893,
       "last_tg": "2026-12-04",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 525529406,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 1062980,
@@ -158,17 +169,12 @@
       "profile_id": 5981761,
       "tag": "Alexander the conqueror",
       "clan": "AiM",
-      "cur_1v1": 1819,
+      "cur_1v1": 1835,
       "max_1v1": 1903,
       "cur_tg": 1408,
       "max_tg": 1630,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525516659,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 10733016,

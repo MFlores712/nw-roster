@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T20:50:11Z",
+  "updated_at": "2026-12-04T20:55:09Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -112,7 +112,12 @@
       "cur_tg": 2141,
       "max_tg": 2254,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525529347,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 401359,
@@ -199,7 +204,12 @@
       "cur_tg": 1931,
       "max_tg": 1995,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-26"
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 525529238,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9666666,
@@ -305,7 +315,7 @@
       "last_1v1": "2026-12-04",
       "last_tg": "2026-12-04",
       "live": {
-        "match": 525523093,
+        "match": 525529445,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -505,6 +515,17 @@
       "last_tg": "2026-12-03"
     },
     {
+      "profile_id": 2926018,
+      "tag": "PerezPodrido",
+      "clan": "SotC",
+      "cur_1v1": 1962,
+      "max_1v1": 2039,
+      "cur_tg": 1859,
+      "max_tg": 1888,
+      "last_1v1": "2026-12-04",
+      "last_tg": "2026-12-04"
+    },
+    {
       "profile_id": 3285258,
       "tag": "Kiss",
       "clan": "MZTK",
@@ -541,22 +562,6 @@
         "game": "Team Random Map",
         "format": "4v4",
         "account": "eFotboll"
-      }
-    },
-    {
-      "profile_id": 2926018,
-      "tag": "PerezPodrido",
-      "clan": "SotC",
-      "cur_1v1": 1951,
-      "max_1v1": 2039,
-      "cur_tg": 1859,
-      "max_tg": 1888,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525525023,
-        "game": "1v1 Random Map",
-        "format": "1v1"
       }
     },
     {
