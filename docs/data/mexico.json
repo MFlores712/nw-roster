@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T02:05:09Z",
+  "updated_at": "2026-12-04T02:10:11Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -358,13 +358,7 @@
       "cur_tg": 1934,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525368021,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 1947348,
@@ -383,12 +377,12 @@
       "clan": "MZTK",
       "cur_1v1": 2073,
       "max_1v1": 2093,
-      "cur_tg": 1673,
+      "cur_tg": 1658,
       "max_tg": 1860,
       "last_1v1": "2026-11-25",
-      "last_tg": "2026-11-29",
+      "last_tg": "2026-12-04",
       "live": {
-        "match": 525368344,
+        "match": 525370648,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -433,7 +427,12 @@
       "cur_tg": 1628,
       "max_tg": 1628,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525370648,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1249720,
@@ -454,12 +453,7 @@
       "cur_tg": 1705,
       "max_tg": 1705,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-20",
-      "live": {
-        "match": 525363622,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_tg": "2026-11-20"
     },
     {
       "profile_id": 278380,
@@ -575,15 +569,10 @@
       "clan": "KH",
       "cur_1v1": 1932,
       "max_1v1": 2060,
-      "cur_tg": 1680,
+      "cur_tg": 1664,
       "max_tg": 1813,
-      "last_tg": "2026-12-03",
-      "last_1v1": "2026-11-28",
-      "live": {
-        "match": 525366062,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-04",
+      "last_1v1": "2026-11-28"
     },
     {
       "profile_id": 2969449,
