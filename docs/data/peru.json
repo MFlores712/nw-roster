@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-04T00:00:18Z",
+  "updated_at": "2026-12-04T00:05:14Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -120,13 +120,7 @@
       "cur_tg": 2022,
       "max_tg": 2022,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 525346767,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CL_lorecs_diavlo"
-      }
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 6090060,
@@ -180,6 +174,17 @@
       }
     },
     {
+      "profile_id": 4167535,
+      "tag": "Dia franptom",
+      "clan": "LE",
+      "cur_1v1": 1969,
+      "max_1v1": 2001,
+      "cur_tg": 1438,
+      "max_tg": 1581,
+      "last_1v1": "2026-12-04",
+      "last_tg": "2026-11-19"
+    },
+    {
       "profile_id": 13518993,
       "tag": "Tatanos",
       "cur_1v1": 1968,
@@ -187,20 +192,9 @@
       "cur_tg": 1669,
       "max_tg": 1703,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-11-21"
-    },
-    {
-      "profile_id": 4167535,
-      "tag": "Dia franptom",
-      "clan": "LE",
-      "cur_1v1": 1962,
-      "max_1v1": 2001,
-      "cur_tg": 1438,
-      "max_tg": 1581,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-11-19",
+      "last_tg": "2026-11-21",
       "live": {
-        "match": 525350037,
+        "match": 525352246,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -237,7 +231,7 @@
       "last_1v1": "2026-09-19",
       "last_tg": "2026-12-02",
       "live": {
-        "match": 525348629,
+        "match": 525352261,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "CTM | VaccumDestroyer"
