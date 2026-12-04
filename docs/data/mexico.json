@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T01:25:17Z",
+  "updated_at": "2026-12-04T01:30:15Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:19Z",
     "ranks": {
@@ -74,17 +74,12 @@
       "profile_id": 5984120,
       "tag": "Combitooo",
       "clan": "Ux",
-      "cur_1v1": 2742,
+      "cur_1v1": 2747,
       "max_1v1": 2790,
       "cur_tg": 1700,
       "max_tg": 1885,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 525360930,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 13099159,
@@ -142,15 +137,10 @@
       "clan": "hK",
       "cur_1v1": 2439,
       "max_1v1": 2439,
-      "cur_tg": 2098,
+      "cur_tg": 2111,
       "max_tg": 2159,
       "last_1v1": "2026-11-15",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525360566,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-04"
     },
     {
       "profile_id": 2598146,
@@ -255,14 +245,14 @@
       "profile_id": 1485562,
       "tag": "MrOsoVC8",
       "clan": "VENÓN",
-      "cur_1v1": 2241,
+      "cur_1v1": 2248,
       "max_1v1": 2394,
       "cur_tg": 1851,
       "max_tg": 2099,
       "last_1v1": "2026-12-04",
       "last_tg": "2026-11-22",
       "live": {
-        "match": 525359830,
+        "match": 525364574,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -305,15 +295,10 @@
       "clan": "hK",
       "cur_1v1": 2186,
       "max_1v1": 2365,
-      "cur_tg": 2082,
+      "cur_tg": 2096,
       "max_tg": 2142,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525360566,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-04"
     },
     {
       "profile_id": 3816609,
@@ -607,7 +592,12 @@
       "cur_tg": 1675,
       "max_tg": 1737,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525364122,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 324005,
@@ -618,7 +608,13 @@
       "cur_tg": 1872,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525364569,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "EXILE | Don MessiRonaldo"
+      }
     },
     {
       "profile_id": 12472496,
