@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T20:55:09Z",
+  "updated_at": "2026-12-04T21:00:27Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -523,7 +523,12 @@
       "cur_tg": 1859,
       "max_tg": 1888,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525530725,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3285258,
@@ -633,14 +638,14 @@
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
-      "cur_1v1": 1886,
+      "cur_1v1": 1880,
       "max_1v1": 1997,
       "cur_tg": 1686,
       "max_tg": 1737,
       "last_1v1": "2026-12-04",
       "last_tg": "2026-12-04",
       "live": {
-        "match": 525526256,
+        "match": 525531204,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
