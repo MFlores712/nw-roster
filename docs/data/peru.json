@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-04T18:05:09Z",
+  "updated_at": "2026-12-04T18:15:13Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -117,15 +117,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1767,
+      "cur_tg": 1782,
       "max_tg": 1840,
       "last_tg": "2026-12-04",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 525491273,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 4229962,
@@ -185,27 +180,6 @@
       "last_tg": "2026-11-29"
     },
     {
-      "profile_id": 2366434,
-      "via": {
-        "id": 3265324,
-        "listed_last": "2026-07-01"
-      },
-      "tag": "Lelouch",
-      "clan": "CTM",
-      "cur_1v1": 1940,
-      "max_1v1": 2222,
-      "cur_tg": 1801,
-      "max_tg": 1851,
-      "last_tg": "2026-12-04",
-      "last_1v1": "2026-12-04",
-      "live": {
-        "match": 525492054,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | Lelouch ELO bajito"
-      }
-    },
-    {
       "profile_id": 4210400,
       "tag": "Darwiz1233",
       "clan": "LE",
@@ -215,6 +189,27 @@
       "max_tg": 2009,
       "last_tg": "2026-10-12",
       "last_1v1": "2026-10-01"
+    },
+    {
+      "profile_id": 2366434,
+      "via": {
+        "id": 3265324,
+        "listed_last": "2026-07-01"
+      },
+      "tag": "Lelouch",
+      "clan": "CTM",
+      "cur_1v1": 1922,
+      "max_1v1": 2222,
+      "cur_tg": 1801,
+      "max_tg": 1851,
+      "last_tg": "2026-12-04",
+      "last_1v1": "2026-12-04",
+      "live": {
+        "match": 525496956,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "CTM | Lelouch ELO bajito"
+      }
     },
     {
       "profile_id": 1865687,
