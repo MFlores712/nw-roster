@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T20:30:18Z",
+  "updated_at": "2026-12-04T20:35:09Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -277,7 +277,12 @@
       "cur_tg": 1915,
       "max_tg": 2050,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525524853,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 5803221,
@@ -433,7 +438,12 @@
       "cur_tg": 1856,
       "max_tg": 1997,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525524853,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 278380,
@@ -444,7 +454,13 @@
       "cur_tg": 1710,
       "max_tg": 1865,
       "last_tg": "2026-12-03",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 525525791,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "VL Formolin"
+      }
     },
     {
       "profile_id": 6501299,
@@ -519,7 +535,13 @@
       "cur_tg": 1677,
       "max_tg": 1824,
       "last_tg": "2026-12-04",
-      "last_1v1": "2026-10-13"
+      "last_1v1": "2026-10-13",
+      "live": {
+        "match": 525525791,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "eFotboll"
+      }
     },
     {
       "profile_id": 2926018,
@@ -530,7 +552,12 @@
       "cur_tg": 1859,
       "max_tg": 1888,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525525023,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 358501,
@@ -574,7 +601,12 @@
       "cur_tg": 1872,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-03"
+      "last_tg": "2026-12-03",
+      "live": {
+        "match": 525524853,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12472496,
@@ -591,17 +623,12 @@
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
-      "cur_1v1": 1876,
+      "cur_1v1": 1886,
       "max_1v1": 1997,
       "cur_tg": 1686,
       "max_tg": 1737,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525519609,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-04"
     },
     {
       "profile_id": 233625,
