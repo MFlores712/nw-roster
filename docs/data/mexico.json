@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-05T03:35:09Z",
+  "updated_at": "2026-12-05T03:45:19Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -243,7 +243,12 @@
       "cur_tg": 1910,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-05"
+      "last_tg": "2026-12-05",
+      "live": {
+        "match": 525604220,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1485562,
@@ -284,6 +289,16 @@
       "last_tg": "2026-12-04"
     },
     {
+      "profile_id": 5803221,
+      "tag": "Mahmoud Ahmadinejad",
+      "cur_1v1": 2209,
+      "max_1v1": 2255,
+      "cur_tg": 1618,
+      "max_tg": 1654,
+      "last_tg": "2026-11-22",
+      "last_1v1": "2026-12-05"
+    },
+    {
       "profile_id": 757886,
       "tag": "DarK_KnighT_",
       "clan": "VN",
@@ -293,21 +308,6 @@
       "max_tg": 2050,
       "last_1v1": "2026-12-03",
       "last_tg": "2026-12-04"
-    },
-    {
-      "profile_id": 5803221,
-      "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2201,
-      "max_1v1": 2255,
-      "cur_tg": 1618,
-      "max_tg": 1654,
-      "last_tg": "2026-11-22",
-      "last_1v1": "2026-12-04",
-      "live": {
-        "match": 525602183,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 3816609,
@@ -378,7 +378,13 @@
       "cur_tg": 1934,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525604220,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "SynfonY"
+      }
     },
     {
       "profile_id": 1947348,
