@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-05T17:55:10Z",
+  "updated_at": "2026-12-05T18:00:18Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -56,7 +56,13 @@
       "cur_tg": 1816,
       "max_tg": 1828,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525743301,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "NuMa | Empire"
+      }
     },
     {
       "profile_id": 2825261,
@@ -149,15 +155,10 @@
       "clan": "VLC",
       "cur_1v1": 1901,
       "max_1v1": 2010,
-      "cur_tg": 1736,
+      "cur_tg": 1720,
       "max_tg": 1764,
       "last_1v1": "2026-12-05",
-      "last_tg": "2026-11-22",
-      "live": {
-        "match": 525737220,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 1542191,
