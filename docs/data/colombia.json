@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-05T20:00:18Z",
+  "updated_at": "2026-12-05T20:05:10Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -74,15 +74,10 @@
       "tag": "JOLIAT",
       "cur_1v1": 2061,
       "max_1v1": 2095,
-      "cur_tg": 1635,
+      "cur_tg": 1651,
       "max_tg": 1710,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525767206,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 1743420,
