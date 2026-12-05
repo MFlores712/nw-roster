@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-05T04:10:11Z",
+  "updated_at": "2026-12-05T04:15:13Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -107,17 +107,12 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2628,
+      "cur_1v1": 2629,
       "max_1v1": 2703,
       "cur_tg": 2129,
       "max_tg": 2254,
       "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525608654,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 401359,
@@ -281,17 +276,12 @@
     {
       "profile_id": 5803221,
       "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2209,
+      "cur_1v1": 2215,
       "max_1v1": 2255,
       "cur_tg": 1618,
       "max_tg": 1654,
       "last_tg": "2026-11-22",
-      "last_1v1": "2026-12-05",
-      "live": {
-        "match": 525605565,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-05"
     },
     {
       "profile_id": 757886,
@@ -338,22 +328,6 @@
       "last_tg": "2026-11-29"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2118,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-05",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 525607384,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2876835,
       "tag": "Abejorro",
       "clan": "nW",
@@ -363,6 +337,22 @@
       "max_tg": 1844,
       "last_1v1": "2026-12-01",
       "last_tg": "2026-12-01"
+    },
+    {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2103,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-05",
+      "last_tg": "2026-11-24",
+      "live": {
+        "match": 525610489,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9770338,
