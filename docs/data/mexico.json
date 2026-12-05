@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-05T22:20:11Z",
+  "updated_at": "2026-12-05T22:30:16Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -551,21 +551,6 @@
       "last_1v1": "2026-09-18"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1921,
-      "max_1v1": 2032,
-      "cur_tg": 1622,
-      "max_tg": 1628,
-      "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525800710,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 324005,
       "tag": "Lord Farquaad",
       "clan": "VN",
@@ -586,6 +571,16 @@
       "max_tg": 1805,
       "last_tg": "2026-11-28",
       "last_1v1": "2026-10-16"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1903,
+      "max_1v1": 2032,
+      "cur_tg": 1622,
+      "max_tg": 1628,
+      "last_1v1": "2026-12-05",
+      "last_tg": "2026-12-04"
     },
     {
       "profile_id": 13241217,
