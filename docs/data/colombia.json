@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-05T02:00:17Z",
+  "updated_at": "2026-12-05T02:05:10Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -45,7 +45,12 @@
       "cur_tg": 1827,
       "max_tg": 1945,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525587080,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 6838238,
@@ -171,15 +176,10 @@
       "clan": "AiM",
       "cur_1v1": 1835,
       "max_1v1": 1903,
-      "cur_tg": 1424,
+      "cur_tg": 1405,
       "max_tg": 1630,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525582219,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 10733016,
@@ -189,7 +189,12 @@
       "cur_tg": 1782,
       "max_tg": 1839,
       "last_tg": "2026-12-05",
-      "last_1v1": "2026-10-09"
+      "last_1v1": "2026-10-09",
+      "live": {
+        "match": 525580008,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12722189,
