@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-05T02:15:11Z",
+  "updated_at": "2026-12-05T02:25:11Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -114,13 +114,7 @@
       "cur_tg": 1768,
       "max_tg": 1771,
       "last_1v1": "2026-11-07",
-      "last_tg": "2026-11-07",
-      "live": {
-        "match": 525586319,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "El Chanchullero"
-      }
+      "last_tg": "2026-11-07"
     },
     {
       "profile_id": 6431793,
@@ -131,7 +125,12 @@
       "cur_tg": 1780,
       "max_tg": 1893,
       "last_tg": "2026-12-05",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 525590180,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1062980,
