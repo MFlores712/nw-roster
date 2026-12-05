@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-05T20:15:10Z",
+  "updated_at": "2026-12-05T20:25:18Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -261,17 +261,12 @@
       "profile_id": 914665,
       "tag": "Caguamas",
       "clan": "nW",
-      "cur_1v1": 2234,
+      "cur_1v1": 2217,
       "max_1v1": 2289,
       "cur_tg": 1790,
       "max_tg": 2024,
       "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525771585,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 757886,
@@ -279,15 +274,10 @@
       "clan": "VN",
       "cur_1v1": 2204,
       "max_1v1": 2301,
-      "cur_tg": 1907,
+      "cur_tg": 1915,
       "max_tg": 2050,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525763949,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 5803221,
@@ -305,6 +295,17 @@
       }
     },
     {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2133,
+      "max_1v1": 2348,
+      "cur_tg": 1815,
+      "max_tg": 1907,
+      "last_1v1": "2026-12-05",
+      "last_tg": "2026-12-05"
+    },
+    {
       "profile_id": 917863,
       "tag": "Romell13",
       "clan": "hK",
@@ -314,22 +315,6 @@
       "max_tg": 1838,
       "last_1v1": "2026-12-03",
       "last_tg": "2026-11-05"
-    },
-    {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2122,
-      "max_1v1": 2348,
-      "cur_tg": 1815,
-      "max_tg": 1907,
-      "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525773921,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2850920,
@@ -373,7 +358,13 @@
       "cur_tg": 1934,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525777008,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "CL | SynfonY"
+      }
     },
     {
       "profile_id": 1947348,
@@ -596,15 +587,10 @@
       "clan": "VN",
       "cur_1v1": 1909,
       "max_1v1": 1929,
-      "cur_tg": 1858,
+      "cur_tg": 1867,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525763949,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 12472496,
