@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-05T01:40:10Z",
+  "updated_at": "2026-12-05T01:55:10Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -191,15 +191,10 @@
       "tag": "The .Gocho",
       "cur_1v1": 1814,
       "max_1v1": 1814,
-      "cur_tg": 1768,
+      "cur_tg": 1782,
       "max_tg": 1839,
       "last_tg": "2026-12-05",
-      "last_1v1": "2026-10-09",
-      "live": {
-        "match": 525577875,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-10-09"
     },
     {
       "profile_id": 12722189,
