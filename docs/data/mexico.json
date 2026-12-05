@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-05T05:30:14Z",
+  "updated_at": "2026-12-05T05:40:12Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -101,13 +101,7 @@
       "cur_tg": 2146,
       "max_tg": 2151,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16",
-      "live": {
-        "match": 525617566,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL] Chuchito"
-      }
+      "last_tg": "2026-11-16"
     },
     {
       "profile_id": 2920057,
@@ -140,7 +134,13 @@
       "cur_tg": 2082,
       "max_tg": 2159,
       "last_1v1": "2026-11-15",
-      "last_tg": "2026-12-05"
+      "last_tg": "2026-12-05",
+      "live": {
+        "match": 525622851,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "The_Fury"
+      }
     },
     {
       "profile_id": 2598146,
@@ -394,15 +394,10 @@
       "clan": "SotC",
       "cur_1v1": 2060,
       "max_1v1": 2098,
-      "cur_tg": 1771,
+      "cur_tg": 1761,
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525620403,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 400111,
@@ -538,15 +533,10 @@
       "clan": "VENÓN",
       "cur_1v1": 1950,
       "max_1v1": 2115,
-      "cur_tg": 1724,
+      "cur_tg": 1738,
       "max_tg": 1820,
       "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-05",
-      "live": {
-        "match": 525618944,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-05"
     },
     {
       "profile_id": 2926018,
