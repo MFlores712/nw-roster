@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-05T04:05:10Z",
+  "updated_at": "2026-12-05T04:10:11Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -100,14 +100,14 @@
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "nW",
-      "cur_1v1": 2095,
+      "cur_1v1": 2093,
       "max_1v1": 2123,
       "cur_tg": 1627,
       "max_tg": 1670,
       "last_tg": "2026-12-04",
       "last_1v1": "2026-12-05",
       "live": {
-        "match": 525606314,
+        "match": 525609715,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -121,12 +121,7 @@
       "cur_tg": 2022,
       "max_tg": 2022,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 525604220,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 6090060,
@@ -186,21 +181,6 @@
       "last_tg": "2026-12-03"
     },
     {
-      "profile_id": 4234652,
-      "tag": "_The_Oldergold",
-      "cur_1v1": 1948,
-      "max_1v1": 1995,
-      "cur_tg": 1537,
-      "max_tg": 1719,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-11-29",
-      "live": {
-        "match": 525603582,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2366434,
       "via": {
         "id": 3265324,
@@ -214,6 +194,16 @@
       "max_tg": 1851,
       "last_tg": "2026-12-04",
       "last_1v1": "2026-12-04"
+    },
+    {
+      "profile_id": 4234652,
+      "tag": "_The_Oldergold",
+      "cur_1v1": 1933,
+      "max_1v1": 1995,
+      "cur_tg": 1537,
+      "max_tg": 1719,
+      "last_1v1": "2026-12-05",
+      "last_tg": "2026-11-29"
     },
     {
       "profile_id": 4210400,
@@ -235,7 +225,13 @@
       "cur_tg": 1533,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525609493,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "CTM | VaccumDestroyer"
+      }
     },
     {
       "profile_id": 3034651,
