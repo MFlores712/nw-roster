@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-05T17:00:16Z",
+  "updated_at": "2026-12-05T17:05:08Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -85,15 +85,10 @@
       "tag": "JOLIAT",
       "cur_1v1": 2061,
       "max_1v1": 2095,
-      "cur_tg": 1613,
+      "cur_tg": 1598,
       "max_tg": 1710,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525727694,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 5368998,
@@ -136,7 +131,12 @@
       "cur_tg": 1736,
       "max_tg": 1764,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-11-22"
+      "last_tg": "2026-11-22",
+      "live": {
+        "match": 525730985,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2479622,
@@ -157,12 +157,7 @@
       "cur_tg": 1871,
       "max_tg": 1871,
       "last_tg": "2026-11-14",
-      "last_1v1": "2026-11-23",
-      "live": {
-        "match": 525728678,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-23"
     },
     {
       "profile_id": 10733016,
