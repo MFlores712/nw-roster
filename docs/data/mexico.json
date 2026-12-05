@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-05T03:25:09Z",
+  "updated_at": "2026-12-05T03:35:09Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -107,14 +107,14 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2616,
+      "cur_1v1": 2617,
       "max_1v1": 2703,
       "cur_tg": 2129,
       "max_tg": 2254,
-      "last_1v1": "2026-12-04",
+      "last_1v1": "2026-12-05",
       "last_tg": "2026-12-05",
       "live": {
-        "match": 525598134,
+        "match": 525603232,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -378,13 +378,7 @@
       "cur_tg": 1934,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525597698,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "SynfonY"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 1947348,
@@ -414,15 +408,10 @@
       "clan": "SotC",
       "cur_1v1": 2060,
       "max_1v1": 2098,
-      "cur_tg": 1762,
+      "cur_tg": 1771,
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525599456,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 400111,
