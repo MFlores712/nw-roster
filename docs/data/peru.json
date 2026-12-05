@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-05T04:25:10Z",
+  "updated_at": "2026-12-05T04:30:13Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:19Z",
     "ranks": {
@@ -94,17 +94,12 @@
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "nW",
-      "cur_1v1": 2093,
+      "cur_1v1": 2103,
       "max_1v1": 2123,
       "cur_tg": 1627,
       "max_tg": 1670,
       "last_tg": "2026-12-04",
-      "last_1v1": "2026-12-05",
-      "live": {
-        "match": 525609715,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-05"
     },
     {
       "profile_id": 12167914,
@@ -115,7 +110,12 @@
       "cur_tg": 2022,
       "max_tg": 2022,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-11-26"
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 525612530,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 6090060,
@@ -192,16 +192,16 @@
     {
       "profile_id": 4234652,
       "tag": "_The_Oldergold",
-      "cur_1v1": 1933,
+      "cur_1v1": 1941,
       "max_1v1": 1995,
       "cur_tg": 1537,
       "max_tg": 1719,
       "last_1v1": "2026-12-05",
       "last_tg": "2026-11-29",
       "live": {
-        "match": 525610859,
-        "game": "1v1 Random Map",
-        "format": "1v1"
+        "match": 525612990,
+        "game": "Team Empire Wars",
+        "format": "2v2"
       }
     },
     {
