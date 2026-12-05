@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-05T20:55:10Z",
+  "updated_at": "2026-12-05T21:00:16Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -287,17 +287,12 @@
       "profile_id": 757886,
       "tag": "DarK_KnighT_",
       "clan": "VN",
-      "cur_1v1": 2204,
+      "cur_1v1": 2225,
       "max_1v1": 2301,
       "cur_tg": 1915,
       "max_tg": 2050,
-      "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525778970,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-05",
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 5803221,
@@ -576,21 +571,6 @@
       "last_1v1": "2026-09-18"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1926,
-      "max_1v1": 2032,
-      "cur_tg": 1622,
-      "max_tg": 1628,
-      "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525778580,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 324005,
       "tag": "Lord Farquaad",
       "clan": "VN",
@@ -611,6 +591,21 @@
       "max_tg": 1805,
       "last_tg": "2026-11-28",
       "last_1v1": "2026-10-16"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1907,
+      "max_1v1": 2032,
+      "cur_tg": 1622,
+      "max_tg": 1628,
+      "last_1v1": "2026-12-05",
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 525786200,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13241217,
