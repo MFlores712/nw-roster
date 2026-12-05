@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-05T23:10:11Z",
+  "updated_at": "2026-12-05T23:15:10Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -45,12 +45,7 @@
       "cur_tg": 1851,
       "max_tg": 1946,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525811126,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 9558892,
@@ -133,6 +128,17 @@
       }
     },
     {
+      "profile_id": 4229962,
+      "tag": "Réyiman",
+      "clan": "LvSP",
+      "cur_1v1": 2008,
+      "max_1v1": 2139,
+      "cur_tg": 1461,
+      "max_tg": 1719,
+      "last_1v1": "2026-12-05",
+      "last_tg": "2026-12-03"
+    },
+    {
       "profile_id": 4167535,
       "tag": "Dia franptom",
       "clan": "LE",
@@ -141,7 +147,13 @@
       "cur_tg": 1438,
       "max_tg": 1581,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-19"
+      "last_tg": "2026-11-19",
+      "live": {
+        "match": 525815753,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "LE | Emaxcito2"
+      }
     },
     {
       "profile_id": 2366434,
@@ -157,22 +169,6 @@
       "max_tg": 1851,
       "last_tg": "2026-12-05",
       "last_1v1": "2026-12-05"
-    },
-    {
-      "profile_id": 4229962,
-      "tag": "Réyiman",
-      "clan": "LvSP",
-      "cur_1v1": 1996,
-      "max_1v1": 2139,
-      "cur_tg": 1461,
-      "max_tg": 1719,
-      "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525810701,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 633255,
