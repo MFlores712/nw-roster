@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-05T18:25:09Z",
+  "updated_at": "2026-12-05T18:35:09Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -56,13 +56,7 @@
       "cur_tg": 1816,
       "max_tg": 1828,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525743301,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "NuMa | Empire"
-      }
+      "last_tg": "2026-12-04"
     },
     {
       "profile_id": 2825261,
@@ -80,15 +74,10 @@
       "tag": "JOLIAT",
       "cur_1v1": 2061,
       "max_1v1": 2095,
-      "cur_tg": 1610,
+      "cur_tg": 1594,
       "max_tg": 1710,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525744826,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 1743420,
