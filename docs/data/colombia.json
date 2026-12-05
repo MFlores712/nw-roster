@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-05T18:50:13Z",
+  "updated_at": "2026-12-05T19:00:17Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -74,15 +74,10 @@
       "tag": "JOLIAT",
       "cur_1v1": 2061,
       "max_1v1": 2095,
-      "cur_tg": 1594,
+      "cur_tg": 1609,
       "max_tg": 1710,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525752237,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 1743420,
@@ -144,15 +139,10 @@
       "clan": "VLC",
       "cur_1v1": 1901,
       "max_1v1": 2010,
-      "cur_tg": 1720,
+      "cur_tg": 1705,
       "max_tg": 1764,
       "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525744637,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 1542191,
@@ -172,12 +162,7 @@
       "cur_tg": 1782,
       "max_tg": 1839,
       "last_tg": "2026-12-05",
-      "last_1v1": "2026-10-09",
-      "live": {
-        "match": 525748566,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-10-09"
     },
     {
       "profile_id": 12722189,
