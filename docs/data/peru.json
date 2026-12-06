@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-06T03:35:11Z",
+  "updated_at": "2026-12-06T03:40:11Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -161,6 +161,16 @@
       }
     },
     {
+      "profile_id": 633255,
+      "tag": "Pragg",
+      "cur_1v1": 2001,
+      "max_1v1": 2177,
+      "cur_tg": 1716,
+      "max_tg": 1843,
+      "last_1v1": "2026-12-06",
+      "last_tg": "2026-12-06"
+    },
+    {
       "profile_id": 2366434,
       "via": {
         "id": 3265324,
@@ -174,21 +184,6 @@
       "max_tg": 1851,
       "last_tg": "2026-12-05",
       "last_1v1": "2026-12-05"
-    },
-    {
-      "profile_id": 633255,
-      "tag": "Pragg",
-      "cur_1v1": 1991,
-      "max_1v1": 2177,
-      "cur_tg": 1716,
-      "max_tg": 1843,
-      "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 525854157,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13518993,
