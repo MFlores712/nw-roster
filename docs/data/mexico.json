@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T21:35:11Z",
+  "updated_at": "2026-12-06T21:40:12Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -68,7 +68,12 @@
       "cur_tg": 1700,
       "max_tg": 1885,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-01"
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 526058782,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2776293,
@@ -145,7 +150,13 @@
       "cur_tg": 2215,
       "max_tg": 2227,
       "last_tg": "2026-11-16",
-      "last_1v1": "2026-10-31"
+      "last_1v1": "2026-10-31",
+      "live": {
+        "match": 526058671,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "DSLG | NotAcuna"
+      }
     },
     {
       "profile_id": 580573,
@@ -555,22 +566,6 @@
       }
     },
     {
-      "profile_id": 4764520,
-      "tag": "BooMBastic_",
-      "clan": "KH",
-      "cur_1v1": 1932,
-      "max_1v1": 2060,
-      "cur_tg": 1693,
-      "max_tg": 1813,
-      "last_tg": "2026-12-06",
-      "last_1v1": "2026-11-28",
-      "live": {
-        "match": 526058456,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2969449,
       "tag": "BetoxAOE",
       "clan": "VENÓN",
@@ -595,6 +590,22 @@
         "match": 526058572,
         "game": "Team Random Map",
         "format": "3v3"
+      }
+    },
+    {
+      "profile_id": 4764520,
+      "tag": "BooMBastic_",
+      "clan": "KH",
+      "cur_1v1": 1909,
+      "max_1v1": 2060,
+      "cur_tg": 1693,
+      "max_tg": 1813,
+      "last_tg": "2026-12-06",
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 526028144,
+        "game": "Unranked",
+        "format": "2v2v2v2"
       }
     },
     {
