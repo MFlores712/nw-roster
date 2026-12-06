@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T23:00:17Z",
+  "updated_at": "2026-12-06T23:05:10Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -65,7 +65,7 @@
       "clan": "Ux",
       "cur_1v1": 2789,
       "max_1v1": 2810,
-      "cur_tg": 1713,
+      "cur_tg": 1724,
       "max_tg": 1885,
       "last_1v1": "2026-12-06",
       "last_tg": "2026-12-06"
@@ -162,7 +162,12 @@
       "cur_tg": 1821,
       "max_tg": 1974,
       "last_1v1": "2026-11-26",
-      "last_tg": "2026-12-06"
+      "last_tg": "2026-12-06",
+      "live": {
+        "match": 526076523,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2295504,
@@ -392,12 +397,7 @@
       "cur_tg": 1741,
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526074148,
-        "game": "Team Empire Wars",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 400111,
@@ -580,7 +580,12 @@
       "cur_tg": 1704,
       "max_tg": 1813,
       "last_tg": "2026-12-06",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 526076523,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 324005,
