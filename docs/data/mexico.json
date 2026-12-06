@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T03:55:10Z",
+  "updated_at": "2026-12-06T04:00:18Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -63,17 +63,12 @@
       "profile_id": 5984120,
       "tag": "Combitooo",
       "clan": "Ux",
-      "cur_1v1": 2767,
+      "cur_1v1": 2779,
       "max_1v1": 2790,
       "cur_tg": 1700,
       "max_tg": 1885,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 525860420,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 2776293,
@@ -106,13 +101,7 @@
       "cur_tg": 2132,
       "max_tg": 2254,
       "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525863093,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "Ux'Auu"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 9449579,
@@ -167,7 +156,12 @@
       "cur_tg": 1840,
       "max_tg": 1974,
       "last_1v1": "2026-11-26",
-      "last_tg": "2026-12-06"
+      "last_tg": "2026-12-06",
+      "live": {
+        "match": 525865379,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2295504,
@@ -563,7 +557,12 @@
       "cur_tg": 1714,
       "max_tg": 1813,
       "last_tg": "2026-12-06",
-      "last_1v1": "2026-11-28"
+      "last_1v1": "2026-11-28",
+      "live": {
+        "match": 525865379,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2969449,
