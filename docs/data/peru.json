@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-06T18:30:13Z",
+  "updated_at": "2026-12-06T18:35:09Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -178,7 +178,12 @@
       "cur_tg": 1716,
       "max_tg": 1843,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-06"
+      "last_tg": "2026-12-06",
+      "live": {
+        "match": 526011623,
+        "game": "Team Death Match",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4229962,
@@ -203,21 +208,6 @@
       "last_1v1": "2026-10-01"
     },
     {
-      "profile_id": 4234652,
-      "tag": "_The_Oldergold",
-      "cur_1v1": 1908,
-      "max_1v1": 1995,
-      "cur_tg": 1557,
-      "max_tg": 1719,
-      "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 526006055,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1865687,
       "tag": "Pentrus",
       "clan": "CTM",
@@ -226,6 +216,16 @@
       "cur_tg": 1534,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
+      "last_tg": "2026-12-05"
+    },
+    {
+      "profile_id": 4234652,
+      "tag": "_The_Oldergold",
+      "cur_1v1": 1888,
+      "max_1v1": 1995,
+      "cur_tg": 1557,
+      "max_tg": 1719,
+      "last_1v1": "2026-12-06",
       "last_tg": "2026-12-05"
     },
     {
