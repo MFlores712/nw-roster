@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T05:25:13Z",
+  "updated_at": "2026-12-06T05:30:15Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -63,17 +63,12 @@
       "profile_id": 5984120,
       "tag": "Combitooo",
       "clan": "Ux",
-      "cur_1v1": 2790,
-      "max_1v1": 2790,
+      "cur_1v1": 2800,
+      "max_1v1": 2800,
       "cur_tg": 1700,
       "max_tg": 1885,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 525874233,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 2776293,
@@ -158,15 +153,10 @@
       "clan": "hK",
       "cur_1v1": 2409,
       "max_1v1": 2409,
-      "cur_tg": 1806,
+      "cur_tg": 1815,
       "max_tg": 1974,
       "last_1v1": "2026-11-26",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 525875476,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 2295504,
@@ -352,13 +342,7 @@
       "cur_tg": 1934,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525876235,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "SynfonY__"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 1947348,
@@ -486,7 +470,12 @@
       "cur_tg": 1624,
       "max_tg": 1641,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-06"
+      "last_tg": "2026-12-06",
+      "live": {
+        "match": 525879249,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 358501,
@@ -560,15 +549,10 @@
       "clan": "KH",
       "cur_1v1": 1932,
       "max_1v1": 2060,
-      "cur_tg": 1687,
+      "cur_tg": 1700,
       "max_tg": 1813,
       "last_tg": "2026-12-06",
-      "last_1v1": "2026-11-28",
-      "live": {
-        "match": 525875476,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-28"
     },
     {
       "profile_id": 2969449,
@@ -579,7 +563,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 525877305,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]CemenTox"
+      }
     },
     {
       "profile_id": 324005,
