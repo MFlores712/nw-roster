@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-06T15:00:17Z",
+  "updated_at": "2026-12-06T15:20:12Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -177,14 +177,14 @@
       },
       "tag": "Lelouch",
       "clan": "CTM",
-      "cur_1v1": 1983,
+      "cur_1v1": 1973,
       "max_1v1": 2222,
       "cur_tg": 1845,
       "max_tg": 1851,
       "last_tg": "2026-12-05",
       "last_1v1": "2026-12-06",
       "live": {
-        "match": 525965051,
+        "match": 525969907,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "CTM | Lelouch ELO bajito"
@@ -210,19 +210,25 @@
       "cur_tg": 1534,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-05"
+      "last_tg": "2026-12-05",
+      "live": {
+        "match": 525969679,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "lopy32"
+      }
     },
     {
       "profile_id": 4234652,
       "tag": "_The_Oldergold",
-      "cur_1v1": 1859,
+      "cur_1v1": 1871,
       "max_1v1": 1995,
       "cur_tg": 1557,
       "max_tg": 1719,
       "last_1v1": "2026-12-06",
       "last_tg": "2026-12-05",
       "live": {
-        "match": 525962974,
+        "match": 525969425,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
