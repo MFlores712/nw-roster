@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T00:30:13Z",
+  "updated_at": "2026-12-06T00:35:10Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -101,7 +101,13 @@
       "cur_tg": 2132,
       "max_tg": 2254,
       "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-05"
+      "last_tg": "2026-12-05",
+      "live": {
+        "match": 525829723,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Ux'Auu"
+      }
     },
     {
       "profile_id": 9449579,
@@ -177,7 +183,13 @@
       "cur_tg": 1845,
       "max_tg": 1907,
       "last_1v1": "2026-11-11",
-      "last_tg": "2026-10-14"
+      "last_tg": "2026-10-14",
+      "live": {
+        "match": 525830096,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "Volg"
+      }
     },
     {
       "profile_id": 312774,
@@ -606,14 +618,14 @@
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
-      "cur_1v1": 1899,
+      "cur_1v1": 1889,
       "max_1v1": 1997,
       "cur_tg": 1686,
       "max_tg": 1737,
-      "last_1v1": "2026-12-05",
+      "last_1v1": "2026-12-06",
       "last_tg": "2026-12-04",
       "live": {
-        "match": 525827873,
+        "match": 525830313,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
