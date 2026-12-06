@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T03:45:10Z",
+  "updated_at": "2026-12-06T03:55:10Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -164,15 +164,10 @@
       "clan": "hK",
       "cur_1v1": 2409,
       "max_1v1": 2409,
-      "cur_tg": 1853,
+      "cur_tg": 1840,
       "max_tg": 1974,
       "last_1v1": "2026-11-26",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 525860266,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 2295504,
@@ -328,22 +323,6 @@
       "last_tg": "2026-11-05"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2126,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-06",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 525858391,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2850920,
       "tag": "Chimtzin",
       "clan": "Ux",
@@ -375,6 +354,22 @@
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
       "last_tg": "2026-12-02"
+    },
+    {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2101,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-06",
+      "last_tg": "2026-11-24",
+      "live": {
+        "match": 525864588,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1947348,
@@ -565,15 +560,10 @@
       "clan": "KH",
       "cur_1v1": 1932,
       "max_1v1": 2060,
-      "cur_tg": 1723,
+      "cur_tg": 1714,
       "max_tg": 1813,
       "last_tg": "2026-12-06",
-      "last_1v1": "2026-11-28",
-      "live": {
-        "match": 525860266,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-28"
     },
     {
       "profile_id": 2969449,
