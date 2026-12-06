@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T03:35:11Z",
+  "updated_at": "2026-12-06T03:45:10Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -106,7 +106,13 @@
       "cur_tg": 2132,
       "max_tg": 2254,
       "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-05"
+      "last_tg": "2026-12-05",
+      "live": {
+        "match": 525863093,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "Ux'Auu"
+      }
     },
     {
       "profile_id": 9449579,
@@ -257,6 +263,17 @@
       "last_tg": "2026-12-05"
     },
     {
+      "profile_id": 914665,
+      "tag": "Caguamas",
+      "clan": "nW",
+      "cur_1v1": 2251,
+      "max_1v1": 2289,
+      "cur_tg": 1790,
+      "max_tg": 2024,
+      "last_1v1": "2026-12-06",
+      "last_tg": "2026-12-05"
+    },
+    {
       "profile_id": 1485562,
       "tag": "MrOsoVC8",
       "clan": "VENÓN",
@@ -266,22 +283,6 @@
       "max_tg": 2099,
       "last_1v1": "2026-12-05",
       "last_tg": "2026-12-05"
-    },
-    {
-      "profile_id": 914665,
-      "tag": "Caguamas",
-      "clan": "nW",
-      "cur_1v1": 2232,
-      "max_1v1": 2289,
-      "cur_tg": 1790,
-      "max_tg": 2024,
-      "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525856365,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 757886,
@@ -483,6 +484,17 @@
       "last_tg": "2026-09-16"
     },
     {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 1966,
+      "max_1v1": 2115,
+      "cur_tg": 1763,
+      "max_tg": 1820,
+      "last_tg": "2026-12-05",
+      "last_1v1": "2026-12-06"
+    },
+    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -535,22 +547,6 @@
       "max_tg": 1824,
       "last_tg": "2026-12-05",
       "last_1v1": "2026-10-13"
-    },
-    {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 1950,
-      "max_1v1": 2115,
-      "cur_tg": 1763,
-      "max_tg": 1820,
-      "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-05",
-      "live": {
-        "match": 525859194,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2926018,
