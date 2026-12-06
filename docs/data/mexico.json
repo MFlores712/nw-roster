@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T22:40:16Z",
+  "updated_at": "2026-12-06T22:45:11Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -106,13 +106,7 @@
       "cur_tg": 2132,
       "max_tg": 2254,
       "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 526069706,
-        "game": "Team Random Map",
-        "format": "2v2",
-        "account": "Winter"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 9449579,
@@ -167,7 +161,12 @@
       "cur_tg": 1813,
       "max_tg": 1974,
       "last_1v1": "2026-11-26",
-      "last_tg": "2026-12-06"
+      "last_tg": "2026-12-06",
+      "live": {
+        "match": 526072534,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2295504,
@@ -367,6 +366,22 @@
       "last_tg": "2026-11-22"
     },
     {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2081,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-06",
+      "last_tg": "2026-11-24",
+      "live": {
+        "match": 526072964,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 13215279,
       "tag": "GO1_mx",
       "clan": "MZTK",
@@ -378,36 +393,15 @@
       "last_tg": "2026-12-06"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2072,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-06",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 526068568,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1261126,
       "tag": "Spirit",
       "clan": "SotC",
       "cur_1v1": 2060,
       "max_1v1": 2098,
-      "cur_tg": 1761,
+      "cur_tg": 1741,
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526067004,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 400111,
@@ -590,7 +584,12 @@
       "cur_tg": 1693,
       "max_tg": 1813,
       "last_tg": "2026-12-06",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 526072534,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 324005,
