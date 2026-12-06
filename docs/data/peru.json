@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-06T11:50:11Z",
+  "updated_at": "2026-12-06T12:05:10Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -125,17 +125,12 @@
     {
       "profile_id": 13518993,
       "tag": "Tatanos",
-      "cur_1v1": 2010,
+      "cur_1v1": 2023,
       "max_1v1": 2039,
       "cur_tg": 1669,
       "max_tg": 1703,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-11-21",
-      "live": {
-        "match": 525926972,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-21"
     },
     {
       "profile_id": 4229962,
