@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-06T03:55:10Z",
+  "updated_at": "2026-12-06T04:10:11Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -42,14 +42,14 @@
       "tag": "Dimo",
       "cur_1v1": 2480,
       "max_1v1": 2623,
-      "cur_tg": 1840,
+      "cur_tg": 1848,
       "max_tg": 1946,
       "last_1v1": "2026-12-06",
       "last_tg": "2026-12-06",
       "live": {
-        "match": 525863740,
-        "game": "Team Random Map",
-        "format": "3v3"
+        "match": 525867440,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
@@ -115,7 +115,13 @@
       "cur_tg": 2037,
       "max_tg": 2037,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-12-05"
+      "last_tg": "2026-12-05",
+      "live": {
+        "match": 525867227,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "CL_lorecs_diavlo"
+      }
     },
     {
       "profile_id": 6090060,
@@ -219,7 +225,12 @@
       "cur_tg": 1557,
       "max_tg": 1719,
       "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-05"
+      "last_tg": "2026-12-05",
+      "live": {
+        "match": 525867250,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3034651,
