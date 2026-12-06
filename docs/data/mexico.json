@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T23:35:10Z",
+  "updated_at": "2026-12-06T23:40:13Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -164,15 +164,10 @@
       "clan": "hK",
       "cur_1v1": 2409,
       "max_1v1": 2409,
-      "cur_tg": 1830,
+      "cur_tg": 1815,
       "max_tg": 1974,
       "last_1v1": "2026-11-26",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526079422,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 2295504,
@@ -361,22 +356,6 @@
       "last_tg": "2026-12-02"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2102,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-06",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 526077104,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1947348,
       "tag": "themariach1",
       "clan": "nW",
@@ -388,12 +367,23 @@
       "last_tg": "2026-11-22"
     },
     {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2080,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-06",
+      "last_tg": "2026-11-24"
+    },
+    {
       "profile_id": 13215279,
       "tag": "GO1_mx",
       "clan": "MZTK",
       "cur_1v1": 2073,
       "max_1v1": 2093,
-      "cur_tg": 1648,
+      "cur_tg": 1632,
       "max_tg": 1860,
       "last_1v1": "2026-11-25",
       "last_tg": "2026-12-06",
@@ -597,15 +587,10 @@
       "clan": "KH",
       "cur_1v1": 1909,
       "max_1v1": 2060,
-      "cur_tg": 1717,
+      "cur_tg": 1706,
       "max_tg": 1813,
       "last_tg": "2026-12-06",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 526079422,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 324005,
