@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T06:30:12Z",
+  "updated_at": "2026-12-06T06:35:10Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -282,17 +282,12 @@
     {
       "profile_id": 5803221,
       "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2193,
+      "cur_1v1": 2203,
       "max_1v1": 2255,
       "cur_tg": 1618,
       "max_tg": 1654,
       "last_tg": "2026-11-22",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 525885396,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 3816609,
@@ -527,22 +522,6 @@
       "last_1v1": "2026-10-13"
     },
     {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 1947,
-      "max_1v1": 2115,
-      "cur_tg": 1763,
-      "max_tg": 1820,
-      "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 525885303,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2926018,
       "tag": "PerezPodrido",
       "clan": "SotC",
@@ -574,6 +553,22 @@
       "max_tg": 1821,
       "last_tg": "2026-10-16",
       "last_1v1": "2026-09-18"
+    },
+    {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 1926,
+      "max_1v1": 2115,
+      "cur_tg": 1763,
+      "max_tg": 1820,
+      "last_tg": "2026-12-05",
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 525888055,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 324005,
