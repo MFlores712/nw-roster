@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T19:20:13Z",
+  "updated_at": "2026-12-06T19:25:09Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -312,6 +312,17 @@
       "last_tg": "2026-11-29"
     },
     {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2118,
+      "max_1v1": 2348,
+      "cur_tg": 1815,
+      "max_tg": 1907,
+      "last_1v1": "2026-12-06",
+      "last_tg": "2026-12-05"
+    },
+    {
       "profile_id": 2876835,
       "tag": "Abejorro",
       "clan": "nW",
@@ -321,22 +332,6 @@
       "max_tg": 1844,
       "last_1v1": "2026-12-01",
       "last_tg": "2026-12-01"
-    },
-    {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2104,
-      "max_1v1": 2348,
-      "cur_tg": 1815,
-      "max_tg": 1907,
-      "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 526021078,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 9770338,
