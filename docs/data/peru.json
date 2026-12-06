@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-06T23:30:14Z",
+  "updated_at": "2026-12-06T23:45:10Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -148,6 +148,21 @@
       "last_1v1": "2026-12-06"
     },
     {
+      "profile_id": 633255,
+      "tag": "Pragg",
+      "cur_1v1": 2011,
+      "max_1v1": 2177,
+      "cur_tg": 1716,
+      "max_tg": 1843,
+      "last_1v1": "2026-12-06",
+      "last_tg": "2026-12-06",
+      "live": {
+        "match": 526081444,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 4229962,
       "tag": "Réyiman",
       "clan": "LvSP",
@@ -168,21 +183,6 @@
       "max_tg": 1581,
       "last_1v1": "2026-12-04",
       "last_tg": "2026-11-19"
-    },
-    {
-      "profile_id": 633255,
-      "tag": "Pragg",
-      "cur_1v1": 2001,
-      "max_1v1": 2177,
-      "cur_tg": 1716,
-      "max_tg": 1843,
-      "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526081444,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4210400,
