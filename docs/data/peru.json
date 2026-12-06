@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-06T05:15:10Z",
+  "updated_at": "2026-12-06T05:20:13Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -94,17 +94,12 @@
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "nW",
-      "cur_1v1": 2049,
+      "cur_1v1": 2064,
       "max_1v1": 2123,
       "cur_tg": 1627,
       "max_tg": 1670,
       "last_tg": "2026-12-04",
-      "last_1v1": "2026-12-05",
-      "live": {
-        "match": 525873407,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 12167914,
@@ -202,15 +197,10 @@
       "clan": "LE",
       "cur_1v1": 1931,
       "max_1v1": 2130,
-      "cur_tg": 1645,
+      "cur_tg": 1652,
       "max_tg": 2009,
       "last_tg": "2026-12-06",
-      "last_1v1": "2026-10-01",
-      "live": {
-        "match": 525874609,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_1v1": "2026-10-01"
     },
     {
       "profile_id": 1865687,
@@ -221,13 +211,7 @@
       "cur_tg": 1534,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525873968,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "lopy32"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 4234652,
