@@ -1,6 +1,6 @@
 # Linked accounts
 
-Generated 2026-12-05T14:00:17Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
+Generated 2026-12-06T14:00:16Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
 Used to show players LIVE when they play on any of their accounts. Ratings are RM 1v1.
 
 ## new Wave
@@ -22,17 +22,17 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 |---|---|
 | Oni Kingstone | KingstoNe (—), Combi / KingstoNe (—), Kingstone (2225), Combi / TG Plasher (—) |
 | Ux Combitooo | Skirmisher Timing (2483), C, (2417, 2 links away), White Knight (2416, 2 links away) |
-| Ux Lobo | Ux'LobodeLaNieve (2599), BlackSlayer (1974), Combi / JyuVioleGrace (—), Ux'Auu (—), BlackSlayer (1461) |
+| Ux Lobo | Ux'LobodeLaNieve (2599), BlackSlayer (1974), Combi / JyuVioleGrace (—), Winter (—), BlackSlayer (1461) |
 | Ux Uzzi | Uzzi (2438), Metapod (—), Combi / Maruri (2364), 7Swords (—), Floki (—), Combi / 7Swords (2285), _Iridium_ (—), Maruri (—), El_Chompiras (—), Incadescence (1854), Reptar (1686, 2 links away) |
 | VENÓN Miauricio | xboxyyds8966 (—), [GDL] Chuchito (646), IranX (—), Mau AE1313 (—), DiscipuloDeSoldaditoDePlomo (1771), VENÓN / Mauricio (2499), Papa de Botzanga (—), Mauricioae13 (—), [GDL] Chuchito (—) |
 | VENÓN EnvyZ | S1mulated w (2213), KH / Murdock (2033) |
 | hK SoyLaHostia | Warlock_Ndk (2365) |
 | hK Keno_ | Ideas.Necias (2073), _Siesta (—), Stevenash_ (2429), hK / Siesta (2471), hK / RanDoM (2320) |
-| hK Imfury_ | _Imfury_ (2237), The_Fury (2415) |
+| hK Imfury_ | _Imfury_ (2237), The_Fury (2387) |
 | VENÓN MrOsoVC8 | Combi / Noob (1987), Discipulo de eL / Bicho (2134), FlagPlayer (705), Danyselacome (2140), FanDelPerrubis (1947), babababa (2056) |
 | VENÓN SiNisTeR | VENÓN / SiNisTeR (2327), SiNisTeR (2114), Taquería El Primo (2041), OrangeKato (—), DSLG / Acuna (1516, 2 links away), Pichulita Feli (—, 3 links away), DSLG / NotAcuna (1649, 3 links away), NotAcuna_ (1529, 3 links away) |
 | hK Puerco Black | THE_BLACK_PIG (—), PuercoBlackTG (—), BlukuUktan (—), blukuuktan (—), lechon_negro (—), BlackAbE (—), puerco_white (—), Rook4Ever (1968), mamadejuannn (1793), RandomPlayer (1639), SecretFace (2150), osirismichelle95 (2008) |
-| hK Eren | Volg (2237), Rhaegar (1879), hK / Andobienmachinsobrelaidea (1886), Mexican Pyscho (1777), twitch.tv/sunshine_aoe (1843), Tryw (—), LE / Dimoking (1661, 2 links away), larryRy cañonga! (—, 2 links away) |
+| hK Eren | Volg (2225), Rhaegar (1879), hK / Andobienmachinsobrelaidea (1886), Mexican Pyscho (1777), twitch.tv/sunshine_aoe (1843), Tryw (—), LE / Dimoking (1661, 2 links away), larryRy cañonga! (—, 2 links away) |
 | iamkaito | nW / iamkaito (2085) |
 | ChossMx | FierroFlash (2271) |
 | VN DarK_KnighT_ | 1106779817143 (1979) |
@@ -77,7 +77,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 |---|---|
 | Ux Ozone | Marcus Fenix (—), O3 (2123), DS_Negan (—) |
 | Manuel | — |
-| NuMa AngelR | monroyjohan29 (—), [NuMa] MancoFarfan (1340), Xever Clan de Hpts (1427), NuMa / AngelR2 (2382), NuMa / Empire (1688, 2 links away), VoyMeta (1562, 3 links away) |
+| NuMa AngelR | monroyjohan29 (—), [NuMa] MancoFarfan (1340), Xever Clan de Hpts (1427), NuMa / AngelR2 (2382), NuMa / Empire (1722, 2 links away), VoyMeta (1562, 3 links away) |
 | VL Tou | Retember (2035), Seteada Remix (1503, 2 links away) |
 | JOLIAT | Alvaro_Uribest (1917), Man_at_Laptop (2049) |
 | NuMa OliverAtom | Voywall (1859) |
@@ -100,7 +100,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | VIT Hearttt | X (—) |
 | Dimo | Dimo (2447), Anubis (2152), _DonCagón (2370) |
 | LE WilliamS | LE / WilliamS (2360) |
-| CTM Lelouch | CTM / Lelouch ELO bajito (1986), CTM / Lelouch Jogo Bonito (2235), DK_Chris Evans (1769), CTM / Ligth (2156), CTM / Lelouch jugando borracho (2222), Combi / Controla tus palabras (1740) |
+| CTM Lelouch | CTM / Lelouch ELO bajito (1995), CTM / Lelouch Jogo Bonito (2235), DK_Chris Evans (1769), CTM / Ligth (2156), CTM / Lelouch jugando borracho (2222), Combi / Controla tus palabras (1740) |
 | CL Rey Enigmaaa | [CL] The Fabulous Merasmus (1731), Lord Of War con Tuberculosis (—, 2 links away), [CL] Tatán (1471, 2 links away), CL / PainFelipeJupyCastigador (2011, 2 links away) |
 | VL Lil Franco | Ferxxo (1998) |
 | LvSP Réyiman | Akira Toreyama (—) |
@@ -108,10 +108,10 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | CL lorecs | CL_lorecs_diavlo (1986), Di4vl0 (1247), Dratz (1494) |
 | Legendario | LE / dabighead (2006), Take (1984), Denniz (1971), Igor (1957) |
 | AtilA | AtilA (1831) |
-| Tempo | — |
+| Pragg | — |
 | _The_Oldergold | — |
-| LE Dia franptom | LE / Emaxcito2 (1974), LE/ valx1111 (—) |
+| LE Dia franptom | LE / Emaxcito2 (1928), LE/ valx1111 (—) |
 | KinG of QUILLA | — |
-| CTM Pentrus | lopy32 (772), CTM / VaccumDestroyer (1713), alexandra1845 (—), levatoan96 (—) |
+| CTM Pentrus | lopy32 (790), CTM / VaccumDestroyer (1677), alexandra1845 (—), levatoan96 (—) |
 | Tatanos | HR PUGRRITO (2107), Mini pug (1572, 2 links away), Panini (—, 2 links away), BACHIRA (1505, 2 links away), PN / FULL DEFEND (1800, 2 links away), Andreu pero sin manos (1823, 2 links away), Susy Diaz (1601, 2 links away), Ceviche de elite (1838, 2 links away), Pugrrito (2008, 2 links away), HR SHOKO (2076, 2 links away) |
 | LE Darwiz1233 | julio123 (—) |
