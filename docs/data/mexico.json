@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T22:20:14Z",
+  "updated_at": "2026-12-06T22:25:11Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -106,13 +106,7 @@
       "cur_tg": 2132,
       "max_tg": 2254,
       "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 526061643,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Winter"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 9449579,
@@ -156,13 +150,7 @@
       "cur_tg": 2215,
       "max_tg": 2227,
       "last_tg": "2026-11-16",
-      "last_1v1": "2026-10-31",
-      "live": {
-        "match": 526058671,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "DSLG | NotAcuna"
-      }
+      "last_1v1": "2026-10-31"
     },
     {
       "profile_id": 580573,
@@ -397,7 +385,12 @@
       "cur_tg": 1729,
       "max_tg": 1747,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-11-24"
+      "last_tg": "2026-11-24",
+      "live": {
+        "match": 526068568,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1261126,
