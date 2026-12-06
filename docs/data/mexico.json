@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T06:35:10Z",
+  "updated_at": "2026-12-06T06:45:16Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:17Z",
     "ranks": {
@@ -552,7 +552,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 525888286,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]CemenTox"
+      }
     },
     {
       "profile_id": 358501,
