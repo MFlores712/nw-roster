@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-07T06:55:10Z",
+  "updated_at": "2026-12-07T09:50:14Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -134,7 +134,13 @@
       "cur_tg": 1837,
       "max_tg": 1856,
       "last_tg": "2026-12-06",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 526156607,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "CTM | Lelouch ELO bajito"
+      }
     },
     {
       "profile_id": 1359694,
