@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-07T22:20:22Z",
+  "updated_at": "2026-12-07T22:30:14Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -107,14 +107,14 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2625,
+      "cur_1v1": 2598,
       "max_1v1": 2703,
       "cur_tg": 2132,
       "max_tg": 2254,
       "last_1v1": "2026-12-07",
       "last_tg": "2026-12-05",
       "live": {
-        "match": 526278626,
+        "match": 526285669,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -420,6 +420,16 @@
       "last_1v1": "2026-03-21"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 2010,
+      "max_1v1": 2032,
+      "cur_tg": 1634,
+      "max_tg": 1641,
+      "last_1v1": "2026-12-07",
+      "last_tg": "2026-12-07"
+    },
+    {
       "profile_id": 2291749,
       "tag": "Biner",
       "cur_1v1": 2008,
@@ -461,21 +471,6 @@
       "max_tg": 1865,
       "last_tg": "2026-12-06",
       "last_1v1": "2026-11-25"
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1999,
-      "max_1v1": 2032,
-      "cur_tg": 1634,
-      "max_tg": 1641,
-      "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526281019,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 6501299,
