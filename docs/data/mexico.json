@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-07T01:05:09Z",
+  "updated_at": "2026-12-07T01:10:13Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -376,36 +376,26 @@
       "last_tg": "2026-11-22"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2080,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-06",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 526093667,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13215279,
       "tag": "GO1_mx",
       "clan": "MZTK",
       "cur_1v1": 2073,
       "max_1v1": 2093,
-      "cur_tg": 1630,
+      "cur_tg": 1642,
       "max_tg": 1860,
       "last_1v1": "2026-11-25",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526091666,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-07"
+    },
+    {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2064,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-07",
+      "last_tg": "2026-11-24"
     },
     {
       "profile_id": 1261126,
@@ -488,21 +478,6 @@
       }
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1964,
-      "max_1v1": 2032,
-      "cur_tg": 1621,
-      "max_tg": 1641,
-      "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526094435,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -534,6 +509,16 @@
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
       "last_tg": "2026-12-04"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1955,
+      "max_1v1": 2032,
+      "cur_tg": 1621,
+      "max_tg": 1641,
+      "last_1v1": "2026-12-07",
+      "last_tg": "2026-12-07"
     },
     {
       "profile_id": 2986966,
