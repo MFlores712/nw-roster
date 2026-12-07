@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-07T01:10:13Z",
+  "updated_at": "2026-12-07T01:17:24Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -94,17 +94,12 @@
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "nW",
-      "cur_1v1": 2048,
+      "cur_1v1": 2044,
       "max_1v1": 2123,
       "cur_tg": 1627,
       "max_tg": 1670,
       "last_tg": "2026-12-04",
-      "last_1v1": "2026-12-07",
-      "live": {
-        "match": 526095568,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-07"
     },
     {
       "profile_id": 12167914,
@@ -135,13 +130,7 @@
       "cur_tg": 1669,
       "max_tg": 1703,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-11-21",
-      "live": {
-        "match": 526096235,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "HR PUGRRITO"
-      }
+      "last_tg": "2026-11-21"
     },
     {
       "profile_id": 2366434,
@@ -166,12 +155,7 @@
       "cur_tg": 1716,
       "max_tg": 1843,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526096317,
-        "game": "Team Death Match",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 4229962,
