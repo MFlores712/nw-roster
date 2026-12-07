@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-07T04:35:22Z",
+  "updated_at": "2026-12-07T04:50:10Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -42,15 +42,10 @@
       "clan": "nW",
       "cur_1v1": 2403,
       "max_1v1": 2495,
-      "cur_tg": 1799,
+      "cur_tg": 1806,
       "max_tg": 1945,
       "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526127859,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-07"
     },
     {
       "profile_id": 6838238,
