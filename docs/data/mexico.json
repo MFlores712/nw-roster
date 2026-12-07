@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-07T20:45:12Z",
+  "updated_at": "2026-12-07T20:55:09Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -292,7 +292,12 @@
       "cur_tg": 1618,
       "max_tg": 1654,
       "last_tg": "2026-11-22",
-      "last_1v1": "2026-12-07"
+      "last_1v1": "2026-12-07",
+      "live": {
+        "match": 526266345,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2850920,
@@ -464,6 +469,17 @@
       "last_1v1": "2026-10-24"
     },
     {
+      "profile_id": 2926018,
+      "tag": "PerezPodrido",
+      "clan": "SotC",
+      "cur_1v1": 1985,
+      "max_1v1": 2039,
+      "cur_tg": 1837,
+      "max_tg": 1888,
+      "last_1v1": "2026-12-07",
+      "last_tg": "2026-12-07"
+    },
+    {
       "profile_id": 3254820,
       "tag": "__Chino",
       "cur_1v1": 1984,
@@ -472,22 +488,6 @@
       "max_tg": 1641,
       "last_1v1": "2026-12-07",
       "last_tg": "2026-12-07"
-    },
-    {
-      "profile_id": 2926018,
-      "tag": "PerezPodrido",
-      "clan": "SotC",
-      "cur_1v1": 1969,
-      "max_1v1": 2039,
-      "cur_tg": 1837,
-      "max_tg": 1888,
-      "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526263665,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 235877,
@@ -539,6 +539,17 @@
       }
     },
     {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 1950,
+      "max_1v1": 2115,
+      "cur_tg": 1763,
+      "max_tg": 1820,
+      "last_tg": "2026-12-05",
+      "last_1v1": "2026-12-07"
+    },
+    {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
       "cur_1v1": 1940,
@@ -547,22 +558,6 @@
       "max_tg": 1755,
       "last_1v1": "2026-12-06",
       "last_tg": "2026-09-16"
-    },
-    {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 1937,
-      "max_1v1": 2115,
-      "cur_tg": 1763,
-      "max_tg": 1820,
-      "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 526261604,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2969449,
