@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-07T14:00:20Z",
+  "updated_at": "2026-12-07T14:07:53Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -463,6 +463,22 @@
       "last_tg": "2026-12-07"
     },
     {
+      "profile_id": 2926018,
+      "tag": "PerezPodrido",
+      "clan": "SotC",
+      "cur_1v1": 1966,
+      "max_1v1": 2039,
+      "cur_tg": 1859,
+      "max_tg": 1888,
+      "last_1v1": "2026-12-07",
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 526187046,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -505,22 +521,6 @@
       "max_tg": 1824,
       "last_tg": "2026-12-07",
       "last_1v1": "2026-10-13"
-    },
-    {
-      "profile_id": 2926018,
-      "tag": "PerezPodrido",
-      "clan": "SotC",
-      "cur_1v1": 1945,
-      "max_1v1": 2039,
-      "cur_tg": 1859,
-      "max_tg": 1888,
-      "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 526187046,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 467847,
