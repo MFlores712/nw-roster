@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-07T22:10:12Z",
+  "updated_at": "2026-12-07T22:20:22Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -211,14 +211,14 @@
     {
       "profile_id": 9031952,
       "tag": "ChossMx",
-      "cur_1v1": 2298,
+      "cur_1v1": 2286,
       "max_1v1": 2331,
       "cur_tg": 1931,
       "max_tg": 1995,
       "last_1v1": "2026-12-07",
       "last_tg": "2026-11-26",
       "live": {
-        "match": 526275891,
+        "match": 526283501,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -435,15 +435,10 @@
       "clan": "VN",
       "cur_1v1": 2002,
       "max_1v1": 2121,
-      "cur_tg": 1843,
+      "cur_tg": 1824,
       "max_tg": 1997,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 526279178,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-07"
     },
     {
       "profile_id": 2926018,
@@ -597,15 +592,10 @@
       "clan": "VN",
       "cur_1v1": 1909,
       "max_1v1": 1929,
-      "cur_tg": 1855,
+      "cur_tg": 1836,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526279178,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-07"
     },
     {
       "profile_id": 12472496,
