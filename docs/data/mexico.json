@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-07T21:35:13Z",
+  "updated_at": "2026-12-07T21:40:12Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -112,7 +112,12 @@
       "cur_tg": 2132,
       "max_tg": 2254,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-05"
+      "last_tg": "2026-12-05",
+      "live": {
+        "match": 526275604,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 401359,
@@ -192,21 +197,6 @@
       "last_1v1": "2026-11-09"
     },
     {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2316,
-      "max_1v1": 2331,
-      "cur_tg": 1931,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-07",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 526267926,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 9666666,
       "tag": "Guki",
       "cur_1v1": 2302,
@@ -217,6 +207,21 @@
       "last_tg": "2025-06-11",
       "inactive": true,
       "last_seen": "2025-06-11"
+    },
+    {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2298,
+      "max_1v1": 2331,
+      "cur_tg": 1931,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-07",
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 526275891,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 310739,
@@ -430,6 +435,17 @@
       "last_tg": "2026-11-20"
     },
     {
+      "profile_id": 1249720,
+      "tag": "Lice_Slide",
+      "clan": "VN",
+      "cur_1v1": 2002,
+      "max_1v1": 2121,
+      "cur_tg": 1843,
+      "max_tg": 1997,
+      "last_1v1": "2026-12-07",
+      "last_tg": "2026-12-04"
+    },
+    {
       "profile_id": 278380,
       "tag": "Lemoine",
       "clan": "VL",
@@ -439,22 +455,6 @@
       "max_tg": 1865,
       "last_tg": "2026-12-06",
       "last_1v1": "2026-11-25"
-    },
-    {
-      "profile_id": 1249720,
-      "tag": "Lice_Slide",
-      "clan": "VN",
-      "cur_1v1": 1994,
-      "max_1v1": 2121,
-      "cur_tg": 1843,
-      "max_tg": 1997,
-      "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 526270988,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 6501299,
