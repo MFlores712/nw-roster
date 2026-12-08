@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-08T02:10:11Z",
+  "updated_at": "2026-12-08T02:15:11Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -101,7 +101,13 @@
       "cur_tg": 2146,
       "max_tg": 2151,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16"
+      "last_tg": "2026-11-16",
+      "live": {
+        "match": 526321116,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "[GDL] Chuchito"
+      }
     },
     {
       "profile_id": 2920057,
@@ -156,7 +162,12 @@
       "cur_tg": 1813,
       "max_tg": 1974,
       "last_1v1": "2026-11-26",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 526321191,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2295504,
@@ -579,7 +590,12 @@
       "cur_tg": 1694,
       "max_tg": 1813,
       "last_tg": "2026-12-08",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 526321191,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 324005,
