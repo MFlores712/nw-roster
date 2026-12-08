@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-08T03:05:10Z",
+  "updated_at": "2026-12-08T03:15:11Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -260,14 +260,14 @@
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
-      "cur_1v1": 2260,
+      "cur_1v1": 2246,
       "max_1v1": 2365,
       "cur_tg": 2053,
       "max_tg": 2142,
-      "last_1v1": "2026-12-07",
+      "last_1v1": "2026-12-08",
       "last_tg": "2026-12-06",
       "live": {
-        "match": 526328183,
+        "match": 526331348,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -302,17 +302,12 @@
     {
       "profile_id": 5803221,
       "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2205,
+      "cur_1v1": 2220,
       "max_1v1": 2255,
       "cur_tg": 1618,
       "max_tg": 1654,
       "last_tg": "2026-11-22",
-      "last_1v1": "2026-12-08",
-      "live": {
-        "match": 526329752,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-08"
     },
     {
       "profile_id": 2850920,
@@ -637,7 +632,12 @@
       "cur_tg": 1754,
       "max_tg": 1805,
       "last_tg": "2026-12-08",
-      "last_1v1": "2026-10-16"
+      "last_1v1": "2026-10-16",
+      "live": {
+        "match": 526331085,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 233625,
