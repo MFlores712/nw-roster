@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-08T14:30:18Z",
+  "updated_at": "2026-12-08T14:35:09Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:20Z",
     "ranks": {
@@ -30,17 +30,12 @@
       "profile_id": 582058,
       "tag": "Hearttt",
       "clan": "VIT",
-      "cur_1v1": 2723,
+      "cur_1v1": 2734,
       "max_1v1": 2978,
       "cur_tg": 1782,
       "max_tg": 1782,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-07-16",
-      "live": {
-        "match": 526407282,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-07-16"
     },
     {
       "profile_id": 3216208,
@@ -61,7 +56,12 @@
       "cur_tg": 1772,
       "max_tg": 1846,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-07"
+      "last_tg": "2026-12-07",
+      "live": {
+        "match": 526411276,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4706179,
@@ -104,7 +104,12 @@
       "cur_tg": 1669,
       "max_tg": 1703,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-11-21"
+      "last_tg": "2026-11-21",
+      "live": {
+        "match": 526411232,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12167914,
