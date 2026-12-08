@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-08T21:35:11Z",
+  "updated_at": "2026-12-08T21:50:12Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:20Z",
     "ranks": {
@@ -197,21 +197,6 @@
       "last_1v1": "2026-11-09"
     },
     {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2303,
-      "max_1v1": 2331,
-      "cur_tg": 1931,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-07",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 526496317,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 9666666,
       "tag": "Guki",
       "cur_1v1": 2302,
@@ -222,6 +207,16 @@
       "last_tg": "2025-06-11",
       "inactive": true,
       "last_seen": "2025-06-11"
+    },
+    {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2299,
+      "max_1v1": 2331,
+      "cur_tg": 1931,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-08",
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 310739,
