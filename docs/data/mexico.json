@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-08T15:35:12Z",
+  "updated_at": "2026-12-08T15:40:12Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:20Z",
     "ranks": {
@@ -242,22 +242,6 @@
       "last_tg": "2026-12-07"
     },
     {
-      "profile_id": 4412109,
-      "tag": "HGB",
-      "clan": "hK",
-      "cur_1v1": 2263,
-      "max_1v1": 2365,
-      "cur_tg": 2053,
-      "max_tg": 2142,
-      "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526420823,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13138746,
       "tag": "FraKTal_Black",
       "clan": "hK",
@@ -267,6 +251,22 @@
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
       "last_tg": "2026-12-08"
+    },
+    {
+      "profile_id": 4412109,
+      "tag": "HGB",
+      "clan": "hK",
+      "cur_1v1": 2258,
+      "max_1v1": 2365,
+      "cur_tg": 2053,
+      "max_tg": 2142,
+      "last_1v1": "2026-12-08",
+      "last_tg": "2026-12-06",
+      "live": {
+        "match": 526423763,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1485562,
@@ -323,22 +323,6 @@
       "last_tg": "2026-12-01"
     },
     {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2103,
-      "max_1v1": 2348,
-      "cur_tg": 1816,
-      "max_tg": 1907,
-      "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526419307,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 9770338,
       "tag": "SynfonY",
       "clan": "CL",
@@ -348,6 +332,22 @@
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
       "last_tg": "2026-12-07"
+    },
+    {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2100,
+      "max_1v1": 2348,
+      "cur_tg": 1816,
+      "max_tg": 1907,
+      "last_1v1": "2026-12-08",
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 526423763,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 917863,
