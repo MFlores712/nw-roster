@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-08T15:10:13Z",
+  "updated_at": "2026-12-08T15:15:20Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:20Z",
     "ranks": {
@@ -107,22 +107,6 @@
       "last_tg": "2026-12-05"
     },
     {
-      "profile_id": 13518993,
-      "tag": "RH",
-      "clan": "HR",
-      "cur_1v1": 2039,
-      "max_1v1": 2048,
-      "cur_tg": 1669,
-      "max_tg": 1703,
-      "last_1v1": "2026-12-08",
-      "last_tg": "2026-11-21",
-      "live": {
-        "match": 526413780,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "nW",
@@ -142,6 +126,22 @@
       "max_tg": 1840,
       "last_tg": "2026-12-08",
       "last_1v1": "2026-09-24"
+    },
+    {
+      "profile_id": 13518993,
+      "tag": "RH",
+      "clan": "HR",
+      "cur_1v1": 2030,
+      "max_1v1": 2048,
+      "cur_tg": 1669,
+      "max_tg": 1703,
+      "last_1v1": "2026-12-08",
+      "last_tg": "2026-11-21",
+      "live": {
+        "match": 526418840,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 633255,
@@ -230,7 +230,12 @@
       "cur_tg": 1538,
       "max_tg": 1719,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-07"
+      "last_tg": "2026-12-07",
+      "live": {
+        "match": 526419230,
+        "game": "1v1 Empire Wars",
+        "format": "1v1"
+      }
     }
   ],
   "show_top": 15
