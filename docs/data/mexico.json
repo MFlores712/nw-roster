@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-08T01:45:11Z",
+  "updated_at": "2026-12-08T02:00:17Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -523,6 +523,17 @@
       "last_tg": "2026-12-04"
     },
     {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 1959,
+      "max_1v1": 2115,
+      "cur_tg": 1763,
+      "max_tg": 1820,
+      "last_tg": "2026-12-05",
+      "last_1v1": "2026-12-08"
+    },
+    {
       "profile_id": 2986966,
       "tag": "JPGP",
       "clan": "VL",
@@ -537,22 +548,6 @@
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "eFotboll"
-      }
-    },
-    {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 1942,
-      "max_1v1": 2115,
-      "cur_tg": 1763,
-      "max_tg": 1820,
-      "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-08",
-      "live": {
-        "match": 526313038,
-        "game": "1v1 Random Map",
-        "format": "1v1"
       }
     },
     {
