@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-08T05:00:21Z",
+  "updated_at": "2026-12-08T05:05:09Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -68,7 +68,12 @@
       "cur_tg": 1743,
       "max_tg": 1885,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-07"
+      "last_tg": "2026-12-07",
+      "live": {
+        "match": 526346138,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2776293,
@@ -269,15 +274,10 @@
       "clan": "VENÓN",
       "cur_1v1": 2246,
       "max_1v1": 2394,
-      "cur_tg": 1860,
+      "cur_tg": 1875,
       "max_tg": 2099,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526343505,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 757886,
@@ -331,7 +331,12 @@
       "cur_tg": 1824,
       "max_tg": 1907,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 526346138,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9770338,
@@ -554,15 +559,10 @@
       "tag": "DoN.Vergas",
       "cur_1v1": 1937,
       "max_1v1": 2078,
-      "cur_tg": 1648,
+      "cur_tg": 1670,
       "max_tg": 1755,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-09-16",
-      "live": {
-        "match": 526343505,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 2969449,
