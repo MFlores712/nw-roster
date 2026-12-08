@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-08T05:30:18Z",
+  "updated_at": "2026-12-08T05:40:13Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -103,7 +103,7 @@
       "last_1v1": "2026-11-27",
       "last_tg": "2026-11-16",
       "live": {
-        "match": 526348241,
+        "match": 526350538,
         "game": "Team Random Map",
         "format": "4v4",
         "account": "[GDL] Chuchito"
@@ -261,7 +261,12 @@
       "cur_tg": 1926,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 526350343,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 1485562,
@@ -342,7 +347,13 @@
       "cur_tg": 1938,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-07"
+      "last_tg": "2026-12-07",
+      "live": {
+        "match": 526350343,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "SynfonY17"
+      }
     },
     {
       "profile_id": 917863,
@@ -534,22 +545,6 @@
       "last_1v1": "2026-10-13"
     },
     {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 1941,
-      "max_1v1": 2115,
-      "cur_tg": 1763,
-      "max_tg": 1820,
-      "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-08",
-      "live": {
-        "match": 526348744,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
       "cur_1v1": 1937,
@@ -580,6 +575,17 @@
         "format": "4v4",
         "account": "[GDL]CemenTox"
       }
+    },
+    {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 1925,
+      "max_1v1": 2115,
+      "cur_tg": 1763,
+      "max_tg": 1820,
+      "last_tg": "2026-12-05",
+      "last_1v1": "2026-12-08"
     },
     {
       "profile_id": 13241217,
