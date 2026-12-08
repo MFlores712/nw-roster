@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-08T00:10:12Z",
+  "updated_at": "2026-12-08T00:15:10Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -101,13 +101,7 @@
       "cur_tg": 2146,
       "max_tg": 2151,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16",
-      "live": {
-        "match": 526298873,
-        "game": "Team Random Map",
-        "format": "2v2",
-        "account": "[GDL] Chuchito"
-      }
+      "last_tg": "2026-11-16"
     },
     {
       "profile_id": 2920057,
@@ -115,15 +109,10 @@
       "clan": "Ux",
       "cur_1v1": 2605,
       "max_1v1": 2703,
-      "cur_tg": 2132,
+      "cur_tg": 2145,
       "max_tg": 2254,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 526298626,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 401359,
@@ -299,12 +288,12 @@
     {
       "profile_id": 5803221,
       "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2188,
+      "cur_1v1": 2195,
       "max_1v1": 2255,
       "cur_tg": 1618,
       "max_tg": 1654,
       "last_tg": "2026-11-22",
-      "last_1v1": "2026-12-07",
+      "last_1v1": "2026-12-08",
       "live": {
         "match": 526299934,
         "game": "1v1 Random Map",
@@ -353,7 +342,12 @@
       "cur_tg": 1805,
       "max_tg": 1907,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-07"
+      "last_tg": "2026-12-07",
+      "live": {
+        "match": 526302365,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 9770338,
