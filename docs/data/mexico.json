@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-08T02:20:11Z",
+  "updated_at": "2026-12-08T02:25:10Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -428,17 +428,12 @@
     {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 2019,
+      "cur_1v1": 2029,
       "max_1v1": 2032,
       "cur_tg": 1652,
       "max_tg": 1652,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526320341,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-07"
     },
     {
       "profile_id": 2291749,
