@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-08T03:50:12Z",
+  "updated_at": "2026-12-08T03:55:10Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -255,17 +255,12 @@
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
-      "cur_1v1": 2250,
+      "cur_1v1": 2254,
       "max_1v1": 2365,
       "cur_tg": 2053,
       "max_tg": 2142,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526334663,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 1485562,
@@ -273,15 +268,10 @@
       "clan": "VENÓN",
       "cur_1v1": 2246,
       "max_1v1": 2394,
-      "cur_tg": 1830,
+      "cur_tg": 1840,
       "max_tg": 2099,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 526333252,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 757886,
@@ -381,15 +371,10 @@
       "clan": "MZTK",
       "cur_1v1": 2073,
       "max_1v1": 2093,
-      "cur_tg": 1601,
+      "cur_tg": 1618,
       "max_tg": 1860,
       "last_1v1": "2026-11-25",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526334293,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 2934597,
@@ -559,21 +544,6 @@
       "last_1v1": "2026-10-13"
     },
     {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1940,
-      "max_1v1": 2078,
-      "cur_tg": 1648,
-      "max_tg": 1755,
-      "last_1v1": "2026-12-06",
-      "last_tg": "2026-09-16",
-      "live": {
-        "match": 526333303,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2969449,
       "tag": "BetoxAOE",
       "clan": "VENÓN",
@@ -583,6 +553,21 @@
       "max_tg": 1821,
       "last_tg": "2026-10-16",
       "last_1v1": "2026-09-18"
+    },
+    {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1929,
+      "max_1v1": 2078,
+      "cur_tg": 1648,
+      "max_tg": 1755,
+      "last_1v1": "2026-12-08",
+      "last_tg": "2026-09-16",
+      "live": {
+        "match": 526337428,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13241217,
@@ -623,15 +608,10 @@
       "clan": "Ux",
       "cur_1v1": 1909,
       "max_1v1": 1909,
-      "cur_tg": 1759,
+      "cur_tg": 1774,
       "max_tg": 1805,
       "last_tg": "2026-12-08",
-      "last_1v1": "2026-10-16",
-      "live": {
-        "match": 526334132,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-10-16"
     },
     {
       "profile_id": 233625,
