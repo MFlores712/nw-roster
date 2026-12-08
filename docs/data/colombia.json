@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-08T16:05:11Z",
+  "updated_at": "2026-12-08T16:10:12Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:20Z",
     "ranks": {
@@ -139,22 +139,6 @@
       "last_tg": "2026-10-02"
     },
     {
-      "profile_id": 1062980,
-      "tag": "DeaH",
-      "clan": "VLC",
-      "cur_1v1": 1901,
-      "max_1v1": 2010,
-      "cur_tg": 1680,
-      "max_tg": 1764,
-      "last_1v1": "2026-12-05",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526428175,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1542191,
       "tag": "obi11",
       "cur_1v1": 1901,
@@ -163,6 +147,17 @@
       "max_tg": 1871,
       "last_tg": "2026-11-14",
       "last_1v1": "2026-11-23"
+    },
+    {
+      "profile_id": 1062980,
+      "tag": "DeaH",
+      "clan": "VLC",
+      "cur_1v1": 1888,
+      "max_1v1": 2010,
+      "cur_tg": 1680,
+      "max_tg": 1764,
+      "last_1v1": "2026-12-08",
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 12722189,
