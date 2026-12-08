@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-08T02:50:11Z",
+  "updated_at": "2026-12-08T02:55:10Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -153,15 +153,10 @@
       "clan": "hK",
       "cur_1v1": 2409,
       "max_1v1": 2409,
-      "cur_tg": 1814,
+      "cur_tg": 1807,
       "max_tg": 1974,
       "last_1v1": "2026-11-26",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526324289,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 2295504,
@@ -246,15 +241,10 @@
       "clan": "hK",
       "cur_1v1": 2263,
       "max_1v1": 2273,
-      "cur_tg": 1930,
+      "cur_tg": 1921,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 526324289,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 4412109,
@@ -427,7 +417,12 @@
       "cur_tg": 1652,
       "max_tg": 1652,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-07"
+      "last_tg": "2026-12-07",
+      "live": {
+        "match": 526327892,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 2291749,
@@ -470,7 +465,12 @@
       "cur_tg": 1697,
       "max_tg": 1865,
       "last_tg": "2026-12-08",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 526327892,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 6501299,
@@ -514,7 +514,13 @@
       "cur_tg": 1712,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 526327892,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "jax_teller"
+      }
     },
     {
       "profile_id": 358501,
@@ -576,15 +582,10 @@
       "clan": "KH",
       "cur_1v1": 1909,
       "max_1v1": 2060,
-      "cur_tg": 1696,
+      "cur_tg": 1691,
       "max_tg": 1813,
       "last_tg": "2026-12-08",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 526324289,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 324005,
