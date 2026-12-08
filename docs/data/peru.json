@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-08T13:40:20Z",
+  "updated_at": "2026-12-08T13:45:11Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:20Z",
     "ranks": {
@@ -35,7 +35,12 @@
       "cur_tg": 1782,
       "max_tg": 1782,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-07-16"
+      "last_tg": "2026-07-16",
+      "live": {
+        "match": 526402452,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3216208,
@@ -143,6 +148,17 @@
       "last_tg": "2026-12-06"
     },
     {
+      "profile_id": 4229962,
+      "tag": "Réyiman",
+      "clan": "LvSP",
+      "cur_1v1": 2018,
+      "max_1v1": 2139,
+      "cur_tg": 1461,
+      "max_tg": 1719,
+      "last_1v1": "2026-12-08",
+      "last_tg": "2026-12-03"
+    },
+    {
       "profile_id": 4167535,
       "tag": "Dia franptom",
       "clan": "LE",
@@ -172,22 +188,6 @@
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "CTM | Lelouch ELO bajito"
-      }
-    },
-    {
-      "profile_id": 4229962,
-      "tag": "Réyiman",
-      "clan": "LvSP",
-      "cur_1v1": 1992,
-      "max_1v1": 2139,
-      "cur_tg": 1461,
-      "max_tg": 1719,
-      "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 526399048,
-        "game": "1v1 Random Map",
-        "format": "1v1"
       }
     },
     {
