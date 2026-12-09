@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T03:05:19Z",
+  "updated_at": "2026-12-09T03:10:12Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:20Z",
     "ranks": {
@@ -156,7 +156,12 @@
       "cur_tg": 1791,
       "max_tg": 1974,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 526555136,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2295504,
@@ -178,7 +183,13 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24"
+      "last_1v1": "2026-10-24",
+      "live": {
+        "match": 526555136,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "hK | RanDoM"
+      }
     },
     {
       "profile_id": 12723994,
@@ -419,15 +430,10 @@
       "tag": "__Chino",
       "cur_1v1": 2029,
       "max_1v1": 2032,
-      "cur_tg": 1675,
-      "max_tg": 1686,
+      "cur_tg": 1689,
+      "max_tg": 1689,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526552082,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 2291749,
