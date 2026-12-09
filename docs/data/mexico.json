@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T18:10:13Z",
+  "updated_at": "2026-12-09T18:15:12Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -101,13 +101,7 @@
       "cur_tg": 2146,
       "max_tg": 2151,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16",
-      "live": {
-        "match": 526665362,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "VENÓN | Mauricio"
-      }
+      "last_tg": "2026-11-16"
     },
     {
       "profile_id": 2920057,
@@ -140,7 +134,13 @@
       "cur_tg": 2044,
       "max_tg": 2159,
       "last_1v1": "2026-11-15",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 526668006,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "The_Fury"
+      }
     },
     {
       "profile_id": 2598146,
@@ -283,7 +283,12 @@
       "cur_tg": 1925,
       "max_tg": 2050,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 526667884,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 4412109,
