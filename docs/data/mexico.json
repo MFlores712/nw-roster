@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T19:10:12Z",
+  "updated_at": "2026-12-09T19:15:14Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -285,15 +285,10 @@
       "clan": "VN",
       "cur_1v1": 2243,
       "max_1v1": 2301,
-      "cur_tg": 1930,
+      "cur_tg": 1911,
       "max_tg": 2050,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526673375,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 5803221,
@@ -462,15 +457,10 @@
       "clan": "VN",
       "cur_1v1": 1993,
       "max_1v1": 2121,
-      "cur_tg": 1842,
+      "cur_tg": 1826,
       "max_tg": 1997,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526673375,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 6501299,
@@ -550,6 +540,17 @@
       "last_1v1": "2026-09-18"
     },
     {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1912,
+      "max_1v1": 1997,
+      "cur_tg": 1662,
+      "max_tg": 1737,
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-12-06"
+    },
+    {
       "profile_id": 4764520,
       "tag": "BooMBastic_",
       "clan": "KH",
@@ -591,22 +592,6 @@
       "max_tg": 1755,
       "last_1v1": "2026-12-09",
       "last_tg": "2026-12-08"
-    },
-    {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1897,
-      "max_1v1": 1997,
-      "cur_tg": 1662,
-      "max_tg": 1737,
-      "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526674791,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 233625,
