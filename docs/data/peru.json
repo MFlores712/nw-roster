@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-09T02:25:10Z",
+  "updated_at": "2026-12-09T03:15:12Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:20Z",
     "ranks": {
@@ -128,10 +128,15 @@
       "clan": "HR",
       "cur_1v1": 2030,
       "max_1v1": 2048,
-      "cur_tg": 1674,
+      "cur_tg": 1672,
       "max_tg": 1703,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 526556232,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 633255,
