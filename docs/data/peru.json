@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-09T00:00:17Z",
+  "updated_at": "2026-12-09T00:20:12Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:20Z",
     "ranks": {
@@ -198,6 +198,16 @@
       "last_1v1": "2026-10-01"
     },
     {
+      "profile_id": 4234652,
+      "tag": "_The_Oldergold",
+      "cur_1v1": 1914,
+      "max_1v1": 1995,
+      "cur_tg": 1538,
+      "max_tg": 1719,
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-12-07"
+    },
+    {
       "profile_id": 1865687,
       "tag": "Pentrus",
       "clan": "CTM",
@@ -206,28 +216,7 @@
       "cur_tg": 1514,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526524616,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | VaccumDestroyer"
-      }
-    },
-    {
-      "profile_id": 4234652,
-      "tag": "_The_Oldergold",
-      "cur_1v1": 1900,
-      "max_1v1": 1995,
-      "cur_tg": 1538,
-      "max_tg": 1719,
-      "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526522500,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 3034651,
