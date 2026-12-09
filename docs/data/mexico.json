@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T04:25:10Z",
+  "updated_at": "2026-12-09T04:30:18Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:20Z",
     "ranks": {
@@ -117,7 +117,13 @@
       "cur_tg": 2141,
       "max_tg": 2254,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 526565969,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "Winter"
+      }
     },
     {
       "profile_id": 401359,
@@ -383,22 +389,6 @@
       "last_tg": "2026-12-09"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2071,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-09",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 526562099,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1261126,
       "tag": "Spirit",
       "clan": "SotC",
@@ -419,6 +409,17 @@
       "max_tg": 1919,
       "last_1v1": "2026-06-27",
       "last_tg": "2026-12-03"
+    },
+    {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2046,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-11-24"
     },
     {
       "profile_id": 1708286,
