@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T21:40:14Z",
+  "updated_at": "2026-12-09T21:45:11Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -63,17 +63,12 @@
       "profile_id": 5984120,
       "tag": "Combitooo",
       "clan": "Ux",
-      "cur_1v1": 2770,
+      "cur_1v1": 2772,
       "max_1v1": 2810,
       "cur_tg": 1743,
       "max_tg": 1885,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526705127,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-07"
     },
     {
       "profile_id": 2776293,
@@ -428,7 +423,12 @@
       "cur_tg": 1674,
       "max_tg": 1689,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 526709097,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2291749,
