@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T21:20:13Z",
+  "updated_at": "2026-12-09T21:25:17Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -325,7 +325,13 @@
       "cur_tg": 1791,
       "max_tg": 1844,
       "last_1v1": "2026-12-01",
-      "last_tg": "2026-12-01"
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 526705659,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "nW | Obsidian Dragon"
+      }
     },
     {
       "profile_id": 9770338,
