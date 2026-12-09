@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-09T22:15:12Z",
+  "updated_at": "2026-12-09T22:20:12Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -51,17 +51,12 @@
       "profile_id": 9558892,
       "tag": "WilliamS",
       "clan": "LE",
-      "cur_1v1": 2352,
+      "cur_1v1": 2359,
       "max_1v1": 2522,
       "cur_tg": 1772,
       "max_tg": 1846,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526710009,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-07"
     },
     {
       "profile_id": 4706179,
@@ -198,7 +193,12 @@
       "cur_tg": 1556,
       "max_tg": 1719,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 526715999,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 4210400,
