@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-08T23:55:18Z",
+  "updated_at": "2026-12-09T00:00:17Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:20Z",
     "ranks": {
@@ -180,7 +180,7 @@
       "last_1v1": "2026-12-04",
       "last_tg": "2026-11-19",
       "live": {
-        "match": 526520857,
+        "match": 526524302,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "LE | Emaxcito2"
@@ -206,7 +206,13 @@
       "cur_tg": 1514,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 526524616,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "CTM | VaccumDestroyer"
+      }
     },
     {
       "profile_id": 4234652,
