@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T23:45:13Z",
+  "updated_at": "2026-12-09T23:50:12Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -254,17 +254,12 @@
     {
       "profile_id": 5803221,
       "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2253,
-      "max_1v1": 2255,
+      "cur_1v1": 2260,
+      "max_1v1": 2260,
       "cur_tg": 1618,
       "max_tg": 1654,
       "last_tg": "2026-11-22",
-      "last_1v1": "2026-12-09",
-      "live": {
-        "match": 526729710,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-09"
     },
     {
       "profile_id": 4412109,
@@ -497,7 +492,12 @@
       "cur_tg": 1763,
       "max_tg": 1820,
       "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-09"
+      "last_1v1": "2026-12-09",
+      "live": {
+        "match": 526731261,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 235877,
@@ -585,13 +585,7 @@
       "cur_tg": 1836,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526723562,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "EXILE | Don MessiRonaldo"
-      }
+      "last_tg": "2026-12-07"
     },
     {
       "profile_id": 12472496,
