@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T03:55:10Z",
+  "updated_at": "2026-12-09T04:00:15Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:20Z",
     "ranks": {
@@ -112,7 +112,13 @@
       "cur_tg": 2141,
       "max_tg": 2254,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 526562528,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "Winter"
+      }
     },
     {
       "profile_id": 401359,
@@ -596,17 +602,12 @@
     {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
-      "cur_1v1": 1877,
+      "cur_1v1": 1892,
       "max_1v1": 2078,
       "cur_tg": 1689,
       "max_tg": 1755,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526557610,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 233625,
