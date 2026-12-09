@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T18:45:11Z",
+  "updated_at": "2026-12-09T18:50:12Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -139,13 +139,7 @@
       "cur_tg": 2044,
       "max_tg": 2159,
       "last_1v1": "2026-11-15",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526668006,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "The_Fury"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 2598146,
@@ -567,22 +561,6 @@
       "last_1v1": "2026-09-18"
     },
     {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1913,
-      "max_1v1": 1997,
-      "cur_tg": 1662,
-      "max_tg": 1737,
-      "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526668487,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4764520,
       "tag": "BooMBastic_",
       "clan": "KH",
@@ -624,6 +602,22 @@
       "max_tg": 1755,
       "last_1v1": "2026-12-09",
       "last_tg": "2026-12-08"
+    },
+    {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1897,
+      "max_1v1": 1997,
+      "cur_tg": 1662,
+      "max_tg": 1737,
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-12-06",
+      "live": {
+        "match": 526674791,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 233625,
