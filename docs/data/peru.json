@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-09T16:15:22Z",
+  "updated_at": "2026-12-09T16:25:12Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -168,18 +168,12 @@
       },
       "tag": "Lelouch",
       "clan": "CTM",
-      "cur_1v1": 1994,
+      "cur_1v1": 1983,
       "max_1v1": 2222,
       "cur_tg": 1810,
       "max_tg": 1856,
       "last_tg": "2026-12-07",
-      "last_1v1": "2026-12-09",
-      "live": {
-        "match": 526644669,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | Lelouch ELO bajito"
-      }
+      "last_1v1": "2026-12-09"
     },
     {
       "profile_id": 4229962,
@@ -193,6 +187,16 @@
       "last_tg": "2026-12-08"
     },
     {
+      "profile_id": 4234652,
+      "tag": "_The_Oldergold",
+      "cur_1v1": 1940,
+      "max_1v1": 1995,
+      "cur_tg": 1523,
+      "max_tg": 1719,
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-12-09"
+    },
+    {
       "profile_id": 4210400,
       "tag": "Darwiz1233",
       "clan": "LE",
@@ -202,21 +206,6 @@
       "max_tg": 2009,
       "last_tg": "2026-12-06",
       "last_1v1": "2026-10-01"
-    },
-    {
-      "profile_id": 4234652,
-      "tag": "_The_Oldergold",
-      "cur_1v1": 1931,
-      "max_1v1": 1995,
-      "cur_tg": 1523,
-      "max_tg": 1719,
-      "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526642959,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1865687,
