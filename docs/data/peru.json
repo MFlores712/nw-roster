@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-09T13:40:13Z",
+  "updated_at": "2026-12-09T13:45:11Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:20Z",
     "ranks": {
@@ -216,7 +216,13 @@
       "cur_tg": 1429,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 526620773,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "lopy32"
+      }
     },
     {
       "profile_id": 3034651,
