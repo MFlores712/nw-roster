@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T23:40:13Z",
+  "updated_at": "2026-12-09T23:45:13Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -435,6 +435,17 @@
       "last_tg": "2026-12-09"
     },
     {
+      "profile_id": 1249720,
+      "tag": "Lice_Slide",
+      "clan": "VN",
+      "cur_1v1": 2020,
+      "max_1v1": 2121,
+      "cur_tg": 1869,
+      "max_tg": 1997,
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-12-09"
+    },
+    {
       "profile_id": 2291749,
       "tag": "Biner",
       "cur_1v1": 2008,
@@ -443,22 +454,6 @@
       "max_tg": 1705,
       "last_1v1": "2026-12-04",
       "last_tg": "2026-11-20"
-    },
-    {
-      "profile_id": 1249720,
-      "tag": "Lice_Slide",
-      "clan": "VN",
-      "cur_1v1": 2007,
-      "max_1v1": 2121,
-      "cur_tg": 1869,
-      "max_tg": 1997,
-      "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526724820,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2926018,
