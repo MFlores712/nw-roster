@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-09T17:30:15Z",
+  "updated_at": "2026-12-09T17:35:11Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -45,13 +45,7 @@
       "cur_tg": 1848,
       "max_tg": 1946,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526658404,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "Mongol"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 9558892,
@@ -113,22 +107,6 @@
       "last_tg": "2026-12-05"
     },
     {
-      "profile_id": 1359694,
-      "tag": "AtilA",
-      "clan": "nW",
-      "cur_1v1": 2034,
-      "max_1v1": 2123,
-      "cur_tg": 1640,
-      "max_tg": 1670,
-      "last_tg": "2026-12-08",
-      "last_1v1": "2026-12-09",
-      "live": {
-        "match": 526654153,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 6090060,
       "tag": "noru",
       "cur_1v1": 2031,
@@ -160,6 +138,17 @@
       "last_tg": "2026-12-09"
     },
     {
+      "profile_id": 1359694,
+      "tag": "AtilA",
+      "clan": "nW",
+      "cur_1v1": 2013,
+      "max_1v1": 2123,
+      "cur_tg": 1640,
+      "max_tg": 1670,
+      "last_tg": "2026-12-08",
+      "last_1v1": "2026-12-09"
+    },
+    {
       "profile_id": 4167535,
       "tag": "Dia franptom",
       "clan": "LE",
@@ -169,27 +158,6 @@
       "max_tg": 1581,
       "last_1v1": "2026-12-04",
       "last_tg": "2026-11-19"
-    },
-    {
-      "profile_id": 2366434,
-      "via": {
-        "id": 3265324,
-        "listed_last": "2026-07-01"
-      },
-      "tag": "Lelouch",
-      "clan": "CTM",
-      "cur_1v1": 1983,
-      "max_1v1": 2222,
-      "cur_tg": 1810,
-      "max_tg": 1856,
-      "last_tg": "2026-12-07",
-      "last_1v1": "2026-12-09",
-      "live": {
-        "match": 526652313,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | Lelouch ELO bajito"
-      }
     },
     {
       "profile_id": 4229962,
@@ -203,19 +171,29 @@
       "last_tg": "2026-12-08"
     },
     {
+      "profile_id": 2366434,
+      "via": {
+        "id": 3265324,
+        "listed_last": "2026-07-01"
+      },
+      "tag": "Lelouch",
+      "clan": "CTM",
+      "cur_1v1": 1965,
+      "max_1v1": 2222,
+      "cur_tg": 1810,
+      "max_tg": 1856,
+      "last_tg": "2026-12-07",
+      "last_1v1": "2026-12-09"
+    },
+    {
       "profile_id": 4234652,
       "tag": "_The_Oldergold",
-      "cur_1v1": 1947,
+      "cur_1v1": 1962,
       "max_1v1": 1995,
       "cur_tg": 1523,
       "max_tg": 1719,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526658955,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 4210400,
