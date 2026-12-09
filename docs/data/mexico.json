@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T23:15:12Z",
+  "updated_at": "2026-12-09T23:25:21Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -60,22 +60,6 @@
   },
   "players": [
     {
-      "profile_id": 5984120,
-      "tag": "Combitooo",
-      "clan": "Ux",
-      "cur_1v1": 2772,
-      "max_1v1": 2810,
-      "cur_tg": 1743,
-      "max_tg": 1885,
-      "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526721776,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2776293,
       "tag": "Kingstone",
       "clan": "Oni",
@@ -85,6 +69,17 @@
       "max_tg": 2169,
       "last_tg": "2026-10-08",
       "last_1v1": "2026-12-03"
+    },
+    {
+      "profile_id": 5984120,
+      "tag": "Combitooo",
+      "clan": "Ux",
+      "cur_1v1": 2748,
+      "max_1v1": 2810,
+      "cur_tg": 1743,
+      "max_tg": 1885,
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-12-07"
     },
     {
       "profile_id": 13099159,
@@ -158,15 +153,10 @@
       "clan": "hK",
       "cur_1v1": 2389,
       "max_1v1": 2409,
-      "cur_tg": 1839,
+      "cur_tg": 1850,
       "max_tg": 1974,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526725769,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 2295504,
@@ -304,7 +294,12 @@
       "cur_tg": 1816,
       "max_tg": 1907,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 526726935,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 5803221,
