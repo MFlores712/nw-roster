@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T17:45:12Z",
+  "updated_at": "2026-12-09T18:00:19Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -101,7 +101,13 @@
       "cur_tg": 2146,
       "max_tg": 2151,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16"
+      "last_tg": "2026-11-16",
+      "live": {
+        "match": 526665362,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "VENÓN | Mauricio"
+      }
     },
     {
       "profile_id": 2920057,
@@ -288,14 +294,14 @@
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
-      "cur_1v1": 2237,
+      "cur_1v1": 2235,
       "max_1v1": 2365,
       "cur_tg": 2031,
       "max_tg": 2142,
       "last_1v1": "2026-12-09",
       "last_tg": "2026-12-08",
       "live": {
-        "match": 526662207,
+        "match": 526664688,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -462,6 +468,17 @@
       "last_1v1": "2026-11-25"
     },
     {
+      "profile_id": 1249720,
+      "tag": "Lice_Slide",
+      "clan": "VN",
+      "cur_1v1": 1993,
+      "max_1v1": 2121,
+      "cur_tg": 1842,
+      "max_tg": 1997,
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-12-08"
+    },
+    {
       "profile_id": 6501299,
       "tag": "ShutAzarquay",
       "clan": "nW",
@@ -471,22 +488,6 @@
       "max_tg": 1750,
       "last_tg": "2026-11-22",
       "last_1v1": "2026-10-24"
-    },
-    {
-      "profile_id": 1249720,
-      "tag": "Lice_Slide",
-      "clan": "VN",
-      "cur_1v1": 1978,
-      "max_1v1": 2121,
-      "cur_tg": 1842,
-      "max_tg": 1997,
-      "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526657210,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 358501,
