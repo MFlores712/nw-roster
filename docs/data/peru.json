@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-09T23:35:15Z",
+  "updated_at": "2026-12-09T23:40:13Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -113,6 +113,22 @@
       "last_tg": "2026-12-05"
     },
     {
+      "profile_id": 13518993,
+      "tag": "RH",
+      "clan": "HR",
+      "cur_1v1": 2031,
+      "max_1v1": 2048,
+      "cur_tg": 1655,
+      "max_tg": 1703,
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 526729710,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 6090060,
       "tag": "noru",
       "cur_1v1": 2031,
@@ -131,22 +147,6 @@
       "max_tg": 1843,
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-06"
-    },
-    {
-      "profile_id": 13518993,
-      "tag": "RH",
-      "clan": "HR",
-      "cur_1v1": 2020,
-      "max_1v1": 2048,
-      "cur_tg": 1655,
-      "max_tg": 1703,
-      "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526727150,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4167535,
@@ -172,7 +172,13 @@
       "cur_tg": 1810,
       "max_tg": 1856,
       "last_tg": "2026-12-07",
-      "last_1v1": "2026-12-09"
+      "last_1v1": "2026-12-09",
+      "live": {
+        "match": 526729765,
+        "game": "Unranked",
+        "format": "1v1",
+        "account": "CTM | Lelouch Jogo Bonito"
+      }
     },
     {
       "profile_id": 4229962,
@@ -201,15 +207,10 @@
       "tag": "_The_Oldergold",
       "cur_1v1": 1947,
       "max_1v1": 1995,
-      "cur_tg": 1569,
+      "cur_tg": 1586,
       "max_tg": 1719,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526727084,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 4210400,
@@ -246,7 +247,12 @@
       "cur_tg": 1429,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 526729765,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     }
   ],
   "show_top": 15
