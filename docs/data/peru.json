@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-09T03:15:12Z",
+  "updated_at": "2026-12-09T03:40:11Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:20Z",
     "ranks": {
@@ -123,22 +123,6 @@
       "last_1v1": "2026-09-24"
     },
     {
-      "profile_id": 13518993,
-      "tag": "RH",
-      "clan": "HR",
-      "cur_1v1": 2030,
-      "max_1v1": 2048,
-      "cur_tg": 1672,
-      "max_tg": 1703,
-      "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526556232,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 633255,
       "tag": "Pragg",
       "cur_1v1": 2027,
@@ -147,6 +131,17 @@
       "max_tg": 1843,
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-06"
+    },
+    {
+      "profile_id": 13518993,
+      "tag": "RH",
+      "clan": "HR",
+      "cur_1v1": 2020,
+      "max_1v1": 2048,
+      "cur_tg": 1672,
+      "max_tg": 1703,
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 2366434,
@@ -183,7 +178,13 @@
       "cur_tg": 1438,
       "max_tg": 1581,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-19"
+      "last_tg": "2026-11-19",
+      "live": {
+        "match": 526559918,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "LE | Emaxcito2"
+      }
     },
     {
       "profile_id": 4210400,
