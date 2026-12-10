@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T17:40:13Z",
+  "updated_at": "2026-12-10T17:45:13Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -79,7 +79,12 @@
       "cur_tg": 2152,
       "max_tg": 2169,
       "last_tg": "2026-10-08",
-      "last_1v1": "2026-12-03"
+      "last_1v1": "2026-12-03",
+      "live": {
+        "match": 526866621,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13099159,
@@ -114,7 +119,7 @@
       "last_1v1": "2026-11-27",
       "last_tg": "2026-11-16",
       "live": {
-        "match": 526863421,
+        "match": 526866849,
         "game": "Unranked",
         "format": "1v1"
       }
@@ -136,14 +141,14 @@
       "clan": "hK",
       "cur_1v1": 2418,
       "max_1v1": 2439,
-      "cur_tg": 2080,
+      "cur_tg": 2058,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-10",
       "live": {
-        "match": 526863614,
+        "match": 526866743,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -288,12 +293,12 @@
       "clan": "VN",
       "cur_1v1": 2243,
       "max_1v1": 2301,
-      "cur_tg": 1946,
+      "cur_tg": 1963,
       "max_tg": 2050,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-09",
+      "last_tg": "2026-12-10",
       "live": {
-        "match": 526863614,
+        "match": 526866914,
         "game": "Team Random Map",
         "format": "3v3"
       }
@@ -304,14 +309,14 @@
       "clan": "hK",
       "cur_1v1": 2223,
       "max_1v1": 2365,
-      "cur_tg": 2068,
+      "cur_tg": 2046,
       "max_tg": 2142,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-10",
       "live": {
-        "match": 526863614,
+        "match": 526866743,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -450,12 +455,12 @@
       "clan": "VN",
       "cur_1v1": 2020,
       "max_1v1": 2121,
-      "cur_tg": 1869,
+      "cur_tg": 1888,
       "max_tg": 1997,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09",
+      "last_tg": "2026-12-10",
       "live": {
-        "match": 526863614,
+        "match": 526866914,
         "game": "Team Random Map",
         "format": "3v3"
       }
