@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-10T23:25:12Z",
+  "updated_at": "2026-12-10T23:30:14Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -61,7 +61,13 @@
       "cur_tg": 1816,
       "max_tg": 1828,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 526926441,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "NuMa | Empire"
+      }
     },
     {
       "profile_id": 2825261,
@@ -114,7 +120,12 @@
       "cur_tg": 1641,
       "max_tg": 1772,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-06"
+      "last_tg": "2026-12-06",
+      "live": {
+        "match": 526926248,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 6431793,
