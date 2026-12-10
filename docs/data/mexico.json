@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T05:20:14Z",
+  "updated_at": "2026-12-10T05:25:11Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -107,17 +107,12 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2633,
+      "cur_1v1": 2634,
       "max_1v1": 2703,
       "cur_tg": 2141,
       "max_tg": 2254,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526778523,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 401359,
@@ -557,7 +552,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 526779150,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]CemenTox"
+      }
     },
     {
       "profile_id": 13241217,
