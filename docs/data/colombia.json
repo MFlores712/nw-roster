@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-10T23:30:14Z",
+  "updated_at": "2026-12-10T23:40:11Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -40,17 +40,12 @@
       "profile_id": 13267917,
       "tag": "Manuel",
       "clan": "nW",
-      "cur_1v1": 2343,
+      "cur_1v1": 2330,
       "max_1v1": 2495,
       "cur_tg": 1817,
       "max_tg": 1945,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526925829,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 6838238,
@@ -61,13 +56,7 @@
       "cur_tg": 1816,
       "max_tg": 1828,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 526926441,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "NuMa | Empire"
-      }
+      "last_tg": "2026-12-04"
     },
     {
       "profile_id": 2825261,
