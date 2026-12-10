@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2026-12-10T22:00:16Z",
+  "updated_at": "2026-12-10T22:05:11Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -24,6 +24,12 @@
       "max_1v1": 2495,
       "cur_tg": 1817,
       "max_tg": 1945,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-08"
     },
@@ -35,6 +41,12 @@
       "max_1v1": 2289,
       "cur_tg": 1805,
       "max_tg": 2024,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-06",
       "last_tg": "2026-12-07"
     },
@@ -46,6 +58,12 @@
       "max_1v1": 2348,
       "cur_tg": 1816,
       "max_tg": 1907,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-08",
       "live": {
@@ -62,6 +80,12 @@
       "max_1v1": 2152,
       "cur_tg": 1791,
       "max_tg": 1844,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-01",
       "last_tg": "2026-12-01",
       "live": {
@@ -79,6 +103,12 @@
       "max_1v1": 2211,
       "cur_tg": 1793,
       "max_tg": 2034,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-07-08",
       "last_tg": "2026-11-22"
     },
@@ -90,6 +120,12 @@
       "max_1v1": 2210,
       "cur_tg": 1729,
       "max_tg": 1747,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-10",
       "last_tg": "2026-11-24"
     },
@@ -101,8 +137,14 @@
       "max_1v1": 2011,
       "cur_tg": 1733,
       "max_tg": 1750,
-      "last_tg": "2026-11-22",
-      "last_1v1": "2026-10-24"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-10-24",
+      "last_tg": "2026-11-22"
     },
     {
       "profile_id": 1359694,
@@ -112,8 +154,14 @@
       "max_1v1": 2123,
       "cur_tg": 1640,
       "max_tg": 1670,
-      "last_tg": "2026-12-08",
-      "last_1v1": "2026-12-10"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-12-10",
+      "last_tg": "2026-12-08"
     }
   ]
 }
