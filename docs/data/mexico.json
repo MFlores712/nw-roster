@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T16:25:10Z",
+  "updated_at": "2026-12-10T16:30:16Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -221,7 +221,7 @@
     },
     {
       "profile_id": 310739,
-      "tag": "SoyLaHostia",
+      "tag": "Hostión",
       "clan": "hK",
       "cur_1v1": 2283,
       "max_1v1": 2484,
@@ -480,22 +480,6 @@
       "last_1v1": "2026-10-24"
     },
     {
-      "profile_id": 235877,
-      "tag": "AsMelodiant",
-      "clan": "VENÓN",
-      "cur_1v1": 1963,
-      "max_1v1": 2013,
-      "cur_tg": 1572,
-      "max_tg": 1798,
-      "last_1v1": "2026-09-29",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526849355,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 3285258,
       "tag": "Kiss",
       "clan": "MZTK",
@@ -516,6 +500,17 @@
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
       "last_tg": "2026-12-04"
+    },
+    {
+      "profile_id": 235877,
+      "tag": "AsMelodiant",
+      "clan": "VENÓN",
+      "cur_1v1": 1952,
+      "max_1v1": 2013,
+      "cur_tg": 1572,
+      "max_tg": 1798,
+      "last_1v1": "2026-12-10",
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 2986966,
