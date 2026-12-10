@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-10T00:20:12Z",
+  "updated_at": "2026-12-10T00:25:10Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -123,15 +123,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1677,
+      "cur_tg": 1676,
       "max_tg": 1840,
-      "last_tg": "2026-12-09",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 526733087,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-10",
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 633255,
@@ -168,7 +163,13 @@
       "cur_tg": 1438,
       "max_tg": 1581,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-19"
+      "last_tg": "2026-11-19",
+      "live": {
+        "match": 526736670,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "LE | Emaxcito2"
+      }
     },
     {
       "profile_id": 2366434,
