@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-10T04:40:12Z",
+  "updated_at": "2026-12-10T04:45:13Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -120,7 +120,13 @@
       "cur_tg": 1850,
       "max_tg": 1893,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 526775391,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Magio | Paradox"
+      }
     },
     {
       "profile_id": 2479622,
@@ -152,7 +158,12 @@
       "cur_tg": 1692,
       "max_tg": 1764,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 526774980,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12722189,
@@ -163,7 +174,12 @@
       "cur_tg": 1687,
       "max_tg": 1855,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526775391,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2134856,
