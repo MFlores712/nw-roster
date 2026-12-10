@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T03:30:16Z",
+  "updated_at": "2026-12-10T03:35:09Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -264,7 +264,12 @@
       "cur_tg": 1957,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526765944,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4412109,
@@ -346,7 +351,12 @@
       "cur_tg": 1963,
       "max_tg": 1963,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526765944,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 917863,
@@ -540,13 +550,7 @@
       "cur_tg": 1707,
       "max_tg": 1824,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 526761535,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "eFotboll"
-      }
+      "last_1v1": "2026-10-13"
     },
     {
       "profile_id": 358501,
