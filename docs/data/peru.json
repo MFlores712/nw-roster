@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-10T04:10:11Z",
+  "updated_at": "2026-12-10T04:15:18Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -99,13 +99,7 @@
       "cur_tg": 2037,
       "max_tg": 2037,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 526765944,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CL_lorecs_diavlo"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 6090060,
@@ -178,30 +172,25 @@
     {
       "profile_id": 4234652,
       "tag": "_The_Oldergold",
-      "cur_1v1": 1967,
+      "cur_1v1": 1948,
       "max_1v1": 1995,
       "cur_tg": 1586,
       "max_tg": 1719,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526769014,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "nW",
-      "cur_1v1": 1952,
+      "cur_1v1": 1935,
       "max_1v1": 2123,
       "cur_tg": 1640,
       "max_tg": 1670,
       "last_tg": "2026-12-08",
       "last_1v1": "2026-12-10",
       "live": {
-        "match": 526766662,
+        "match": 526771553,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -241,7 +230,7 @@
         "match": 526769266,
         "game": "Unranked",
         "format": "2v3",
-        "account": "lopy32"
+        "account": "CTM | VaccumDestroyer"
       }
     }
   ],
