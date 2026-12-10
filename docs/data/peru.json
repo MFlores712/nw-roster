@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-10T00:45:15Z",
+  "updated_at": "2026-12-10T00:55:10Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -105,7 +105,13 @@
       "cur_tg": 2037,
       "max_tg": 2037,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-12-05"
+      "last_tg": "2026-12-05",
+      "live": {
+        "match": 526740763,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "CL_lorecs_diavlo"
+      }
     },
     {
       "profile_id": 6090060,
@@ -154,7 +160,7 @@
       "last_1v1": "2026-12-04",
       "last_tg": "2026-11-19",
       "live": {
-        "match": 526736670,
+        "match": 526741237,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "LE | Emaxcito2"
