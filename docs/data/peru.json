@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-10T04:40:12Z",
+  "updated_at": "2026-12-10T04:50:12Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -99,13 +99,7 @@
       "cur_tg": 2037,
       "max_tg": 2037,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 526772013,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CL_lorecs_diavlo"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 6090060,
@@ -194,14 +188,14 @@
     {
       "profile_id": 4234652,
       "tag": "_The_Oldergold",
-      "cur_1v1": 1948,
+      "cur_1v1": 1942,
       "max_1v1": 1995,
       "cur_tg": 1586,
       "max_tg": 1719,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-09",
       "live": {
-        "match": 526771961,
+        "match": 526775883,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
