@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-10T19:40:19Z",
+  "updated_at": "2026-12-10T20:00:15Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -45,7 +45,12 @@
       "cur_tg": 1817,
       "max_tg": 1945,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 526892705,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 6838238,
@@ -80,22 +85,6 @@
       "last_tg": "2026-12-06"
     },
     {
-      "profile_id": 1743420,
-      "tag": "OliverAtom",
-      "clan": "NuMa",
-      "cur_1v1": 2015,
-      "max_1v1": 2193,
-      "cur_tg": 1641,
-      "max_tg": 1772,
-      "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526887968,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 5368998,
       "tag": "Matazombies",
       "cur_1v1": 2011,
@@ -115,6 +104,17 @@
       "max_tg": 1771,
       "last_1v1": "2026-11-07",
       "last_tg": "2026-11-07"
+    },
+    {
+      "profile_id": 1743420,
+      "tag": "OliverAtom",
+      "clan": "NuMa",
+      "cur_1v1": 1992,
+      "max_1v1": 2193,
+      "cur_tg": 1641,
+      "max_tg": 1772,
+      "last_1v1": "2026-12-10",
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 6431793,
