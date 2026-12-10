@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-10T01:05:11Z",
+  "updated_at": "2026-12-10T01:10:13Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -118,15 +118,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1695,
+      "cur_tg": 1708,
       "max_tg": 1840,
       "last_tg": "2026-12-10",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 526739529,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 633255,
@@ -179,13 +174,7 @@
       "cur_tg": 1810,
       "max_tg": 1856,
       "last_tg": "2026-12-07",
-      "last_1v1": "2026-12-09",
-      "live": {
-        "match": 526739529,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | Lelouch Jogo Bonito"
-      }
+      "last_1v1": "2026-12-09"
     },
     {
       "profile_id": 4229962,
@@ -246,14 +235,15 @@
       "clan": "CTM",
       "cur_1v1": 1902,
       "max_1v1": 1902,
-      "cur_tg": 1456,
+      "cur_tg": 1476,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
       "last_tg": "2026-12-10",
       "live": {
-        "match": 526739529,
-        "game": "Team Random Map",
-        "format": "4v4"
+        "match": 526742263,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "lopy32"
       }
     }
   ],
