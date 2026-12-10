@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T05:00:26Z",
+  "updated_at": "2026-12-10T05:05:12Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -101,23 +101,24 @@
       "cur_tg": 2146,
       "max_tg": 2151,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16"
+      "last_tg": "2026-11-16",
+      "live": {
+        "match": 526777476,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "[GDL] Chuchito"
+      }
     },
     {
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2621,
+      "cur_1v1": 2633,
       "max_1v1": 2703,
       "cur_tg": 2141,
       "max_tg": 2254,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526774185,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 401359,
@@ -247,7 +248,12 @@
       "cur_tg": 1618,
       "max_tg": 1654,
       "last_tg": "2026-11-22",
-      "last_1v1": "2026-12-10"
+      "last_1v1": "2026-12-10",
+      "live": {
+        "match": 526777720,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 914665,
@@ -411,12 +417,7 @@
       "cur_tg": 1486,
       "max_tg": 1818,
       "last_tg": "2026-12-10",
-      "last_1v1": "2026-03-21",
-      "live": {
-        "match": 526775702,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-03-21"
     },
     {
       "profile_id": 2291749,
@@ -426,7 +427,12 @@
       "cur_tg": 1705,
       "max_tg": 1705,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-20"
+      "last_tg": "2026-11-20",
+      "live": {
+        "match": 526777474,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1249720,
