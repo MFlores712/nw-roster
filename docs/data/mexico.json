@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T02:50:11Z",
+  "updated_at": "2026-12-10T02:55:12Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -144,7 +144,12 @@
       "cur_tg": 2044,
       "max_tg": 2159,
       "last_1v1": "2026-11-15",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 526760014,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2598146,
@@ -163,10 +168,10 @@
       "clan": "hK",
       "cur_1v1": 2389,
       "max_1v1": 2409,
-      "cur_tg": 1850,
+      "cur_tg": 1856,
       "max_tg": 1974,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09",
+      "last_tg": "2026-12-10",
       "live": {
         "match": 526758126,
         "game": "Team Random Map",
@@ -285,7 +290,12 @@
       "cur_tg": 2031,
       "max_tg": 2142,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 526760014,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1485562,
@@ -550,13 +560,7 @@
       "cur_tg": 1707,
       "max_tg": 1824,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 526755674,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "eFotboll"
-      }
+      "last_1v1": "2026-10-13"
     },
     {
       "profile_id": 358501,
@@ -589,12 +593,7 @@
       "cur_tg": 1662,
       "max_tg": 1737,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526758007,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 4764520,
