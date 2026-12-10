@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T04:55:11Z",
+  "updated_at": "2026-12-10T05:00:26Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -101,13 +101,7 @@
       "cur_tg": 2146,
       "max_tg": 2151,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-11-16",
-      "live": {
-        "match": 526774730,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "[GDL] Chuchito"
-      }
+      "last_tg": "2026-11-16"
     },
     {
       "profile_id": 2920057,
@@ -145,7 +139,12 @@
       "cur_tg": 2080,
       "max_tg": 2159,
       "last_1v1": "2026-11-15",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526777263,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2598146,
@@ -409,7 +408,7 @@
       "tag": "IamAlextremo",
       "cur_1v1": 2044,
       "max_1v1": 2129,
-      "cur_tg": 1468,
+      "cur_tg": 1486,
       "max_tg": 1818,
       "last_tg": "2026-12-10",
       "last_1v1": "2026-03-21",
@@ -418,6 +417,16 @@
         "game": "Team Random Map",
         "format": "4v4"
       }
+    },
+    {
+      "profile_id": 2291749,
+      "tag": "Biner",
+      "cur_1v1": 2034,
+      "max_1v1": 2034,
+      "cur_tg": 1705,
+      "max_tg": 1705,
+      "last_1v1": "2026-12-10",
+      "last_tg": "2026-11-20"
     },
     {
       "profile_id": 1249720,
@@ -429,21 +438,6 @@
       "max_tg": 1997,
       "last_1v1": "2026-12-09",
       "last_tg": "2026-12-09"
-    },
-    {
-      "profile_id": 2291749,
-      "tag": "Biner",
-      "cur_1v1": 2019,
-      "max_1v1": 2024,
-      "cur_tg": 1705,
-      "max_tg": 1705,
-      "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-20",
-      "live": {
-        "match": 526774685,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 3254820,
@@ -549,15 +543,10 @@
       "clan": "VENÓN",
       "cur_1v1": 1948,
       "max_1v1": 2115,
-      "cur_tg": 1773,
+      "cur_tg": 1782,
       "max_tg": 1820,
       "last_tg": "2026-12-10",
-      "last_1v1": "2026-12-10",
-      "live": {
-        "match": 526774198,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-10"
     },
     {
       "profile_id": 2969449,
