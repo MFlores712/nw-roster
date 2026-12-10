@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-10T22:15:11Z",
+  "updated_at": "2026-12-10T22:20:13Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -34,12 +34,6 @@
       "max_1v1": 2978,
       "cur_tg": 1782,
       "max_tg": 1782,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-08",
       "last_tg": "2026-07-16"
     },
@@ -50,12 +44,6 @@
       "max_1v1": 2623,
       "cur_tg": 1848,
       "max_tg": 1946,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-07",
       "last_tg": "2026-12-06"
     },
@@ -67,12 +55,6 @@
       "max_1v1": 2522,
       "cur_tg": 1772,
       "max_tg": 1846,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-07"
     },
@@ -84,12 +66,6 @@
       "max_1v1": 2223,
       "cur_tg": 1969,
       "max_tg": 1971,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-10-07",
       "last_tg": "2026-09-28"
     },
@@ -101,14 +77,8 @@
       "max_1v1": 2242,
       "cur_tg": 1800,
       "max_tg": 1932,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-10-27",
-      "last_tg": "2026-11-15"
+      "last_tg": "2026-11-15",
+      "last_1v1": "2026-10-27"
     },
     {
       "profile_id": 3244108,
@@ -117,12 +87,6 @@
       "max_1v1": 2174,
       "cur_tg": 1634,
       "max_tg": 1834,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-09",
       "last_tg": "2026-12-09"
     },
@@ -134,12 +98,6 @@
       "max_1v1": 2044,
       "cur_tg": 2037,
       "max_tg": 2037,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-11-09",
       "last_tg": "2026-12-05"
     },
@@ -150,14 +108,8 @@
       "max_1v1": 2031,
       "cur_tg": 1713,
       "max_tg": 1840,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-09-24",
       "last_tg": "2026-12-10",
+      "last_1v1": "2026-09-24",
       "live": {
         "match": 526915035,
         "game": "Team Random Map",
@@ -171,12 +123,6 @@
       "max_1v1": 2177,
       "cur_tg": 1716,
       "max_tg": 1843,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-06"
     },
@@ -188,12 +134,6 @@
       "max_1v1": 2048,
       "cur_tg": 1655,
       "max_tg": 1703,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-09",
       "last_tg": "2026-12-09"
     },
@@ -205,31 +145,23 @@
       "max_1v1": 2003,
       "cur_tg": 1438,
       "max_tg": 1581,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-04",
       "last_tg": "2026-11-19"
     },
     {
       "profile_id": 2366434,
+      "via": {
+        "id": 3265324,
+        "listed_last": "2026-07-01"
+      },
       "tag": "Lelouch",
       "clan": "CTM",
       "cur_1v1": 1999,
       "max_1v1": 2222,
       "cur_tg": 1810,
       "max_tg": 1856,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-07"
+      "last_tg": "2026-12-07",
+      "last_1v1": "2026-12-09"
     },
     {
       "profile_id": 4229962,
@@ -239,12 +171,6 @@
       "max_1v1": 2139,
       "cur_tg": 1454,
       "max_tg": 1719,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-09",
       "last_tg": "2026-12-10"
     },
@@ -255,12 +181,6 @@
       "max_1v1": 1995,
       "cur_tg": 1586,
       "max_tg": 1719,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-09"
     },
@@ -272,14 +192,8 @@
       "max_1v1": 2130,
       "cur_tg": 1675,
       "max_tg": 2009,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-10-01",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "last_1v1": "2026-10-01"
     },
     {
       "profile_id": 1359694,
@@ -289,14 +203,8 @@
       "max_1v1": 2123,
       "cur_tg": 1640,
       "max_tg": 1670,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "last_1v1": "2026-12-10"
     },
     {
       "profile_id": 3034651,
@@ -305,12 +213,6 @@
       "max_1v1": 2035,
       "cur_tg": 1526,
       "max_tg": 1657,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-09",
       "last_tg": "2026-10-26"
     },
@@ -322,12 +224,6 @@
       "max_1v1": 1902,
       "cur_tg": 1469,
       "max_tg": 1608,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-09-19",
       "last_tg": "2026-12-10",
       "live": {
