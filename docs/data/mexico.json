@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T03:05:11Z",
+  "updated_at": "2026-12-10T03:10:12Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -171,7 +171,12 @@
       "cur_tg": 1856,
       "max_tg": 1974,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526762117,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2295504,
@@ -398,21 +403,6 @@
       "last_tg": "2026-12-09"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 2058,
-      "max_1v1": 2058,
-      "cur_tg": 1651,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-10",
-      "live": {
-        "match": 526758201,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 400111,
       "tag": "Mibel",
       "clan": "VL",
@@ -422,6 +412,17 @@
       "max_tg": 1919,
       "last_1v1": "2026-06-27",
       "last_tg": "2026-12-03"
+    },
+    {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2048,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-10",
+      "last_tg": "2026-11-24"
     },
     {
       "profile_id": 1708286,
@@ -434,20 +435,14 @@
       "last_1v1": "2026-03-21"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2031,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 2041,
+      "max_1v1": 2058,
+      "cur_tg": 1651,
+      "max_tg": 1689,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 526758201,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-10"
     },
     {
       "profile_id": 1249720,
@@ -584,12 +579,7 @@
       "cur_tg": 1662,
       "max_tg": 1737,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526760642,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 4764520,
