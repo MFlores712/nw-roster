@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T07:25:09Z",
+  "updated_at": "2026-12-10T07:40:11Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -564,7 +564,13 @@
       "cur_tg": 1701,
       "max_tg": 1813,
       "last_tg": "2026-12-08",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 526790909,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "hK | Charles Martel"
+      }
     },
     {
       "profile_id": 324005,
