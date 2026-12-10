@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T18:35:11Z",
+  "updated_at": "2026-12-10T18:40:12Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -395,7 +395,12 @@
       "cur_tg": 1798,
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526876443,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 400111,
@@ -427,7 +432,12 @@
       "cur_tg": 1860,
       "max_tg": 1888,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526876443,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1249720,
