@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T03:55:10Z",
+  "updated_at": "2026-12-10T04:00:17Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -68,7 +68,12 @@
       "cur_tg": 1765,
       "max_tg": 1885,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526769710,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2776293,
@@ -107,14 +112,14 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2605,
+      "cur_1v1": 2582,
       "max_1v1": 2703,
       "cur_tg": 2141,
       "max_tg": 2254,
-      "last_1v1": "2026-12-07",
+      "last_1v1": "2026-12-10",
       "last_tg": "2026-12-09",
       "live": {
-        "match": 526767430,
+        "match": 526769957,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -193,7 +198,13 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24"
+      "last_1v1": "2026-10-24",
+      "live": {
+        "match": 526769530,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "hK | RanDoM"
+      }
     },
     {
       "profile_id": 12723994,
@@ -553,6 +564,17 @@
       "last_1v1": "2026-10-13"
     },
     {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 1948,
+      "max_1v1": 2115,
+      "cur_tg": 1763,
+      "max_tg": 1820,
+      "last_tg": "2026-12-05",
+      "last_1v1": "2026-12-10"
+    },
+    {
       "profile_id": 2969449,
       "tag": "BetoxAOE",
       "clan": "VENÓN",
@@ -562,22 +584,6 @@
       "max_tg": 1821,
       "last_tg": "2026-10-16",
       "last_1v1": "2026-09-18"
-    },
-    {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 1928,
-      "max_1v1": 2115,
-      "cur_tg": 1763,
-      "max_tg": 1820,
-      "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-10",
-      "live": {
-        "match": 526767474,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13241217,
