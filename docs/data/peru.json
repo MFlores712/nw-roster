@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-10T01:40:12Z",
+  "updated_at": "2026-12-10T01:50:12Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -99,28 +99,17 @@
       "cur_tg": 2037,
       "max_tg": 2037,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 526747628,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CL_lorecs_diavlo"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 6090060,
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1708,
+      "cur_tg": 1689,
       "max_tg": 1840,
       "last_tg": "2026-12-10",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 526743691,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 633255,
@@ -167,13 +156,7 @@
       "cur_tg": 1810,
       "max_tg": 1856,
       "last_tg": "2026-12-07",
-      "last_1v1": "2026-12-09",
-      "live": {
-        "match": 526743691,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | Lelouch Jogo Bonito"
-      }
+      "last_1v1": "2026-12-09"
     },
     {
       "profile_id": 4229962,
@@ -234,15 +217,10 @@
       "clan": "CTM",
       "cur_1v1": 1902,
       "max_1v1": 1902,
-      "cur_tg": 1476,
+      "cur_tg": 1464,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-10",
-      "live": {
-        "match": 526743691,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-10"
     }
   ],
   "show_top": 15
