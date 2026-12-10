@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T23:55:09Z",
+  "updated_at": "2026-12-10T00:00:19Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -60,6 +60,17 @@
   },
   "players": [
     {
+      "profile_id": 5984120,
+      "tag": "Combitooo",
+      "clan": "Ux",
+      "cur_1v1": 2753,
+      "max_1v1": 2810,
+      "cur_tg": 1743,
+      "max_tg": 1885,
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-12-07"
+    },
+    {
       "profile_id": 2776293,
       "tag": "Kingstone",
       "clan": "Oni",
@@ -69,22 +80,6 @@
       "max_tg": 2169,
       "last_tg": "2026-10-08",
       "last_1v1": "2026-12-03"
-    },
-    {
-      "profile_id": 5984120,
-      "tag": "Combitooo",
-      "clan": "Ux",
-      "cur_1v1": 2748,
-      "max_1v1": 2810,
-      "cur_tg": 1743,
-      "max_tg": 1885,
-      "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526727730,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13099159,
@@ -308,7 +303,12 @@
       "cur_tg": 1816,
       "max_tg": 1907,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 526732275,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2850920,
@@ -341,7 +341,13 @@
       "cur_tg": 1938,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-07"
+      "last_tg": "2026-12-07",
+      "live": {
+        "match": 526732939,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "SynfonY17"
+      }
     },
     {
       "profile_id": 917863,
@@ -585,7 +591,13 @@
       "cur_tg": 1836,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-07"
+      "last_tg": "2026-12-07",
+      "live": {
+        "match": 526732737,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "EXILE | Don MessiRonaldo"
+      }
     },
     {
       "profile_id": 12472496,
