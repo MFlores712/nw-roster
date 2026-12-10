@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T05:30:14Z",
+  "updated_at": "2026-12-10T05:35:18Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -118,7 +118,12 @@
       "cur_tg": 2141,
       "max_tg": 2254,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 526780744,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 401359,
@@ -410,21 +415,6 @@
       "last_1v1": "2026-03-21"
     },
     {
-      "profile_id": 2291749,
-      "tag": "Biner",
-      "cur_1v1": 2034,
-      "max_1v1": 2034,
-      "cur_tg": 1705,
-      "max_tg": 1705,
-      "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-20",
-      "live": {
-        "match": 526777474,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1249720,
       "tag": "Lice_Slide",
       "clan": "VN",
@@ -434,6 +424,16 @@
       "max_tg": 1997,
       "last_1v1": "2026-12-09",
       "last_tg": "2026-12-09"
+    },
+    {
+      "profile_id": 2291749,
+      "tag": "Biner",
+      "cur_1v1": 2018,
+      "max_1v1": 2034,
+      "cur_tg": 1705,
+      "max_tg": 1705,
+      "last_1v1": "2026-12-10",
+      "last_tg": "2026-11-20"
     },
     {
       "profile_id": 3254820,
