@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T02:20:12Z",
+  "updated_at": "2026-12-10T02:25:12Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -256,15 +256,10 @@
       "clan": "hK",
       "cur_1v1": 2263,
       "max_1v1": 2273,
-      "cur_tg": 1940,
+      "cur_tg": 1947,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-10",
-      "live": {
-        "match": 526751020,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-10"
     },
     {
       "profile_id": 4412109,
@@ -338,15 +333,10 @@
       "clan": "CL",
       "cur_1v1": 2103,
       "max_1v1": 2103,
-      "cur_tg": 1946,
+      "cur_tg": 1953,
       "max_tg": 1962,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-10",
-      "live": {
-        "match": 526751020,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-10"
     },
     {
       "profile_id": 917863,
@@ -437,7 +427,12 @@
       "cur_tg": 1729,
       "max_tg": 1747,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-24"
+      "last_tg": "2026-11-24",
+      "live": {
+        "match": 526755081,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1249720,
@@ -480,7 +475,12 @@
       "cur_tg": 1705,
       "max_tg": 1705,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-20"
+      "last_tg": "2026-11-20",
+      "live": {
+        "match": 526754535,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 6501299,
@@ -535,13 +535,7 @@
       "cur_tg": 1707,
       "max_tg": 1824,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 526751242,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "eFotboll"
-      }
+      "last_1v1": "2026-10-13"
     },
     {
       "profile_id": 358501,
@@ -607,12 +601,7 @@
       "cur_tg": 1788,
       "max_tg": 1805,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-10-16",
-      "live": {
-        "match": 526751799,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-10-16"
     },
     {
       "profile_id": 467847,
