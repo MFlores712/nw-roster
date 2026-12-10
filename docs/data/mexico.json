@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T23:05:12Z",
+  "updated_at": "2026-12-10T23:10:13Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -214,17 +214,6 @@
       "last_seen": "2025-06-11"
     },
     {
-      "profile_id": 310739,
-      "tag": "Hostión",
-      "clan": "hK",
-      "cur_1v1": 2288,
-      "max_1v1": 2484,
-      "cur_tg": 1806,
-      "max_tg": 1959,
-      "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-26"
-    },
-    {
       "profile_id": 914665,
       "tag": "Caguamas",
       "clan": "nW",
@@ -244,6 +233,22 @@
       "max_tg": 1654,
       "last_tg": "2026-11-22",
       "last_1v1": "2026-12-10"
+    },
+    {
+      "profile_id": 310739,
+      "tag": "Hostión",
+      "clan": "hK",
+      "cur_1v1": 2264,
+      "max_1v1": 2484,
+      "cur_tg": 1806,
+      "max_tg": 1959,
+      "last_1v1": "2026-12-10",
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 526923683,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13138746,
