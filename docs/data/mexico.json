@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T17:05:12Z",
+  "updated_at": "2026-12-10T17:10:11Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -170,6 +170,17 @@
       "last_tg": "2026-10-14"
     },
     {
+      "profile_id": 12723994,
+      "tag": "PuNii",
+      "clan": "VENÓN",
+      "cur_1v1": 2353,
+      "max_1v1": 2377,
+      "cur_tg": 1915,
+      "max_tg": 1959,
+      "last_tg": "2026-12-01",
+      "last_1v1": "2026-12-10"
+    },
+    {
       "profile_id": 312774,
       "tag": "Keno_",
       "clan": "hK",
@@ -179,22 +190,6 @@
       "max_tg": 2072,
       "last_tg": "2026-10-26",
       "last_1v1": "2026-10-24"
-    },
-    {
-      "profile_id": 12723994,
-      "tag": "PuNii",
-      "clan": "VENÓN",
-      "cur_1v1": 2337,
-      "max_1v1": 2377,
-      "cur_tg": 1915,
-      "max_tg": 1959,
-      "last_tg": "2026-12-01",
-      "last_1v1": "2026-11-09",
-      "live": {
-        "match": 526856328,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 9031952,
