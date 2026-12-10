@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T04:20:12Z",
+  "updated_at": "2026-12-10T04:25:09Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:21Z",
     "ranks": {
@@ -112,14 +112,14 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2582,
+      "cur_1v1": 2608,
       "max_1v1": 2703,
       "cur_tg": 2141,
       "max_tg": 2254,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-09",
       "live": {
-        "match": 526769957,
+        "match": 526772923,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -144,7 +144,12 @@
       "cur_tg": 2067,
       "max_tg": 2159,
       "last_1v1": "2026-11-15",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526772541,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2598146,
@@ -166,7 +171,12 @@
       "cur_tg": 1862,
       "max_tg": 1974,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526772999,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2295504,
@@ -286,7 +296,12 @@
       "cur_tg": 2055,
       "max_tg": 2142,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526772541,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 1485562,
@@ -467,6 +482,21 @@
       "last_tg": "2026-11-24"
     },
     {
+      "profile_id": 2291749,
+      "tag": "Biner",
+      "cur_1v1": 2008,
+      "max_1v1": 2024,
+      "cur_tg": 1705,
+      "max_tg": 1705,
+      "last_1v1": "2026-12-10",
+      "last_tg": "2026-11-20",
+      "live": {
+        "match": 526772811,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 2926018,
       "tag": "PerezPodrido",
       "clan": "SotC",
@@ -487,21 +517,6 @@
       "max_tg": 1865,
       "last_tg": "2026-12-08",
       "last_1v1": "2026-11-25"
-    },
-    {
-      "profile_id": 2291749,
-      "tag": "Biner",
-      "cur_1v1": 1996,
-      "max_1v1": 2024,
-      "cur_tg": 1705,
-      "max_tg": 1705,
-      "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-20",
-      "live": {
-        "match": 526770053,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 6501299,
