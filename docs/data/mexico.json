@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-11T22:15:12Z",
+  "updated_at": "2026-12-11T22:20:11Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -181,21 +181,6 @@
       "last_1v1": "2026-12-10"
     },
     {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2343,
-      "max_1v1": 2345,
-      "cur_tg": 1931,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-11",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 527125367,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 312774,
       "tag": "Keno_",
       "clan": "hK",
@@ -205,6 +190,21 @@
       "max_tg": 2072,
       "last_tg": "2026-10-26",
       "last_1v1": "2026-10-24"
+    },
+    {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2339,
+      "max_1v1": 2345,
+      "cur_tg": 1931,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 527128341,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9666666,
@@ -339,22 +339,6 @@
       "last_tg": "2026-12-10"
     },
     {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "nW",
-      "cur_1v1": 2101,
-      "max_1v1": 2152,
-      "cur_tg": 1791,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-11",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 527125463,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1947348,
       "tag": "themariach1",
       "clan": "nW",
@@ -364,6 +348,22 @@
       "max_tg": 2034,
       "last_1v1": "2026-07-08",
       "last_tg": "2026-11-22"
+    },
+    {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "nW",
+      "cur_1v1": 2079,
+      "max_1v1": 2152,
+      "cur_tg": 1791,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 527128812,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13215279,
