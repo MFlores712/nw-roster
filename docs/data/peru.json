@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-11T16:40:14Z",
+  "updated_at": "2026-12-11T16:45:13Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -118,7 +118,7 @@
     },
     {
       "profile_id": 633255,
-      "tag": "Pragg",
+      "tag": "Tempo",
       "cur_1v1": 2027,
       "max_1v1": 2177,
       "cur_tg": 1716,
@@ -146,7 +146,13 @@
       "cur_tg": 1438,
       "max_tg": 1581,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-19"
+      "last_tg": "2026-11-19",
+      "live": {
+        "match": 527060063,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "LE | Emaxcito2"
+      }
     },
     {
       "profile_id": 2366434,
@@ -225,7 +231,13 @@
       "cur_tg": 1444,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 527059241,
+        "game": "Quick Play Team Random Map",
+        "format": "2v2",
+        "account": "CTM | VaccumDestroyer"
+      }
     }
   ],
   "show_top": 15
