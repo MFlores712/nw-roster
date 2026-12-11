@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-11T22:40:19Z",
+  "updated_at": "2026-12-11T22:45:12Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -186,6 +186,16 @@
       "last_1v1": "2026-12-10"
     },
     {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2348,
+      "max_1v1": 2348,
+      "cur_tg": 1931,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-11-26"
+    },
+    {
       "profile_id": 312774,
       "tag": "Keno_",
       "clan": "hK",
@@ -195,21 +205,6 @@
       "max_tg": 2072,
       "last_tg": "2026-10-26",
       "last_1v1": "2026-10-24"
-    },
-    {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2339,
-      "max_1v1": 2345,
-      "cur_tg": 1931,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-11",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 527128341,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 9666666,
