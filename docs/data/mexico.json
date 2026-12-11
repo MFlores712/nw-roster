@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-11T00:00:25Z",
+  "updated_at": "2026-12-11T00:05:10Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -265,17 +265,12 @@
       "profile_id": 1485562,
       "tag": "MrOsoVC8",
       "clan": "VENÓN",
-      "cur_1v1": 2246,
+      "cur_1v1": 2250,
       "max_1v1": 2394,
       "cur_tg": 1888,
       "max_tg": 2099,
-      "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526927951,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 757886,
@@ -327,22 +322,6 @@
       "last_tg": "2026-11-29"
     },
     {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "nW",
-      "cur_1v1": 2110,
-      "max_1v1": 2152,
-      "cur_tg": 1791,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-01",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 526928878,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 9770338,
       "tag": "SynfonY",
       "clan": "CL",
@@ -352,6 +331,17 @@
       "max_tg": 1978,
       "last_1v1": "2026-11-17",
       "last_tg": "2026-12-10"
+    },
+    {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "nW",
+      "cur_1v1": 2101,
+      "max_1v1": 2152,
+      "cur_tg": 1791,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 917863,
@@ -560,22 +550,6 @@
       "last_1v1": "2026-09-18"
     },
     {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1912,
-      "max_1v1": 1997,
-      "cur_tg": 1678,
-      "max_tg": 1737,
-      "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-10",
-      "live": {
-        "match": 526927951,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4764520,
       "tag": "BooMBastic_",
       "clan": "KH",
@@ -595,7 +569,13 @@
       "cur_tg": 1868,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526931781,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "EXILE | Don MessiRonaldo"
+      }
     },
     {
       "profile_id": 12472496,
@@ -607,6 +587,17 @@
       "max_tg": 1805,
       "last_tg": "2026-12-09",
       "last_1v1": "2026-10-16"
+    },
+    {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1908,
+      "max_1v1": 1997,
+      "cur_tg": 1678,
+      "max_tg": 1737,
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-12-10"
     },
     {
       "profile_id": 467847,
