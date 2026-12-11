@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-11T05:35:10Z",
+  "updated_at": "2026-12-11T05:40:15Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -214,21 +214,6 @@
       "last_seen": "2025-06-11"
     },
     {
-      "profile_id": 5803221,
-      "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2278,
-      "max_1v1": 2281,
-      "cur_tg": 1618,
-      "max_tg": 1654,
-      "last_tg": "2026-11-22",
-      "last_1v1": "2026-12-11",
-      "live": {
-        "match": 526976382,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 914665,
       "tag": "Caguamas",
       "clan": "nW",
@@ -249,6 +234,16 @@
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
       "last_tg": "2026-12-10"
+    },
+    {
+      "profile_id": 5803221,
+      "tag": "Mahmoud Ahmadinejad",
+      "cur_1v1": 2262,
+      "max_1v1": 2281,
+      "cur_tg": 1618,
+      "max_tg": 1654,
+      "last_tg": "2026-11-22",
+      "last_1v1": "2026-12-11"
     },
     {
       "profile_id": 310739,
