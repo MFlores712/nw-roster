@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-11T22:05:15Z",
+  "updated_at": "2026-12-11T22:15:12Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -153,15 +153,10 @@
       "clan": "hK",
       "cur_1v1": 2389,
       "max_1v1": 2409,
-      "cur_tg": 1829,
+      "cur_tg": 1844,
       "max_tg": 1974,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 527118892,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-11"
     },
     {
       "profile_id": 2295504,
@@ -533,6 +528,17 @@
       "last_1v1": "2026-10-13"
     },
     {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 1938,
+      "max_1v1": 2115,
+      "cur_tg": 1774,
+      "max_tg": 1820,
+      "last_tg": "2026-12-10",
+      "last_1v1": "2026-12-11"
+    },
+    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -553,22 +559,6 @@
       "max_tg": 1821,
       "last_tg": "2026-10-16",
       "last_1v1": "2026-09-18"
-    },
-    {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 1924,
-      "max_1v1": 2115,
-      "cur_tg": 1774,
-      "max_tg": 1820,
-      "last_tg": "2026-12-10",
-      "last_1v1": "2026-12-11",
-      "live": {
-        "match": 527121163,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4764520,
