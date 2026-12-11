@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-11T02:25:11Z",
+  "updated_at": "2026-12-11T02:35:11Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -153,10 +153,10 @@
       "clan": "hK",
       "cur_1v1": 2389,
       "max_1v1": 2409,
-      "cur_tg": 1872,
+      "cur_tg": 1877,
       "max_tg": 1974,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-11"
     },
     {
       "profile_id": 2295504,
@@ -251,10 +251,10 @@
       "clan": "hK",
       "cur_1v1": 2255,
       "max_1v1": 2484,
-      "cur_tg": 1806,
+      "cur_tg": 1812,
       "max_tg": 1959,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-26"
+      "last_tg": "2026-12-11"
     },
     {
       "profile_id": 1485562,
@@ -342,12 +342,7 @@
       "cur_tg": 1791,
       "max_tg": 1844,
       "last_1v1": "2026-12-11",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 526950060,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 1947348,
@@ -454,7 +449,12 @@
       "cur_tg": 1729,
       "max_tg": 1747,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-24"
+      "last_tg": "2026-11-24",
+      "live": {
+        "match": 526954587,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 278380,
@@ -533,6 +533,17 @@
       "last_1v1": "2026-12-10"
     },
     {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1947,
+      "max_1v1": 1997,
+      "cur_tg": 1678,
+      "max_tg": 1737,
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-12-10"
+    },
+    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -558,22 +569,6 @@
         "game": "Unranked",
         "format": "4v4",
         "account": "[GDL]CemenTox"
-      }
-    },
-    {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1925,
-      "max_1v1": 1997,
-      "cur_tg": 1678,
-      "max_tg": 1737,
-      "last_1v1": "2026-12-11",
-      "last_tg": "2026-12-10",
-      "live": {
-        "match": 526951884,
-        "game": "1v1 Random Map",
-        "format": "1v1"
       }
     },
     {
