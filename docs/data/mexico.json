@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-11T20:00:16Z",
+  "updated_at": "2026-12-11T20:05:16Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -382,15 +382,10 @@
       "clan": "SotC",
       "cur_1v1": 2060,
       "max_1v1": 2098,
-      "cur_tg": 1862,
+      "cur_tg": 1854,
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 527094181,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-11"
     },
     {
       "profile_id": 400111,
