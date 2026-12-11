@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-11T03:30:16Z",
+  "updated_at": "2026-12-11T03:40:11Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -410,6 +410,22 @@
       "last_tg": "2026-12-10"
     },
     {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2022,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-11-24",
+      "live": {
+        "match": 526964580,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 1249720,
       "tag": "Lice_Slide",
       "clan": "VN",
@@ -439,22 +455,6 @@
       "max_tg": 1689,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-10"
-    },
-    {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2009,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 526954587,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 278380,
