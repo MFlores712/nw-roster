@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-11T05:05:10Z",
+  "updated_at": "2026-12-11T05:35:10Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -222,15 +222,10 @@
       "clan": "CTM",
       "cur_1v1": 1902,
       "max_1v1": 1902,
-      "cur_tg": 1449,
+      "cur_tg": 1435,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 526974501,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-11"
     }
   ],
   "show_top": 15
