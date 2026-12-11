@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-11T02:15:13Z",
+  "updated_at": "2026-12-11T02:20:14Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -216,17 +216,12 @@
     {
       "profile_id": 5803221,
       "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2281,
+      "cur_1v1": 2278,
       "max_1v1": 2281,
       "cur_tg": 1618,
       "max_tg": 1654,
       "last_tg": "2026-11-22",
-      "last_1v1": "2026-12-10",
-      "live": {
-        "match": 526949924,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-11"
     },
     {
       "profile_id": 914665,
@@ -488,7 +483,7 @@
       "last_tg": "2026-11-22",
       "last_1v1": "2026-10-24",
       "live": {
-        "match": 526946662,
+        "match": 526952552,
         "game": "Unranked",
         "format": "1v1"
       }
