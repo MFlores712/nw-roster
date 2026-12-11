@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-11T21:05:11Z",
+  "updated_at": "2026-12-11T21:20:12Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -186,6 +186,16 @@
       "last_1v1": "2026-12-10"
     },
     {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2345,
+      "max_1v1": 2345,
+      "cur_tg": 1931,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-11-26"
+    },
+    {
       "profile_id": 312774,
       "tag": "Keno_",
       "clan": "hK",
@@ -195,21 +205,6 @@
       "max_tg": 2072,
       "last_tg": "2026-10-26",
       "last_1v1": "2026-10-24"
-    },
-    {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2321,
-      "max_1v1": 2331,
-      "cur_tg": 1931,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-11",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 527108692,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 9666666,
@@ -250,15 +245,10 @@
       "tag": "Mahmoud Ahmadinejad",
       "cur_1v1": 2257,
       "max_1v1": 2281,
-      "cur_tg": 1618,
+      "cur_tg": 1630,
       "max_tg": 1654,
-      "last_tg": "2026-11-22",
-      "last_1v1": "2026-12-11",
-      "live": {
-        "match": 527107180,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-11",
+      "last_1v1": "2026-12-11"
     },
     {
       "profile_id": 310739,
@@ -291,7 +281,12 @@
       "cur_tg": 1974,
       "max_tg": 2050,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 527114589,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4412109,
@@ -444,7 +439,12 @@
       "cur_tg": 1884,
       "max_tg": 1997,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 527114589,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2291749,
@@ -585,7 +585,12 @@
       "cur_tg": 1868,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 527114589,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12472496,
