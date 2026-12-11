@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-11T00:05:10Z",
+  "updated_at": "2026-12-11T00:10:12Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -131,12 +131,12 @@
       "clan": "hK",
       "cur_1v1": 2418,
       "max_1v1": 2439,
-      "cur_tg": 2005,
+      "cur_tg": 2006,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-10",
+      "last_tg": "2026-12-11",
       "live": {
-        "match": 526930427,
+        "match": 526932583,
         "game": "Team Random Map",
         "format": "2v2"
       }
@@ -194,7 +194,13 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24"
+      "last_1v1": "2026-10-24",
+      "live": {
+        "match": 526932760,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "hK | RanDoM"
+      }
     },
     {
       "profile_id": 9031952,
@@ -289,12 +295,12 @@
       "clan": "hK",
       "cur_1v1": 2223,
       "max_1v1": 2365,
-      "cur_tg": 1993,
+      "cur_tg": 1995,
       "max_tg": 2142,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-10",
+      "last_tg": "2026-12-11",
       "live": {
-        "match": 526930427,
+        "match": 526932583,
         "game": "Team Random Map",
         "format": "2v2"
       }
@@ -547,7 +553,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 526932454,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "James P. Solivan"
+      }
     },
     {
       "profile_id": 4764520,
