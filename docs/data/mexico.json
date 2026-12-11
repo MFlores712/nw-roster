@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-11T00:25:12Z",
+  "updated_at": "2026-12-11T00:35:11Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -134,7 +134,12 @@
       "cur_tg": 2010,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 526936325,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2598146,
@@ -189,7 +194,13 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24"
+      "last_1v1": "2026-10-24",
+      "live": {
+        "match": 526936325,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "hK | RanDoM"
+      }
     },
     {
       "profile_id": 9031952,
@@ -287,7 +298,12 @@
       "cur_tg": 2000,
       "max_tg": 2142,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 526936325,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 3816609,
@@ -312,6 +328,17 @@
       "last_tg": "2026-11-29"
     },
     {
+      "profile_id": 917863,
+      "tag": "Romell13",
+      "clan": "hK",
+      "cur_1v1": 2103,
+      "max_1v1": 2233,
+      "cur_tg": 1815,
+      "max_tg": 1838,
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-11-05"
+    },
+    {
       "profile_id": 9770338,
       "tag": "SynfonY",
       "clan": "CL",
@@ -332,22 +359,6 @@
       "max_tg": 1844,
       "last_1v1": "2026-12-11",
       "last_tg": "2026-12-01"
-    },
-    {
-      "profile_id": 917863,
-      "tag": "Romell13",
-      "clan": "hK",
-      "cur_1v1": 2095,
-      "max_1v1": 2233,
-      "cur_tg": 1815,
-      "max_tg": 1838,
-      "last_1v1": "2026-12-08",
-      "last_tg": "2026-11-05",
-      "live": {
-        "match": 526934019,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1947348,
@@ -590,22 +601,6 @@
       "last_1v1": "2026-10-16"
     },
     {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1908,
-      "max_1v1": 1997,
-      "cur_tg": 1678,
-      "max_tg": 1737,
-      "last_1v1": "2026-12-11",
-      "last_tg": "2026-12-10",
-      "live": {
-        "match": 526934019,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
       "cur_1v1": 1902,
@@ -614,6 +609,17 @@
       "max_tg": 1755,
       "last_1v1": "2026-12-09",
       "last_tg": "2026-12-08"
+    },
+    {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1900,
+      "max_1v1": 1997,
+      "cur_tg": 1678,
+      "max_tg": 1737,
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-12-10"
     },
     {
       "profile_id": 233625,
