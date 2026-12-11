@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-11T18:40:11Z",
+  "updated_at": "2026-12-11T18:55:20Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -189,13 +189,7 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24",
-      "live": {
-        "match": 527079477,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "hK | RanDoM"
-      }
+      "last_1v1": "2026-10-24"
     },
     {
       "profile_id": 9666666,
@@ -287,7 +281,12 @@
       "cur_tg": 1963,
       "max_tg": 2050,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 527084730,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 4412109,
@@ -312,6 +311,17 @@
       "last_tg": "2026-11-29"
     },
     {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2119,
+      "max_1v1": 2348,
+      "cur_tg": 1820,
+      "max_tg": 1907,
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-12-11"
+    },
+    {
       "profile_id": 917863,
       "tag": "Romell13",
       "clan": "hK",
@@ -321,22 +331,6 @@
       "max_tg": 1838,
       "last_1v1": "2026-12-11",
       "last_tg": "2026-11-05"
-    },
-    {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2104,
-      "max_1v1": 2348,
-      "cur_tg": 1820,
-      "max_tg": 1907,
-      "last_1v1": "2026-12-11",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 527078446,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 9770338,
