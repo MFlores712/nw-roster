@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-11T03:35:10Z",
+  "updated_at": "2026-12-11T03:50:18Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:18Z",
     "ranks": {
@@ -112,15 +112,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1714,
+      "cur_tg": 1696,
       "max_tg": 1840,
       "last_tg": "2026-12-11",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 526962664,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 633255,
@@ -200,14 +195,14 @@
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "nW",
-      "cur_1v1": 1946,
+      "cur_1v1": 1943,
       "max_1v1": 2123,
       "cur_tg": 1640,
       "max_tg": 1670,
       "last_tg": "2026-12-08",
       "last_1v1": "2026-12-11",
       "live": {
-        "match": 526962167,
+        "match": 526965933,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -242,7 +237,12 @@
       "cur_tg": 1469,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526965721,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     }
   ],
   "show_top": 15
