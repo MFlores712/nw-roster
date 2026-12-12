@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T06:20:13Z",
+  "updated_at": "2026-12-12T06:25:10Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -307,14 +307,14 @@
       "profile_id": 757886,
       "tag": "DarK_KnighT_",
       "clan": "VN",
-      "cur_1v1": 2193,
+      "cur_1v1": 2196,
       "max_1v1": 2301,
       "cur_tg": 1931,
       "max_tg": 2050,
       "last_1v1": "2026-12-12",
       "last_tg": "2026-12-11",
       "live": {
-        "match": 527206156,
+        "match": 527208898,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -542,21 +542,6 @@
       "last_1v1": "2026-10-13"
     },
     {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1945,
-      "max_1v1": 2078,
-      "cur_tg": 1689,
-      "max_tg": 1755,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 527206355,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 358501,
       "tag": "El Claut_One",
       "clan": "VENÓN",
@@ -612,6 +597,21 @@
       }
     },
     {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1927,
+      "max_1v1": 2078,
+      "cur_tg": 1689,
+      "max_tg": 1755,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 527208874,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 4764520,
       "tag": "BooMBastic_",
       "clan": "KH",
@@ -631,7 +631,13 @@
       "cur_tg": 1832,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 527208585,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "EXILE | Don MessiRonaldo"
+      }
     },
     {
       "profile_id": 12472496,
