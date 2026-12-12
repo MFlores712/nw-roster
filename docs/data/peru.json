@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-12T19:00:16Z",
+  "updated_at": "2026-12-12T19:05:10Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -45,7 +45,12 @@
       "cur_tg": 1858,
       "max_tg": 1946,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527337480,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9558892,
@@ -82,7 +87,13 @@
       "cur_tg": 1657,
       "max_tg": 1736,
       "last_1v1": "2026-12-11",
-      "last_tg": "2026-06-29"
+      "last_tg": "2026-06-29",
+      "live": {
+        "match": 527338004,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "CTM | Lelouch Jogo Bonito"
+      }
     },
     {
       "profile_id": 5464646,
@@ -215,17 +226,12 @@
     {
       "profile_id": 4234652,
       "tag": "_The_Oldergold",
-      "cur_1v1": 1855,
+      "cur_1v1": 1840,
       "max_1v1": 1995,
       "cur_tg": 1586,
       "max_tg": 1719,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 527331701,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-09"
     }
   ],
   "show_top": 15
