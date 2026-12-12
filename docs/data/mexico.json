@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T21:00:17Z",
+  "updated_at": "2026-12-12T21:05:09Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -193,7 +193,12 @@
       "cur_tg": 1931,
       "max_tg": 1995,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-11-26"
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 527366823,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 312774,
@@ -499,6 +504,17 @@
       }
     },
     {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1962,
+      "max_1v1": 1997,
+      "cur_tg": 1691,
+      "max_tg": 1737,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-12-12"
+    },
+    {
       "profile_id": 3285258,
       "tag": "Kiss",
       "clan": "MZTK",
@@ -536,22 +552,6 @@
       "max_tg": 1824,
       "last_tg": "2026-12-11",
       "last_1v1": "2026-10-13"
-    },
-    {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1947,
-      "max_1v1": 1997,
-      "cur_tg": 1691,
-      "max_tg": 1737,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527363034,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 358501,
