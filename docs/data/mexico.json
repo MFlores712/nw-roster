@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T02:45:12Z",
+  "updated_at": "2026-12-12T02:50:10Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -112,14 +112,14 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2612,
+      "cur_1v1": 2607,
       "max_1v1": 2703,
       "cur_tg": 2150,
       "max_tg": 2254,
       "last_1v1": "2026-12-12",
       "last_tg": "2026-12-12",
       "live": {
-        "match": 527170672,
+        "match": 527175266,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -296,17 +296,12 @@
     {
       "profile_id": 5803221,
       "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2209,
+      "cur_1v1": 2217,
       "max_1v1": 2281,
       "cur_tg": 1630,
       "max_tg": 1654,
       "last_tg": "2026-12-11",
-      "last_1v1": "2026-12-12",
-      "live": {
-        "match": 527170964,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-12"
     },
     {
       "profile_id": 757886,
@@ -610,7 +605,13 @@
       "cur_tg": 1832,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 527175600,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "EXILE | Don MessiRonaldo"
+      }
     },
     {
       "profile_id": 12472496,
