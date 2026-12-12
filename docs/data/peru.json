@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-12T03:55:10Z",
+  "updated_at": "2026-12-12T04:15:20Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -106,6 +106,17 @@
       "last_tg": "2026-12-09"
     },
     {
+      "profile_id": 1359694,
+      "tag": "AtilA",
+      "clan": "nW",
+      "cur_1v1": 2061,
+      "max_1v1": 2123,
+      "cur_tg": 1640,
+      "max_tg": 1670,
+      "last_tg": "2026-12-08",
+      "last_1v1": "2026-12-12"
+    },
+    {
       "profile_id": 633255,
       "tag": "Tempo",
       "cur_1v1": 2049,
@@ -114,22 +125,6 @@
       "max_tg": 1843,
       "last_1v1": "2026-12-11",
       "last_tg": "2026-12-06"
-    },
-    {
-      "profile_id": 1359694,
-      "tag": "AtilA",
-      "clan": "nW",
-      "cur_1v1": 2049,
-      "max_1v1": 2123,
-      "cur_tg": 1640,
-      "max_tg": 1670,
-      "last_tg": "2026-12-08",
-      "last_1v1": "2026-12-12",
-      "live": {
-        "match": 527186693,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 12167914,
