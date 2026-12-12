@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T20:10:12Z",
+  "updated_at": "2026-12-12T20:15:13Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -513,7 +513,13 @@
       "cur_tg": 1712,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-04",
+      "live": {
+        "match": 527353870,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "jax_teller"
+      }
     },
     {
       "profile_id": 2986966,
@@ -557,7 +563,12 @@
       "cur_tg": 1691,
       "max_tg": 1737,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527355027,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2969449,
