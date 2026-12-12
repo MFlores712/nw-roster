@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T00:50:15Z",
+  "updated_at": "2026-12-12T00:55:10Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -98,15 +98,10 @@
       "clan": "Ux",
       "cur_1v1": 2636,
       "max_1v1": 2703,
-      "cur_tg": 2148,
+      "cur_tg": 2150,
       "max_tg": 2254,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527150855,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 9449579,
@@ -214,13 +209,7 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24",
-      "live": {
-        "match": 527153377,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "hK | RanDoM"
-      }
+      "last_1v1": "2026-10-24"
     },
     {
       "profile_id": 9666666,
@@ -302,7 +291,12 @@
       "cur_tg": 1630,
       "max_tg": 1654,
       "last_tg": "2026-12-11",
-      "last_1v1": "2026-12-12"
+      "last_1v1": "2026-12-12",
+      "live": {
+        "match": 527155435,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 757886,
