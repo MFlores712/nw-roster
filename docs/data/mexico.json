@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T02:40:12Z",
+  "updated_at": "2026-12-12T02:45:12Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -445,21 +445,6 @@
       "last_tg": "2026-12-10"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 2028,
-      "max_1v1": 2058,
-      "cur_tg": 1651,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-10",
-      "live": {
-        "match": 527170072,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2934597,
       "tag": "Sgt.Pepper",
       "clan": "nW",
@@ -490,6 +475,21 @@
       "max_tg": 1997,
       "last_1v1": "2026-12-12",
       "last_tg": "2026-12-11"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 2006,
+      "max_1v1": 2058,
+      "cur_tg": 1651,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 527174537,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 278380,
