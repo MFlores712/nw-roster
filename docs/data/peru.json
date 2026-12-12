@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-12T05:05:09Z",
+  "updated_at": "2026-12-12T05:15:13Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -187,21 +187,6 @@
       "last_tg": "2026-12-10"
     },
     {
-      "profile_id": 4234652,
-      "tag": "_The_Oldergold",
-      "cur_1v1": 1939,
-      "max_1v1": 1995,
-      "cur_tg": 1586,
-      "max_tg": 1719,
-      "last_1v1": "2026-12-11",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 527196925,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4210400,
       "tag": "La vacuna del dengue",
       "clan": "LE",
@@ -211,6 +196,16 @@
       "max_tg": 2009,
       "last_tg": "2026-12-09",
       "last_1v1": "2026-10-01"
+    },
+    {
+      "profile_id": 4234652,
+      "tag": "_The_Oldergold",
+      "cur_1v1": 1915,
+      "max_1v1": 1995,
+      "cur_tg": 1586,
+      "max_tg": 1719,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 3034651,
@@ -231,7 +226,12 @@
       "cur_tg": 1444,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 527199117,
+        "game": "Team Empire Wars",
+        "format": "4v4"
+      }
     }
   ],
   "show_top": 15
