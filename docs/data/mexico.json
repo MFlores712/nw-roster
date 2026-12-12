@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T01:15:12Z",
+  "updated_at": "2026-12-12T01:20:11Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -166,7 +166,12 @@
       "cur_tg": 1778,
       "max_tg": 1974,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527159679,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2295504,
@@ -419,15 +424,10 @@
       "tag": "IamAlextremo",
       "cur_1v1": 2044,
       "max_1v1": 2129,
-      "cur_tg": 1486,
+      "cur_tg": 1504,
       "max_tg": 1818,
-      "last_tg": "2026-12-10",
-      "last_1v1": "2026-03-21",
-      "live": {
-        "match": 527155910,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-12",
+      "last_1v1": "2026-03-21"
     },
     {
       "profile_id": 2926018,
@@ -584,13 +584,7 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18",
-      "live": {
-        "match": 527153074,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL]CemenTox"
-      }
+      "last_1v1": "2026-09-18"
     },
     {
       "profile_id": 4764520,
@@ -601,7 +595,12 @@
       "cur_tg": 1701,
       "max_tg": 1813,
       "last_tg": "2026-12-08",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 527159679,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 324005,
