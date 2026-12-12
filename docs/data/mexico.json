@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T00:55:10Z",
+  "updated_at": "2026-12-12T01:00:21Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -131,15 +131,10 @@
       "clan": "hK",
       "cur_1v1": 2418,
       "max_1v1": 2439,
-      "cur_tg": 2012,
+      "cur_tg": 1990,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 527150994,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 2598146,
@@ -209,7 +204,13 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24"
+      "last_1v1": "2026-10-24",
+      "live": {
+        "match": 527156100,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "hK | RanDoM"
+      }
     },
     {
       "profile_id": 9666666,
@@ -273,27 +274,22 @@
       "clan": "hK",
       "cur_1v1": 2235,
       "max_1v1": 2365,
-      "cur_tg": 2003,
+      "cur_tg": 1982,
       "max_tg": 2142,
       "last_1v1": "2026-12-11",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 527150994,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 5803221,
       "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2232,
+      "cur_1v1": 2217,
       "max_1v1": 2281,
       "cur_tg": 1630,
       "max_tg": 1654,
       "last_tg": "2026-12-11",
       "last_1v1": "2026-12-12",
       "live": {
-        "match": 527155435,
+        "match": 527156747,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -416,7 +412,12 @@
       "cur_tg": 1486,
       "max_tg": 1818,
       "last_tg": "2026-12-10",
-      "last_1v1": "2026-03-21"
+      "last_1v1": "2026-03-21",
+      "live": {
+        "match": 527155910,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2926018,
