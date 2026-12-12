@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T06:05:11Z",
+  "updated_at": "2026-12-12T06:10:19Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -312,7 +312,12 @@
       "cur_tg": 1931,
       "max_tg": 2050,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 527206156,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2850920,
@@ -544,7 +549,12 @@
       "cur_tg": 1689,
       "max_tg": 1755,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 527206355,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 358501,
@@ -593,7 +603,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 527206580,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]CemenTox"
+      }
     },
     {
       "profile_id": 4764520,
