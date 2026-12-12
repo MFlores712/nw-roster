@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T03:20:10Z",
+  "updated_at": "2026-12-12T03:25:10Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -463,21 +463,6 @@
       "last_tg": "2026-12-11"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 2005,
-      "max_1v1": 2058,
-      "cur_tg": 1651,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-10",
-      "live": {
-        "match": 527176956,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 278380,
       "tag": "Lemoine",
       "clan": "VL",
@@ -498,6 +483,16 @@
       "max_tg": 1750,
       "last_tg": "2026-11-22",
       "last_1v1": "2026-10-24"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1988,
+      "max_1v1": 2058,
+      "cur_tg": 1651,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-12-10"
     },
     {
       "profile_id": 13241217,
