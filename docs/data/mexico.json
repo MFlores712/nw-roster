@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T04:20:12Z",
+  "updated_at": "2026-12-12T04:25:09Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -119,15 +119,10 @@
       "clan": "Ux",
       "cur_1v1": 2620,
       "max_1v1": 2703,
-      "cur_tg": 2150,
+      "cur_tg": 2159,
       "max_tg": 2254,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527185836,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 401359,
@@ -135,15 +130,10 @@
       "clan": "VENÓN",
       "cur_1v1": 2529,
       "max_1v1": 2529,
-      "cur_tg": 2080,
+      "cur_tg": 2068,
       "max_tg": 2190,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 527185836,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 4221810,
@@ -242,7 +232,12 @@
       "cur_tg": 1805,
       "max_tg": 2024,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-07"
+      "last_tg": "2026-12-07",
+      "live": {
+        "match": 527191971,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13138746,
