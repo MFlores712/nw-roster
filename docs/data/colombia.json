@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-12T23:25:17Z",
+  "updated_at": "2026-12-12T23:35:10Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -37,6 +37,17 @@
       "last_tg": "2026-12-08"
     },
     {
+      "profile_id": 13267917,
+      "tag": "Manuel",
+      "clan": "nW",
+      "cur_1v1": 2311,
+      "max_1v1": 2495,
+      "cur_tg": 1821,
+      "max_tg": 1945,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-12-11"
+    },
+    {
       "profile_id": 6838238,
       "tag": "AngelR",
       "clan": "NuMa",
@@ -46,22 +57,6 @@
       "max_tg": 1836,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-11"
-    },
-    {
-      "profile_id": 13267917,
-      "tag": "Manuel",
-      "clan": "nW",
-      "cur_1v1": 2295,
-      "max_1v1": 2495,
-      "cur_tg": 1821,
-      "max_tg": 1945,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 527392402,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2825261,
