@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T20:55:10Z",
+  "updated_at": "2026-12-12T21:00:17Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -188,17 +188,12 @@
     {
       "profile_id": 9031952,
       "tag": "ChossMx",
-      "cur_1v1": 2345,
-      "max_1v1": 2348,
+      "cur_1v1": 2353,
+      "max_1v1": 2353,
       "cur_tg": 1931,
       "max_tg": 1995,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 527361419,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 312774,
@@ -371,22 +366,6 @@
       "last_tg": "2026-12-09"
     },
     {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "nW",
-      "cur_1v1": 2068,
-      "max_1v1": 2152,
-      "cur_tg": 1791,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 527361031,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1261126,
       "tag": "Spirit",
       "clan": "SotC",
@@ -396,6 +375,22 @@
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
       "last_tg": "2026-12-12"
+    },
+    {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "nW",
+      "cur_1v1": 2055,
+      "max_1v1": 2152,
+      "cur_tg": 1791,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 527365928,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 400111,
