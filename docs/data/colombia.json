@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-12T00:30:14Z",
+  "updated_at": "2026-12-12T00:35:09Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -29,17 +29,12 @@
       "profile_id": 2654577,
       "tag": "Ozone",
       "clan": "Ux",
-      "cur_1v1": 2402,
+      "cur_1v1": 2388,
       "max_1v1": 2636,
       "cur_tg": 1779,
       "max_tg": 2001,
-      "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 527148512,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 13267917,
@@ -109,7 +104,13 @@
       "cur_tg": 1768,
       "max_tg": 1771,
       "last_1v1": "2026-11-07",
-      "last_tg": "2026-11-07"
+      "last_tg": "2026-11-07",
+      "live": {
+        "match": 527152072,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "El Chanchullero"
+      }
     },
     {
       "profile_id": 6431793,
@@ -191,6 +192,17 @@
       }
     },
     {
+      "profile_id": 5981761,
+      "tag": "Alexander the conqueror",
+      "clan": "AiM",
+      "cur_1v1": 1791,
+      "max_1v1": 1903,
+      "cur_tg": 1463,
+      "max_tg": 1630,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-12-11"
+    },
+    {
       "profile_id": 10733016,
       "tag": "The .Gocho",
       "cur_1v1": 1785,
@@ -204,33 +216,12 @@
       "profile_id": 12930522,
       "tag": "Kevin",
       "clan": "VENÓN",
-      "cur_1v1": 1779,
+      "cur_1v1": 1766,
       "max_1v1": 1908,
       "cur_tg": 1760,
       "max_tg": 1893,
       "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-12",
-      "live": {
-        "match": 527148696,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
-      "profile_id": 5981761,
-      "tag": "Alexander the conqueror",
-      "clan": "AiM",
-      "cur_1v1": 1779,
-      "max_1v1": 1903,
-      "cur_tg": 1463,
-      "max_tg": 1630,
-      "last_1v1": "2026-12-11",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 527147123,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-12"
     }
   ],
   "show_top": 15
