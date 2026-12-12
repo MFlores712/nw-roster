@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T00:25:09Z",
+  "updated_at": "2026-12-12T00:40:22Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -214,7 +214,13 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24"
+      "last_1v1": "2026-10-24",
+      "live": {
+        "match": 527153377,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "hK | RanDoM"
+      }
     },
     {
       "profile_id": 9666666,
@@ -307,17 +313,12 @@
       "profile_id": 757886,
       "tag": "DarK_KnighT_",
       "clan": "VN",
-      "cur_1v1": 2198,
+      "cur_1v1": 2203,
       "max_1v1": 2301,
       "cur_tg": 1931,
       "max_tg": 2050,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 527150056,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-11"
     },
     {
       "profile_id": 2850920,
