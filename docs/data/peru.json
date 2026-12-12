@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-12T06:40:12Z",
+  "updated_at": "2026-12-12T06:45:16Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -220,17 +220,12 @@
     {
       "profile_id": 4234652,
       "tag": "_The_Oldergold",
-      "cur_1v1": 1870,
+      "cur_1v1": 1852,
       "max_1v1": 1995,
       "cur_tg": 1586,
       "max_tg": 1719,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 527208878,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-09"
     }
   ],
   "show_top": 15
