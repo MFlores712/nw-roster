@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T05:15:13Z",
+  "updated_at": "2026-12-12T05:25:10Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -65,15 +65,10 @@
       "clan": "Ux",
       "cur_1v1": 2801,
       "max_1v1": 2810,
-      "cur_tg": 1781,
+      "cur_tg": 1791,
       "max_tg": 1885,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527195526,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 2776293,
@@ -583,7 +578,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 527197631,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]CemenTox"
+      }
     },
     {
       "profile_id": 13241217,
@@ -632,7 +633,12 @@
       "cur_tg": 1788,
       "max_tg": 1805,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-10-16"
+      "last_1v1": "2026-10-16",
+      "live": {
+        "match": 527200274,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 233625,
