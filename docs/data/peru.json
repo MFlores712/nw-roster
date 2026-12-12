@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-12T01:05:11Z",
+  "updated_at": "2026-12-12T01:25:10Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -53,7 +53,7 @@
       "clan": "LE",
       "cur_1v1": 2390,
       "max_1v1": 2522,
-      "cur_tg": 1787,
+      "cur_tg": 1771,
       "max_tg": 1846,
       "last_1v1": "2026-12-12",
       "last_tg": "2026-12-12",
@@ -132,6 +132,17 @@
       "last_tg": "2026-12-05"
     },
     {
+      "profile_id": 1359694,
+      "tag": "AtilA",
+      "clan": "nW",
+      "cur_1v1": 2038,
+      "max_1v1": 2123,
+      "cur_tg": 1640,
+      "max_tg": 1670,
+      "last_tg": "2026-12-08",
+      "last_1v1": "2026-12-12"
+    },
+    {
       "profile_id": 6090060,
       "tag": "noru",
       "cur_1v1": 2031,
@@ -140,22 +151,6 @@
       "max_tg": 1840,
       "last_tg": "2026-12-11",
       "last_1v1": "2026-09-24"
-    },
-    {
-      "profile_id": 1359694,
-      "tag": "AtilA",
-      "clan": "nW",
-      "cur_1v1": 2027,
-      "max_1v1": 2123,
-      "cur_tg": 1640,
-      "max_tg": 1670,
-      "last_tg": "2026-12-08",
-      "last_1v1": "2026-12-12",
-      "live": {
-        "match": 527155656,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13518993,
@@ -177,13 +172,7 @@
       "cur_tg": 1438,
       "max_tg": 1581,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-19",
-      "live": {
-        "match": 527151544,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "LE | Emaxcito2"
-      }
+      "last_tg": "2026-11-19"
     },
     {
       "profile_id": 4229962,
