@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-12T05:30:23Z",
+  "updated_at": "2026-12-12T05:35:10Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -146,7 +146,7 @@
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-12",
       "live": {
-        "match": 527197621,
+        "match": 527202139,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "The_Fury"
@@ -246,15 +246,10 @@
       "clan": "hK",
       "cur_1v1": 2263,
       "max_1v1": 2273,
-      "cur_tg": 1956,
+      "cur_tg": 1961,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-10",
-      "live": {
-        "match": 527197779,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 310739,
@@ -303,7 +298,12 @@
       "cur_tg": 1931,
       "max_tg": 2050,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 527202139,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 5803221,
@@ -354,15 +354,10 @@
       "clan": "CL",
       "cur_1v1": 2103,
       "max_1v1": 2103,
-      "cur_tg": 1970,
+      "cur_tg": 1975,
       "max_tg": 1978,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527197779,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1947348,
@@ -575,6 +570,17 @@
       "last_tg": "2026-12-08"
     },
     {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1934,
+      "max_1v1": 1997,
+      "cur_tg": 1678,
+      "max_tg": 1737,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-12-10"
+    },
+    {
       "profile_id": 2969449,
       "tag": "BetoxAOE",
       "clan": "VENÓN",
@@ -589,22 +595,6 @@
         "game": "Unranked",
         "format": "4v4",
         "account": "[GDL]CemenTox"
-      }
-    },
-    {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1922,
-      "max_1v1": 1997,
-      "cur_tg": 1678,
-      "max_tg": 1737,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-10",
-      "live": {
-        "match": 527198364,
-        "game": "1v1 Random Map",
-        "format": "1v1"
       }
     },
     {
