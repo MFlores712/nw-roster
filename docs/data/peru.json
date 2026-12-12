@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-12T17:35:17Z",
+  "updated_at": "2026-12-12T17:40:11Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -30,7 +30,7 @@
       "profile_id": 582058,
       "tag": "Hearttt",
       "clan": "VIT",
-      "cur_1v1": 2779,
+      "cur_1v1": 2794,
       "max_1v1": 2978,
       "cur_tg": 1782,
       "max_tg": 1782,
@@ -66,7 +66,12 @@
       "cur_tg": 1824,
       "max_tg": 1846,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527318694,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4706179,
