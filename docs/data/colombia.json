@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-12T05:20:11Z",
+  "updated_at": "2026-12-12T05:40:11Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -110,13 +110,7 @@
       "cur_tg": 1850,
       "max_tg": 1893,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-11-25",
-      "live": {
-        "match": 527198497,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "NuMa | Paradox"
-      }
+      "last_1v1": "2026-11-25"
     },
     {
       "profile_id": 2955183,
@@ -166,15 +160,10 @@
       "clan": "CLB",
       "cur_1v1": 1795,
       "max_1v1": 1889,
-      "cur_tg": 1635,
+      "cur_tg": 1651,
       "max_tg": 1855,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527198497,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 5981761,
@@ -198,6 +187,16 @@
       "last_1v1": "2026-12-06"
     },
     {
+      "profile_id": 2134856,
+      "tag": "Jacko",
+      "cur_1v1": 1770,
+      "max_1v1": 1867,
+      "cur_tg": 1119,
+      "max_tg": 1119,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2025-03-14"
+    },
+    {
       "profile_id": 12930522,
       "tag": "Kevin",
       "clan": "VENÓN",
@@ -207,21 +206,6 @@
       "max_tg": 1893,
       "last_tg": "2026-12-12",
       "last_1v1": "2026-12-12"
-    },
-    {
-      "profile_id": 2134856,
-      "tag": "Jacko",
-      "cur_1v1": 1755,
-      "max_1v1": 1867,
-      "cur_tg": 1119,
-      "max_tg": 1119,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2025-03-14",
-      "live": {
-        "match": 527199615,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     }
   ],
   "show_top": 15
