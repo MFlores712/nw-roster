@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-12T02:20:15Z",
+  "updated_at": "2026-12-12T02:25:10Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:17Z",
     "ranks": {
@@ -212,15 +212,10 @@
       "clan": "VENÓN",
       "cur_1v1": 1766,
       "max_1v1": 1908,
-      "cur_tg": 1787,
+      "cur_tg": 1768,
       "max_tg": 1893,
       "last_tg": "2026-12-12",
-      "last_1v1": "2026-12-12",
-      "live": {
-        "match": 527167420,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-12"
     }
   ],
   "show_top": 15
