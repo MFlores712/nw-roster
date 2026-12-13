@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-13T03:25:08Z",
+  "updated_at": "2026-12-13T03:30:17Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -251,6 +251,16 @@
       "last_tg": "2026-12-12"
     },
     {
+      "profile_id": 5803221,
+      "tag": "Mahmoud Ahmadinejad",
+      "cur_1v1": 2260,
+      "max_1v1": 2281,
+      "cur_tg": 1630,
+      "max_tg": 1654,
+      "last_tg": "2026-12-11",
+      "last_1v1": "2026-12-13"
+    },
+    {
       "profile_id": 310739,
       "tag": "Hostión",
       "clan": "hK",
@@ -282,21 +292,6 @@
       "max_tg": 2050,
       "last_1v1": "2026-12-12",
       "last_tg": "2026-12-11"
-    },
-    {
-      "profile_id": 5803221,
-      "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2248,
-      "max_1v1": 2281,
-      "cur_tg": 1630,
-      "max_tg": 1654,
-      "last_tg": "2026-12-11",
-      "last_1v1": "2026-12-13",
-      "live": {
-        "match": 527431440,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4412109,
@@ -400,7 +395,12 @@
       "cur_tg": 1777,
       "max_tg": 1919,
       "last_1v1": "2026-06-27",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527437297,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1708286,
@@ -496,7 +496,12 @@
       "cur_tg": 1645,
       "max_tg": 1689,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527437435,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13241217,
@@ -573,13 +578,7 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18",
-      "live": {
-        "match": 527430703,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL]BetoxAOE"
-      }
+      "last_1v1": "2026-09-18"
     },
     {
       "profile_id": 467847,
