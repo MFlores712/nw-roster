@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-13T05:00:18Z",
+  "updated_at": "2026-12-13T05:05:10Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -237,7 +237,12 @@
       "cur_tg": 1823,
       "max_tg": 2024,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527452477,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13138746,
@@ -258,7 +263,12 @@
       "cur_tg": 1630,
       "max_tg": 1654,
       "last_tg": "2026-12-11",
-      "last_1v1": "2026-12-13"
+      "last_1v1": "2026-12-13",
+      "live": {
+        "match": 527452440,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 310739,
@@ -280,7 +290,12 @@
       "cur_tg": 1854,
       "max_tg": 2099,
       "last_1v1": "2026-12-11",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527452477,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 757886,
@@ -357,7 +372,12 @@
       "cur_tg": 1853,
       "max_tg": 1907,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527452477,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13215279,
@@ -435,22 +455,6 @@
       "last_tg": "2026-11-20"
     },
     {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "nW",
-      "cur_1v1": 2013,
-      "max_1v1": 2152,
-      "cur_tg": 1791,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 527450717,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1249720,
       "tag": "Lice_Slide",
       "clan": "VN",
@@ -473,6 +477,22 @@
       "last_1v1": "2026-11-25"
     },
     {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "nW",
+      "cur_1v1": 1998,
+      "max_1v1": 2152,
+      "cur_tg": 1791,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-13",
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 527452865,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 6501299,
       "tag": "ShutAzarquay",
       "clan": "nW",
@@ -482,6 +502,16 @@
       "max_tg": 1750,
       "last_tg": "2026-11-22",
       "last_1v1": "2026-10-24"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1968,
+      "max_1v1": 2058,
+      "cur_tg": 1645,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-13",
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 13241217,
@@ -515,21 +545,6 @@
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
       "last_tg": "2026-12-04"
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1953,
-      "max_1v1": 2058,
-      "cur_tg": 1645,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527450263,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2986966,
@@ -583,7 +598,12 @@
       "cur_tg": 1670,
       "max_tg": 1755,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527452477,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 4764520,
