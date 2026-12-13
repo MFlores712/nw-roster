@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-13T23:15:13Z",
+  "updated_at": "2026-12-13T23:20:14Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -40,14 +40,14 @@
     {
       "profile_id": 3216208,
       "tag": "Dimo",
-      "cur_1v1": 2502,
+      "cur_1v1": 2475,
       "max_1v1": 2623,
       "cur_tg": 1858,
       "max_tg": 1946,
       "last_1v1": "2026-12-13",
       "last_tg": "2026-12-12",
       "live": {
-        "match": 527655031,
+        "match": 527658801,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -56,17 +56,12 @@
       "profile_id": 9558892,
       "tag": "WilliamS",
       "clan": "LE",
-      "cur_1v1": 2359,
+      "cur_1v1": 2375,
       "max_1v1": 2522,
       "cur_tg": 1875,
       "max_tg": 1875,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527657748,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 4706179,
@@ -147,6 +142,17 @@
       "last_1v1": "2026-09-24"
     },
     {
+      "profile_id": 1359694,
+      "tag": "AtilA",
+      "clan": "nW",
+      "cur_1v1": 2027,
+      "max_1v1": 2123,
+      "cur_tg": 1640,
+      "max_tg": 1670,
+      "last_tg": "2026-12-08",
+      "last_1v1": "2026-12-13"
+    },
+    {
       "profile_id": 13518993,
       "tag": "RH",
       "clan": "HR",
@@ -156,22 +162,6 @@
       "max_tg": 1703,
       "last_1v1": "2026-12-09",
       "last_tg": "2026-12-09"
-    },
-    {
-      "profile_id": 1359694,
-      "tag": "AtilA",
-      "clan": "nW",
-      "cur_1v1": 2017,
-      "max_1v1": 2123,
-      "cur_tg": 1640,
-      "max_tg": 1670,
-      "last_tg": "2026-12-08",
-      "last_1v1": "2026-12-13",
-      "live": {
-        "match": 527654581,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4167535,
@@ -241,7 +231,12 @@
       "cur_tg": 1565,
       "max_tg": 1719,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527658893,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     }
   ],
   "show_top": 15
