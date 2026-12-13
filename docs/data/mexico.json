@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-13T18:26:07Z",
+  "updated_at": "2026-12-13T18:35:15Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -370,12 +370,12 @@
       "clan": "MZTK",
       "cur_1v1": 2073,
       "max_1v1": 2093,
-      "cur_tg": 1701,
+      "cur_tg": 1719,
       "max_tg": 1860,
       "last_1v1": "2026-11-25",
       "last_tg": "2026-12-13",
       "live": {
-        "match": 527589852,
+        "match": 527592212,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -522,21 +522,6 @@
       "last_tg": "2026-12-04"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1955,
-      "max_1v1": 2058,
-      "cur_tg": 1645,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527585382,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2986966,
       "tag": "JPGP",
       "clan": "VL",
@@ -568,6 +553,21 @@
       "max_tg": 1798,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-08"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1935,
+      "max_1v1": 2058,
+      "cur_tg": 1645,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-13",
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527593149,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2969449,
