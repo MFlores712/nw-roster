@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-13T04:50:10Z",
+  "updated_at": "2026-12-13T04:55:09Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -65,15 +65,10 @@
       "clan": "Ux",
       "cur_1v1": 2807,
       "max_1v1": 2810,
-      "cur_tg": 1831,
+      "cur_tg": 1844,
       "max_tg": 1885,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527448839,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 2776293,
@@ -92,15 +87,10 @@
       "clan": "Ux",
       "cur_1v1": 2658,
       "max_1v1": 2658,
-      "cur_tg": 1837,
+      "cur_tg": 1850,
       "max_tg": 1999,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527448839,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 9449579,
@@ -117,14 +107,14 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2593,
+      "cur_1v1": 2588,
       "max_1v1": 2703,
       "cur_tg": 2160,
       "max_tg": 2254,
       "last_1v1": "2026-12-13",
       "last_tg": "2026-12-13",
       "live": {
-        "match": 527446810,
+        "match": 527451360,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -402,15 +392,10 @@
       "clan": "VL",
       "cur_1v1": 2055,
       "max_1v1": 2089,
-      "cur_tg": 1788,
+      "cur_tg": 1770,
       "max_tg": 1919,
       "last_1v1": "2026-06-27",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527448839,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 1708286,
@@ -463,7 +448,12 @@
       "cur_tg": 1791,
       "max_tg": 1844,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-01"
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 527450717,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1249720,
