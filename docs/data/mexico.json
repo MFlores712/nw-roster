@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-13T19:30:14Z",
+  "updated_at": "2026-12-13T19:35:13Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -74,17 +74,12 @@
       "profile_id": 2776293,
       "tag": "Kingstone",
       "clan": "Oni",
-      "cur_1v1": 2733,
+      "cur_1v1": 2752,
       "max_1v1": 2867,
       "cur_tg": 2152,
       "max_tg": 2169,
       "last_tg": "2026-10-08",
-      "last_1v1": "2026-12-10",
-      "live": {
-        "match": 527601108,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-13"
     },
     {
       "profile_id": 13099159,
@@ -141,15 +136,10 @@
       "clan": "hK",
       "cur_1v1": 2418,
       "max_1v1": 2439,
-      "cur_tg": 1964,
+      "cur_tg": 1951,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527598867,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 2598146,
@@ -209,13 +199,7 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24",
-      "live": {
-        "match": 527598867,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "hK | RanDoM"
-      }
+      "last_1v1": "2026-10-24"
     },
     {
       "profile_id": 9031952,
@@ -315,15 +299,10 @@
       "clan": "hK",
       "cur_1v1": 2209,
       "max_1v1": 2365,
-      "cur_tg": 1960,
+      "cur_tg": 1947,
       "max_tg": 2142,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527598867,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 2850920,
@@ -589,7 +568,12 @@
       "cur_tg": 1645,
       "max_tg": 1689,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527607299,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2969449,
