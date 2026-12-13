@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-13T04:10:12Z",
+  "updated_at": "2026-12-13T04:15:11Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -65,15 +65,10 @@
       "clan": "Ux",
       "cur_1v1": 2807,
       "max_1v1": 2810,
-      "cur_tg": 1808,
+      "cur_tg": 1817,
       "max_tg": 1885,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527439031,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 2776293,
@@ -92,15 +87,10 @@
       "clan": "Ux",
       "cur_1v1": 2658,
       "max_1v1": 2658,
-      "cur_tg": 1814,
+      "cur_tg": 1823,
       "max_tg": 1999,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527439031,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 9449579,
@@ -117,17 +107,12 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2603,
+      "cur_1v1": 2598,
       "max_1v1": 2703,
       "cur_tg": 2160,
       "max_tg": 2254,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527442338,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 401359,
@@ -237,7 +222,12 @@
       "cur_tg": 1792,
       "max_tg": 2024,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527444386,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13138746,
@@ -285,7 +275,12 @@
       "cur_tg": 1890,
       "max_tg": 2099,
       "last_1v1": "2026-12-11",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527444386,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 757886,
@@ -362,7 +357,12 @@
       "cur_tg": 1824,
       "max_tg": 1907,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527444386,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13215279,
@@ -445,22 +445,6 @@
       "last_tg": "2026-11-20"
     },
     {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "nW",
-      "cur_1v1": 2011,
-      "max_1v1": 2152,
-      "cur_tg": 1791,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 527441782,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1249720,
       "tag": "Lice_Slide",
       "clan": "VN",
@@ -481,6 +465,22 @@
       "max_tg": 1865,
       "last_tg": "2026-12-08",
       "last_1v1": "2026-11-25"
+    },
+    {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "nW",
+      "cur_1v1": 1994,
+      "max_1v1": 2152,
+      "cur_tg": 1791,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-13",
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 527444684,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 6501299,
@@ -593,7 +593,12 @@
       "cur_tg": 1693,
       "max_tg": 1755,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527444386,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 4764520,
