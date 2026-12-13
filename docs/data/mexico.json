@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-13T03:50:13Z",
+  "updated_at": "2026-12-13T03:55:08Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -408,22 +408,6 @@
       "last_1v1": "2026-03-21"
     },
     {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "nW",
-      "cur_1v1": 2031,
-      "max_1v1": 2152,
-      "cur_tg": 1791,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 527438474,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2926018,
       "tag": "PerezPodrido",
       "clan": "SotC",
@@ -454,6 +438,22 @@
       "max_tg": 1705,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-11-20"
+    },
+    {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "nW",
+      "cur_1v1": 2011,
+      "max_1v1": 2152,
+      "cur_tg": 1791,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-13",
+      "last_tg": "2026-12-01",
+      "live": {
+        "match": 527441782,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1249720,
