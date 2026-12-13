@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-13T21:10:12Z",
+  "updated_at": "2026-12-13T21:20:19Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -72,17 +72,12 @@
       "profile_id": 2825261,
       "tag": "Tou",
       "clan": "VL",
-      "cur_1v1": 2161,
+      "cur_1v1": 2166,
       "max_1v1": 2190,
       "cur_tg": 1833,
       "max_tg": 1947,
-      "last_1v1": "2026-10-28",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527629520,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-13",
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1743420,
@@ -193,7 +188,12 @@
       "cur_tg": 1859,
       "max_tg": 1859,
       "last_tg": "2026-12-13",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 527631837,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2134856,
