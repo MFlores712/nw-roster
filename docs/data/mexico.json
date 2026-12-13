@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-13T21:20:19Z",
+  "updated_at": "2026-12-13T21:25:09Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -338,15 +338,10 @@
       "clan": "nW",
       "cur_1v1": 2104,
       "max_1v1": 2348,
-      "cur_tg": 1863,
+      "cur_tg": 1873,
       "max_tg": 1907,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527628243,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 9770338,
@@ -495,22 +490,6 @@
       "last_1v1": "2026-10-24"
     },
     {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1971,
-      "max_1v1": 1997,
-      "cur_tg": 1717,
-      "max_tg": 1737,
-      "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527628957,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 3285258,
       "tag": "Kiss",
       "clan": "MZTK",
@@ -535,6 +514,22 @@
         "match": 527633907,
         "game": "Team Random Map",
         "format": "3v3"
+      }
+    },
+    {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1955,
+      "max_1v1": 1997,
+      "cur_tg": 1717,
+      "max_tg": 1737,
+      "last_1v1": "2026-12-13",
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527635273,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
@@ -589,7 +584,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 527634339,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]BetoxAOE"
+      }
     },
     {
       "profile_id": 467847,
