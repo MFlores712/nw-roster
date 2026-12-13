@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-13T21:45:12Z",
+  "updated_at": "2026-12-13T22:05:09Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -51,14 +51,14 @@
       "profile_id": 9558892,
       "tag": "WilliamS",
       "clan": "LE",
-      "cur_1v1": 2376,
+      "cur_1v1": 2353,
       "max_1v1": 2522,
       "cur_tg": 1875,
       "max_tg": 1875,
       "last_1v1": "2026-12-13",
       "last_tg": "2026-12-13",
       "live": {
-        "match": 527640160,
+        "match": 527643942,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -172,13 +172,7 @@
       "cur_tg": 1438,
       "max_tg": 1581,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-19",
-      "live": {
-        "match": 527639272,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "LE | Emaxcito2"
-      }
+      "last_tg": "2026-11-19"
     },
     {
       "profile_id": 4229962,
@@ -189,7 +183,12 @@
       "cur_tg": 1454,
       "max_tg": 1719,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 527643715,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4210400,
