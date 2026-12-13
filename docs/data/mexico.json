@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-13T23:25:10Z",
+  "updated_at": "2026-12-13T23:30:23Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -331,7 +331,12 @@
       "cur_tg": 1873,
       "max_tg": 1907,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527660180,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9770338,
@@ -530,21 +535,6 @@
       "last_tg": "2026-12-08"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1933,
-      "max_1v1": 2058,
-      "cur_tg": 1654,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527654469,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2969449,
       "tag": "BetoxAOE",
       "clan": "VENÓN",
@@ -555,7 +545,7 @@
       "last_tg": "2026-10-16",
       "last_1v1": "2026-09-18",
       "live": {
-        "match": 527654036,
+        "match": 527660100,
         "game": "Unranked",
         "format": "4v4",
         "account": "[GDL]BetoxAOE"
@@ -588,6 +578,21 @@
       }
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1915,
+      "max_1v1": 2058,
+      "cur_tg": 1654,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-13",
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527660757,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 4764520,
       "tag": "BooMBastic_",
       "clan": "KH",
@@ -596,7 +601,12 @@
       "cur_tg": 1765,
       "max_tg": 1813,
       "last_tg": "2026-12-13",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 527660781,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 324005,
