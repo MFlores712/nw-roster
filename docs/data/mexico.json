@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-13T03:35:09Z",
+  "updated_at": "2026-12-13T03:40:11Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -68,7 +68,12 @@
       "cur_tg": 1808,
       "max_tg": 1885,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527439031,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2776293,
@@ -90,7 +95,12 @@
       "cur_tg": 1814,
       "max_tg": 1999,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527439031,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 9449579,
@@ -270,7 +280,12 @@
       "cur_tg": 1887,
       "max_tg": 2099,
       "last_1v1": "2026-12-11",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527439117,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 757886,
@@ -484,21 +499,6 @@
       "last_1v1": "2026-10-24"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1966,
-      "max_1v1": 2058,
-      "cur_tg": 1645,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527437435,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
@@ -543,6 +543,21 @@
       "last_1v1": "2026-10-13"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1951,
+      "max_1v1": 2058,
+      "cur_tg": 1645,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-13",
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527439253,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 358501,
       "tag": "El Claut_One",
       "clan": "VENÓN",
@@ -583,7 +598,12 @@
       "cur_tg": 1687,
       "max_tg": 1755,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527439117,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 4764520,
