@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-13T00:50:12Z",
+  "updated_at": "2026-12-13T00:55:09Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -87,15 +87,10 @@
       "clan": "Ux",
       "cur_1v1": 2658,
       "max_1v1": 2658,
-      "cur_tg": 1790,
+      "cur_tg": 1769,
       "max_tg": 1999,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527409796,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 9449579,
@@ -199,17 +194,12 @@
     {
       "profile_id": 9031952,
       "tag": "ChossMx",
-      "cur_1v1": 2335,
+      "cur_1v1": 2313,
       "max_1v1": 2353,
       "cur_tg": 1931,
       "max_tg": 1995,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 527407261,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-13",
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 9666666,
@@ -395,7 +385,12 @@
       "cur_tg": 1857,
       "max_tg": 1870,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527411218,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 400111,
