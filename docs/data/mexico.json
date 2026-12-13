@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-13T06:05:09Z",
+  "updated_at": "2026-12-13T06:10:21Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:18Z",
     "ranks": {
@@ -239,12 +239,7 @@
       "cur_tg": 1992,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527458730,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 310739,
@@ -341,13 +336,7 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527458730,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "SynfonY__"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1947348,
@@ -391,7 +380,12 @@
       "cur_tg": 1872,
       "max_tg": 1894,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527461854,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 400111,
@@ -575,7 +569,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 527460881,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]BetoxAOE"
+      }
     },
     {
       "profile_id": 467847,
