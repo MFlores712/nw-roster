@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-14T02:25:17Z",
+  "updated_at": "2026-12-14T02:30:15Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -68,7 +68,12 @@
       "cur_tg": 1834,
       "max_tg": 1885,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-14"
+      "last_tg": "2026-12-14",
+      "live": {
+        "match": 527689780,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2776293,
@@ -345,22 +350,6 @@
       "last_tg": "2026-11-22"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2075,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-14",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 527684172,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13215279,
       "tag": "GO1_mx",
       "clan": "MZTK",
@@ -386,6 +375,17 @@
         "game": "Team Random Map",
         "format": "4v4"
       }
+    },
+    {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2056,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-14",
+      "last_tg": "2026-11-24"
     },
     {
       "profile_id": 400111,
@@ -526,7 +526,12 @@
       "cur_tg": 1607,
       "max_tg": 1798,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-14"
+      "last_tg": "2026-12-14",
+      "live": {
+        "match": 527690297,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 2969449,
