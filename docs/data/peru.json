@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-14T06:15:21Z",
+  "updated_at": "2026-12-14T06:40:14Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -68,27 +68,6 @@
       "max_tg": 1971,
       "last_1v1": "2026-10-07",
       "last_tg": "2026-09-28"
-    },
-    {
-      "profile_id": 2366434,
-      "via": {
-        "id": 10037844,
-        "listed_last": "2026-07-01"
-      },
-      "tag": "Lelouch",
-      "clan": "CTM",
-      "cur_1v1": 2134,
-      "max_1v1": 2182,
-      "cur_tg": 1657,
-      "max_tg": 1736,
-      "last_1v1": "2026-12-11",
-      "last_tg": "2026-06-29",
-      "live": {
-        "match": 527716944,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | Lelouch ELO bajito"
-      }
     },
     {
       "profile_id": 5464646,
@@ -165,6 +144,27 @@
       "last_tg": "2026-12-09"
     },
     {
+      "profile_id": 2366434,
+      "via": {
+        "id": 3265324,
+        "listed_last": "2026-07-01"
+      },
+      "tag": "Lelouch",
+      "clan": "CTM",
+      "cur_1v1": 2009,
+      "max_1v1": 2222,
+      "cur_tg": 1810,
+      "max_tg": 1856,
+      "last_tg": "2026-12-07",
+      "last_1v1": "2026-12-14",
+      "live": {
+        "match": 527716944,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "CTM | Lelouch ELO bajito"
+      }
+    },
+    {
       "profile_id": 4167535,
       "tag": "Dia franptom",
       "clan": "LE",
@@ -208,9 +208,9 @@
       "last_1v1": "2026-09-19",
       "last_tg": "2026-12-12",
       "live": {
-        "match": 527715883,
-        "game": "Unranked",
-        "format": "FFA"
+        "match": 527719065,
+        "game": "Team Random Map",
+        "format": "4v4"
       }
     },
     {
