@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-14T23:05:11Z",
+  "updated_at": "2026-12-14T23:15:13Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:28Z",
     "ranks": {
@@ -470,7 +470,13 @@
       "cur_tg": 1683,
       "max_tg": 1865,
       "last_tg": "2026-12-08",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 527859426,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "VL Formolin"
+      }
     },
     {
       "profile_id": 6501299,
@@ -514,7 +520,12 @@
       "cur_tg": 1638,
       "max_tg": 1824,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-10-13"
+      "last_1v1": "2026-10-13",
+      "live": {
+        "match": 527859426,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 358501,
@@ -568,7 +579,12 @@
       "cur_tg": 1695,
       "max_tg": 1755,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527859867,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4764520,
