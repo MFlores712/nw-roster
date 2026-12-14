@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-14T00:55:11Z",
+  "updated_at": "2026-12-14T01:00:18Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -194,13 +194,7 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24",
-      "live": {
-        "match": 527671444,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "hK | RanDoM"
-      }
+      "last_1v1": "2026-10-24"
     },
     {
       "profile_id": 9666666,
@@ -328,22 +322,6 @@
       "last_tg": "2026-11-05"
     },
     {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2106,
-      "max_1v1": 2348,
-      "cur_tg": 1873,
-      "max_tg": 1907,
-      "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527671444,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 9770338,
       "tag": "SynfonY",
       "clan": "CL",
@@ -353,6 +331,17 @@
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
       "last_tg": "2026-12-12"
+    },
+    {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2101,
+      "max_1v1": 2348,
+      "cur_tg": 1873,
+      "max_tg": 1907,
+      "last_1v1": "2026-12-14",
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 1947348,
@@ -369,14 +358,14 @@
       "profile_id": 2934597,
       "tag": "Sgt.Pepper",
       "clan": "nW",
-      "cur_1v1": 2086,
+      "cur_1v1": 2078,
       "max_1v1": 2210,
       "cur_tg": 1729,
       "max_tg": 1747,
-      "last_1v1": "2026-12-13",
+      "last_1v1": "2026-12-14",
       "last_tg": "2026-11-24",
       "live": {
-        "match": 527673459,
+        "match": 527675697,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -572,6 +561,16 @@
       "last_tg": "2026-12-13"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1925,
+      "max_1v1": 2058,
+      "cur_tg": 1654,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-14",
+      "last_tg": "2026-12-13"
+    },
+    {
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
@@ -619,21 +618,6 @@
       "max_tg": 1824,
       "last_tg": "2026-12-13",
       "last_1v1": "2026-10-16"
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1908,
-      "max_1v1": 2058,
-      "cur_tg": 1654,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527672686,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 233625,
