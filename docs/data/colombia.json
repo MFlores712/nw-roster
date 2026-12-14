@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-14T23:00:17Z",
+  "updated_at": "2026-12-14T23:10:12Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:28Z",
     "ranks": {
@@ -73,17 +73,12 @@
       "profile_id": 1743420,
       "tag": "OliverAtom",
       "clan": "NuMa",
-      "cur_1v1": 2075,
+      "cur_1v1": 2091,
       "max_1v1": 2193,
       "cur_tg": 1613,
       "max_tg": 1772,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527853349,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 5368998,
@@ -181,21 +176,6 @@
       "last_1v1": "2026-12-06"
     },
     {
-      "profile_id": 2134856,
-      "tag": "Jacko",
-      "cur_1v1": 1775,
-      "max_1v1": 1867,
-      "cur_tg": 1119,
-      "max_tg": 1119,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2025-03-14",
-      "live": {
-        "match": 527857575,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 5981761,
       "tag": "Alexander the conqueror",
       "clan": "AiM",
@@ -207,6 +187,21 @@
       "last_tg": "2026-12-14",
       "live": {
         "match": 527855454,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
+      "profile_id": 2134856,
+      "tag": "Jacko",
+      "cur_1v1": 1758,
+      "max_1v1": 1867,
+      "cur_tg": 1119,
+      "max_tg": 1119,
+      "last_1v1": "2026-12-14",
+      "last_tg": "2025-03-14",
+      "live": {
+        "match": 527859238,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
