@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-14T03:20:11Z",
+  "updated_at": "2026-12-14T03:25:10Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -129,12 +129,7 @@
       "cur_tg": 1716,
       "max_tg": 1843,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 527697530,
-        "game": "Team Death Match",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 6090060,
@@ -215,13 +210,7 @@
       "cur_tg": 1412,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527694495,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | VaccumDestroyer"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 3034651,
@@ -238,15 +227,10 @@
       "tag": "_The_Oldergold",
       "cur_1v1": 1856,
       "max_1v1": 1995,
-      "cur_tg": 1562,
+      "cur_tg": 1551,
       "max_tg": 1719,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527694307,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-14"
     }
   ],
   "show_top": 15
