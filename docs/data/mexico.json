@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-14T02:20:13Z",
+  "updated_at": "2026-12-14T02:25:17Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -65,15 +65,10 @@
       "clan": "Ux",
       "cur_1v1": 2807,
       "max_1v1": 2810,
-      "cur_tg": 1825,
+      "cur_tg": 1834,
       "max_tg": 1885,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527687579,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 2776293,
@@ -528,15 +523,10 @@
       "clan": "VENÓN",
       "cur_1v1": 1938,
       "max_1v1": 2013,
-      "cur_tg": 1588,
+      "cur_tg": 1607,
       "max_tg": 1798,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527685229,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 2969449,
@@ -547,7 +537,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 527687916,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]BetoxAOE"
+      }
     },
     {
       "profile_id": 467847,
@@ -568,7 +564,12 @@
       "cur_tg": 1717,
       "max_tg": 1737,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527687589,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4764520,

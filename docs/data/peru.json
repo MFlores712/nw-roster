@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-14T02:15:13Z",
+  "updated_at": "2026-12-14T02:25:17Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -40,17 +40,12 @@
     {
       "profile_id": 3216208,
       "tag": "Dimo",
-      "cur_1v1": 2482,
+      "cur_1v1": 2486,
       "max_1v1": 2623,
       "cur_tg": 1911,
       "max_tg": 1946,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527686843,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 9558892,
@@ -210,7 +205,13 @@
       "cur_tg": 1412,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527689753,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "CTM | VaccumDestroyer"
+      }
     },
     {
       "profile_id": 3034651,
