@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-14T02:05:09Z",
+  "updated_at": "2026-12-14T02:10:12Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -101,29 +101,18 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527677828,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL] Chuchito"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2600,
+      "cur_1v1": 2584,
       "max_1v1": 2703,
       "cur_tg": 2168,
       "max_tg": 2254,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527681204,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 401359,
@@ -580,12 +569,7 @@
       "cur_tg": 1717,
       "max_tg": 1737,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527684563,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 4764520,
@@ -596,7 +580,13 @@
       "cur_tg": 1755,
       "max_tg": 1813,
       "last_tg": "2026-12-13",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 527686469,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "hK | Charles Martel"
+      }
     },
     {
       "profile_id": 3254820,
