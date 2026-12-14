@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-14T00:05:12Z",
+  "updated_at": "2026-12-14T00:10:12Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -112,12 +112,7 @@
       "cur_tg": 2160,
       "max_tg": 2254,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527655824,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 401359,
@@ -237,7 +232,12 @@
       "cur_tg": 1624,
       "max_tg": 1654,
       "last_tg": "2026-12-13",
-      "last_1v1": "2026-12-14"
+      "last_1v1": "2026-12-14",
+      "live": {
+        "match": 527667560,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13138746,
@@ -245,15 +245,10 @@
       "clan": "hK",
       "cur_1v1": 2263,
       "max_1v1": 2273,
-      "cur_tg": 1976,
+      "cur_tg": 1980,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527663842,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 310739,
