@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-14T23:25:11Z",
+  "updated_at": "2026-12-14T23:30:14Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:28Z",
     "ranks": {
@@ -109,15 +109,10 @@
       "clan": "Ux",
       "cur_1v1": 2581,
       "max_1v1": 2703,
-      "cur_tg": 2169,
+      "cur_tg": 2172,
       "max_tg": 2254,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527861525,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 401359,
@@ -183,7 +178,12 @@
       "cur_tg": 1810,
       "max_tg": 1974,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-14"
+      "last_tg": "2026-12-14",
+      "live": {
+        "match": 527861911,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 312774,
@@ -391,7 +391,12 @@
       "cur_tg": 1771,
       "max_tg": 1919,
       "last_1v1": "2026-06-27",
-      "last_tg": "2026-12-14"
+      "last_tg": "2026-12-14",
+      "live": {
+        "match": 527861994,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1708286,
@@ -455,13 +460,7 @@
       "cur_tg": 1683,
       "max_tg": 1865,
       "last_tg": "2026-12-08",
-      "last_1v1": "2026-11-25",
-      "live": {
-        "match": 527859426,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "VL Formolin"
-      }
+      "last_1v1": "2026-11-25"
     },
     {
       "profile_id": 6501299,
@@ -502,15 +501,20 @@
       "clan": "VL",
       "cur_1v1": 1952,
       "max_1v1": 1972,
-      "cur_tg": 1638,
+      "cur_tg": 1654,
       "max_tg": 1824,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 527859426,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-10-13"
+    },
+    {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1940,
+      "max_1v1": 2078,
+      "cur_tg": 1695,
+      "max_tg": 1755,
+      "last_1v1": "2026-12-14",
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 358501,
@@ -555,21 +559,6 @@
       "max_tg": 1821,
       "last_tg": "2026-10-16",
       "last_1v1": "2026-09-18"
-    },
-    {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1929,
-      "max_1v1": 2078,
-      "cur_tg": 1695,
-      "max_tg": 1755,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527859867,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4764520,
