@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-14T00:20:10Z",
+  "updated_at": "2026-12-14T00:25:19Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -40,17 +40,12 @@
     {
       "profile_id": 3216208,
       "tag": "Dimo",
-      "cur_1v1": 2462,
+      "cur_1v1": 2482,
       "max_1v1": 2623,
       "cur_tg": 1858,
       "max_tg": 1946,
-      "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527664899,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-14",
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 9558892,
@@ -122,21 +117,6 @@
       "last_tg": "2026-12-05"
     },
     {
-      "profile_id": 633255,
-      "tag": "Tempo",
-      "cur_1v1": 2032,
-      "max_1v1": 2177,
-      "cur_tg": 1716,
-      "max_tg": 1843,
-      "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 527667560,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 6090060,
       "tag": "noru",
       "cur_1v1": 2031,
@@ -145,6 +125,21 @@
       "max_tg": 1840,
       "last_tg": "2026-12-13",
       "last_1v1": "2026-09-24"
+    },
+    {
+      "profile_id": 633255,
+      "tag": "Tempo",
+      "cur_1v1": 2025,
+      "max_1v1": 2177,
+      "cur_tg": 1716,
+      "max_tg": 1843,
+      "last_1v1": "2026-12-14",
+      "last_tg": "2026-12-06",
+      "live": {
+        "match": 527670307,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13518993,
