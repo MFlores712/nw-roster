@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-14T00:30:14Z",
+  "updated_at": "2026-12-14T00:35:09Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -107,17 +107,12 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2599,
+      "cur_1v1": 2600,
       "max_1v1": 2703,
       "cur_tg": 2160,
       "max_tg": 2254,
-      "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527667846,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-14",
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 401359,
@@ -194,7 +189,13 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24"
+      "last_1v1": "2026-10-24",
+      "live": {
+        "match": 527671444,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "hK | RanDoM"
+      }
     },
     {
       "profile_id": 9666666,
@@ -311,22 +312,6 @@
       "last_tg": "2026-11-29"
     },
     {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2118,
-      "max_1v1": 2348,
-      "cur_tg": 1873,
-      "max_tg": 1907,
-      "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527665344,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 917863,
       "tag": "Romell13",
       "clan": "hK",
@@ -336,6 +321,22 @@
       "max_tg": 1838,
       "last_1v1": "2026-12-11",
       "last_tg": "2026-11-05"
+    },
+    {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2106,
+      "max_1v1": 2348,
+      "cur_tg": 1873,
+      "max_tg": 1907,
+      "last_1v1": "2026-12-14",
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527671444,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9770338,
