@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-14T23:35:15Z",
+  "updated_at": "2026-12-14T23:40:12Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:28Z",
     "ranks": {
@@ -101,7 +101,13 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527863791,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "[GDL] Chuchito"
+      }
     },
     {
       "profile_id": 2920057,
@@ -109,7 +115,7 @@
       "clan": "Ux",
       "cur_1v1": 2581,
       "max_1v1": 2703,
-      "cur_tg": 2172,
+      "cur_tg": 2173,
       "max_tg": 2254,
       "last_1v1": "2026-12-14",
       "last_tg": "2026-12-14"
