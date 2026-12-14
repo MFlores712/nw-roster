@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-14T04:15:11Z",
+  "updated_at": "2026-12-14T04:20:11Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -200,7 +200,13 @@
       "cur_tg": 1412,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527705652,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "CTM | VaccumDestroyer"
+      }
     },
     {
       "profile_id": 3034651,
@@ -222,15 +228,10 @@
       "tag": "_The_Oldergold",
       "cur_1v1": 1856,
       "max_1v1": 1995,
-      "cur_tg": 1573,
+      "cur_tg": 1588,
       "max_tg": 1719,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527703719,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-14"
     }
   ],
   "show_top": 15
