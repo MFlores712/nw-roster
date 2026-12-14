@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-14T22:35:10Z",
+  "updated_at": "2026-12-14T22:45:13Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:28Z",
     "ranks": {
@@ -171,22 +171,6 @@
       "last_tg": "2026-12-13"
     },
     {
-      "profile_id": 5981761,
-      "tag": "Alexander the conqueror",
-      "clan": "AiM",
-      "cur_1v1": 1789,
-      "max_1v1": 1903,
-      "cur_tg": 1456,
-      "max_tg": 1630,
-      "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527851228,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 10733016,
       "tag": "The .Gocho",
       "cur_1v1": 1785,
@@ -205,6 +189,22 @@
       "max_tg": 1119,
       "last_1v1": "2026-12-12",
       "last_tg": "2025-03-14"
+    },
+    {
+      "profile_id": 5981761,
+      "tag": "Alexander the conqueror",
+      "clan": "AiM",
+      "cur_1v1": 1771,
+      "max_1v1": 1903,
+      "cur_tg": 1456,
+      "max_tg": 1630,
+      "last_1v1": "2026-12-14",
+      "last_tg": "2026-12-14",
+      "live": {
+        "match": 527855454,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12930522,
