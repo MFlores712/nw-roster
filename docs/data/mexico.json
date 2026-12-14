@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-14T02:50:13Z",
+  "updated_at": "2026-12-14T02:55:11Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:16Z",
     "ranks": {
@@ -518,15 +518,10 @@
       "clan": "VENÓN",
       "cur_1v1": 1938,
       "max_1v1": 2013,
-      "cur_tg": 1607,
+      "cur_tg": 1620,
       "max_tg": 1798,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527690297,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 2969449,
@@ -575,7 +570,13 @@
       "cur_tg": 1755,
       "max_tg": 1813,
       "last_tg": "2026-12-13",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 527694159,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "hK | Charles Martel"
+      }
     },
     {
       "profile_id": 3254820,
