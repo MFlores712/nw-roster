@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-15T23:35:09Z",
+  "updated_at": "2026-12-15T23:40:11Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -112,7 +112,12 @@
       "cur_tg": 2152,
       "max_tg": 2254,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-15"
+      "last_tg": "2026-12-15",
+      "live": {
+        "match": 528064355,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 401359,
@@ -465,20 +470,9 @@
       "cur_tg": 1654,
       "max_tg": 1689,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-13"
-    },
-    {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "nW",
-      "cur_1v1": 1966,
-      "max_1v1": 2152,
-      "cur_tg": 1791,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-01",
+      "last_tg": "2026-12-13",
       "live": {
-        "match": 528060225,
+        "match": 528064272,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -504,6 +498,17 @@
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
       "last_tg": "2026-12-13"
+    },
+    {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "nW",
+      "cur_1v1": 1953,
+      "max_1v1": 2152,
+      "cur_tg": 1791,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-15",
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 2986966,
