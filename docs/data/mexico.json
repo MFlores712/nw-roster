@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-15T15:15:17Z",
+  "updated_at": "2026-12-15T15:35:10Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -79,12 +79,7 @@
       "cur_tg": 2152,
       "max_tg": 2169,
       "last_tg": "2026-10-08",
-      "last_1v1": "2026-12-15",
-      "live": {
-        "match": 527973091,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-15"
     },
     {
       "profile_id": 13099159,
@@ -139,7 +134,13 @@
       "cur_tg": 1964,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527977025,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "The_Fury"
+      }
     },
     {
       "profile_id": 2598146,
@@ -287,17 +288,12 @@
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
-      "cur_1v1": 2191,
+      "cur_1v1": 2179,
       "max_1v1": 2365,
       "cur_tg": 1960,
       "max_tg": 2142,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527974199,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 2850920,
