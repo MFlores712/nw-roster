@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-15T23:15:10Z",
+  "updated_at": "2026-12-15T23:20:11Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -63,17 +63,12 @@
       "profile_id": 5984120,
       "tag": "Combitooo",
       "clan": "Ux",
-      "cur_1v1": 2827,
-      "max_1v1": 2827,
+      "cur_1v1": 2828,
+      "max_1v1": 2828,
       "cur_tg": 1834,
       "max_tg": 1885,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-15",
-      "live": {
-        "match": 528059442,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-15"
     },
     {
       "profile_id": 2776293,
@@ -230,6 +225,16 @@
       "last_tg": "2026-11-26"
     },
     {
+      "profile_id": 5803221,
+      "tag": "Mahmoud Ahmadinejad",
+      "cur_1v1": 2296,
+      "max_1v1": 2296,
+      "cur_tg": 1637,
+      "max_tg": 1654,
+      "last_tg": "2026-12-15",
+      "last_1v1": "2026-12-15"
+    },
+    {
       "profile_id": 914665,
       "tag": "Caguamas",
       "clan": "nW",
@@ -239,21 +244,6 @@
       "max_tg": 2024,
       "last_1v1": "2026-12-06",
       "last_tg": "2026-12-15"
-    },
-    {
-      "profile_id": 5803221,
-      "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2272,
-      "max_1v1": 2281,
-      "cur_tg": 1637,
-      "max_tg": 1654,
-      "last_tg": "2026-12-15",
-      "last_1v1": "2026-12-14",
-      "live": {
-        "match": 528059758,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13138746,
@@ -333,22 +323,6 @@
       "last_tg": "2026-11-05"
     },
     {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2105,
-      "max_1v1": 2348,
-      "cur_tg": 1873,
-      "max_tg": 1907,
-      "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 528055090,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 9770338,
       "tag": "SynfonY",
       "clan": "CL",
@@ -375,6 +349,22 @@
       "max_tg": 2034,
       "last_1v1": "2026-07-08",
       "last_tg": "2026-11-22"
+    },
+    {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2087,
+      "max_1v1": 2348,
+      "cur_tg": 1873,
+      "max_tg": 1907,
+      "last_1v1": "2026-12-15",
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 528061684,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13215279,
