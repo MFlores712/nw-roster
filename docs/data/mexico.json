@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-15T03:50:11Z",
+  "updated_at": "2026-12-15T03:55:09Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:28Z",
     "ranks": {
@@ -133,7 +133,12 @@
       "cur_tg": 2087,
       "max_tg": 2190,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-15"
+      "last_tg": "2026-12-15",
+      "live": {
+        "match": 527902047,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4221810,
@@ -239,15 +244,10 @@
       "tag": "Mahmoud Ahmadinejad",
       "cur_1v1": 2272,
       "max_1v1": 2281,
-      "cur_tg": 1624,
+      "cur_tg": 1610,
       "max_tg": 1654,
-      "last_tg": "2026-12-13",
-      "last_1v1": "2026-12-14",
-      "live": {
-        "match": 527897835,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-15",
+      "last_1v1": "2026-12-14"
     },
     {
       "profile_id": 13138746,
@@ -382,22 +382,6 @@
       "last_tg": "2026-12-14"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2056,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-14",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 527896378,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 400111,
       "tag": "Mibel",
       "clan": "VL",
@@ -417,6 +401,17 @@
       "max_tg": 1818,
       "last_tg": "2026-12-12",
       "last_1v1": "2026-03-21"
+    },
+    {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2037,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-15",
+      "last_tg": "2026-11-24"
     },
     {
       "profile_id": 2926018,
