@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-15T15:30:12Z",
+  "updated_at": "2026-12-15T15:45:12Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -111,15 +111,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1756,
+      "cur_tg": 1773,
       "max_tg": 1840,
       "last_tg": "2026-12-15",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 527975149,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 4229962,
