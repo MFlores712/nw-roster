@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-15T02:55:08Z",
+  "updated_at": "2026-12-15T03:00:17Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:28Z",
     "ranks": {
@@ -60,6 +60,17 @@
   },
   "players": [
     {
+      "profile_id": 5984120,
+      "tag": "Combitooo",
+      "clan": "Ux",
+      "cur_1v1": 2809,
+      "max_1v1": 2810,
+      "cur_tg": 1853,
+      "max_tg": 1885,
+      "last_1v1": "2026-12-15",
+      "last_tg": "2026-12-14"
+    },
+    {
       "profile_id": 2776293,
       "tag": "Kingstone",
       "clan": "Oni",
@@ -69,22 +80,6 @@
       "max_tg": 2169,
       "last_tg": "2026-10-08",
       "last_1v1": "2026-12-15"
-    },
-    {
-      "profile_id": 5984120,
-      "tag": "Combitooo",
-      "clan": "Ux",
-      "cur_1v1": 2807,
-      "max_1v1": 2810,
-      "cur_tg": 1853,
-      "max_tg": 1885,
-      "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527890598,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13099159,
@@ -128,7 +123,12 @@
       "cur_tg": 2076,
       "max_tg": 2190,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-14"
+      "last_tg": "2026-12-14",
+      "live": {
+        "match": 527894275,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4221810,
@@ -245,12 +245,12 @@
       "clan": "hK",
       "cur_1v1": 2263,
       "max_1v1": 2273,
-      "cur_tg": 1935,
+      "cur_tg": 1916,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
       "last_tg": "2026-12-15",
       "live": {
-        "match": 527890375,
+        "match": 527894318,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -492,7 +492,12 @@
       "cur_tg": 1665,
       "max_tg": 1858,
       "last_1v1": "2026-11-02",
-      "last_tg": "2026-12-15"
+      "last_tg": "2026-12-15",
+      "live": {
+        "match": 527894280,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13192381,
