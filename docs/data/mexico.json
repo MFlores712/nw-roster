@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-15T00:00:17Z",
+  "updated_at": "2026-12-15T00:05:10Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:28Z",
     "ranks": {
@@ -101,7 +101,13 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527867196,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "[GDL] Chuchito"
+      }
     },
     {
       "profile_id": 2920057,
@@ -479,7 +485,7 @@
       "last_tg": "2026-12-08",
       "last_1v1": "2026-11-25",
       "live": {
-        "match": 527863070,
+        "match": 527867353,
         "game": "Team Random Map",
         "format": "4v4",
         "account": "VL Formolin"
@@ -524,12 +530,12 @@
       "clan": "VL",
       "cur_1v1": 1952,
       "max_1v1": 1972,
-      "cur_tg": 1654,
+      "cur_tg": 1637,
       "max_tg": 1824,
-      "last_tg": "2026-12-14",
+      "last_tg": "2026-12-15",
       "last_1v1": "2026-10-13",
       "live": {
-        "match": 527863070,
+        "match": 527867353,
         "game": "Team Random Map",
         "format": "4v4"
       }

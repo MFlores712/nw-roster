@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-14T23:50:12Z",
+  "updated_at": "2026-12-15T00:05:10Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:28Z",
     "ranks": {
@@ -45,13 +45,7 @@
       "cur_tg": 1777,
       "max_tg": 1836,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527864703,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "VoyMeta"
-      }
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 13267917,
@@ -89,7 +83,12 @@
       "cur_tg": 1613,
       "max_tg": 1772,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527866959,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 5368998,
