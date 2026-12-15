@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-15T22:55:10Z",
+  "updated_at": "2026-12-15T23:00:15Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -63,17 +63,12 @@
       "profile_id": 5984120,
       "tag": "Combitooo",
       "clan": "Ux",
-      "cur_1v1": 2825,
-      "max_1v1": 2825,
+      "cur_1v1": 2827,
+      "max_1v1": 2827,
       "cur_tg": 1834,
       "max_tg": 1885,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-15",
-      "live": {
-        "match": 528055428,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-15"
     },
     {
       "profile_id": 2776293,
@@ -114,15 +109,10 @@
       "clan": "Ux",
       "cur_1v1": 2581,
       "max_1v1": 2703,
-      "cur_tg": 2161,
+      "cur_tg": 2150,
       "max_tg": 2254,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-15",
-      "live": {
-        "match": 528052962,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-15"
     },
     {
       "profile_id": 401359,
@@ -346,7 +336,13 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 528058372,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "SynfonY17"
+      }
     },
     {
       "profile_id": 1947348,
