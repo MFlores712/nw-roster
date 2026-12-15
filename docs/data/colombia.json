@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-15T19:50:10Z",
+  "updated_at": "2026-12-15T20:00:15Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -40,17 +40,12 @@
       "profile_id": 6838238,
       "tag": "AngelR",
       "clan": "NuMa",
-      "cur_1v1": 2342,
+      "cur_1v1": 2348,
       "max_1v1": 2380,
       "cur_tg": 1777,
       "max_tg": 1836,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-15",
-      "live": {
-        "match": 528020852,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-15"
     },
     {
       "profile_id": 13267917,
@@ -86,21 +81,6 @@
       "last_tg": "2026-12-15"
     },
     {
-      "profile_id": 5368998,
-      "tag": "El ñiño",
-      "cur_1v1": 2011,
-      "max_1v1": 2011,
-      "cur_tg": 1733,
-      "max_tg": 1975,
-      "last_tg": "2026-12-15",
-      "last_1v1": "2026-11-27",
-      "live": {
-        "match": 528022359,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2955846,
       "tag": "KauTrEnS",
       "clan": "FMG",
@@ -120,6 +100,16 @@
       "max_tg": 1710,
       "last_1v1": "2026-12-13",
       "last_tg": "2026-12-13"
+    },
+    {
+      "profile_id": 5368998,
+      "tag": "El ñiño",
+      "cur_1v1": 1999,
+      "max_1v1": 2011,
+      "cur_tg": 1733,
+      "max_tg": 1975,
+      "last_tg": "2026-12-15",
+      "last_1v1": "2026-12-15"
     },
     {
       "profile_id": 6431793,
