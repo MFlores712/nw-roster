@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-15T04:20:12Z",
+  "updated_at": "2026-12-15T04:25:14Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:28Z",
     "ranks": {
@@ -51,17 +51,12 @@
       "profile_id": 13267917,
       "tag": "Manuel",
       "clan": "nW",
-      "cur_1v1": 2307,
+      "cur_1v1": 2293,
       "max_1v1": 2495,
       "cur_tg": 1874,
       "max_tg": 1945,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527901529,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 2825261,
@@ -130,7 +125,13 @@
       "cur_tg": 1850,
       "max_tg": 1893,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 527905903,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "NuMa | Paradox"
+      }
     },
     {
       "profile_id": 2479622,
