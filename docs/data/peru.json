@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-15T04:15:12Z",
+  "updated_at": "2026-12-15T04:20:12Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:28Z",
     "ranks": {
@@ -106,15 +106,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1747,
+      "cur_tg": 1742,
       "max_tg": 1840,
       "last_tg": "2026-12-15",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 527902047,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 4229962,
@@ -136,13 +131,7 @@
       "cur_tg": 1655,
       "max_tg": 1703,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 527897040,
-        "game": "Unranked",
-        "format": "3v5",
-        "account": "HR PUGRRITO"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 2366434,
