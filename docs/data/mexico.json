@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-15T02:00:23Z",
+  "updated_at": "2026-12-15T02:05:11Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:28Z",
     "ranks": {
@@ -60,6 +60,17 @@
   },
   "players": [
     {
+      "profile_id": 2776293,
+      "tag": "Kingstone",
+      "clan": "Oni",
+      "cur_1v1": 2807,
+      "max_1v1": 2867,
+      "cur_tg": 2152,
+      "max_tg": 2169,
+      "last_tg": "2026-10-08",
+      "last_1v1": "2026-12-15"
+    },
+    {
       "profile_id": 5984120,
       "tag": "Combitooo",
       "clan": "Ux",
@@ -69,22 +80,6 @@
       "max_tg": 1885,
       "last_1v1": "2026-12-13",
       "last_tg": "2026-12-14"
-    },
-    {
-      "profile_id": 2776293,
-      "tag": "Kingstone",
-      "clan": "Oni",
-      "cur_1v1": 2782,
-      "max_1v1": 2867,
-      "cur_tg": 2152,
-      "max_tg": 2169,
-      "last_tg": "2026-10-08",
-      "last_1v1": "2026-12-15",
-      "live": {
-        "match": 527879834,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13099159,
@@ -476,17 +471,12 @@
     {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
-      "cur_1v1": 1961,
+      "cur_1v1": 1973,
       "max_1v1": 2078,
       "cur_tg": 1695,
       "max_tg": 1755,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527880922,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 3285258,
