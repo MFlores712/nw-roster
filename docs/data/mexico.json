@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-15T23:05:10Z",
+  "updated_at": "2026-12-15T23:10:18Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -117,7 +117,12 @@
       "cur_tg": 2150,
       "max_tg": 2254,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-15"
+      "last_tg": "2026-12-15",
+      "live": {
+        "match": 528059670,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 401359,
@@ -237,7 +242,12 @@
       "cur_tg": 1637,
       "max_tg": 1654,
       "last_tg": "2026-12-15",
-      "last_1v1": "2026-12-14"
+      "last_1v1": "2026-12-14",
+      "live": {
+        "match": 528059758,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13138746,
@@ -472,17 +482,12 @@
       "profile_id": 2876835,
       "tag": "Abejorro",
       "clan": "nW",
-      "cur_1v1": 1988,
+      "cur_1v1": 1966,
       "max_1v1": 2152,
       "cur_tg": 1791,
       "max_tg": 1844,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 528057399,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-01"
     },
     {
       "profile_id": 3254820,
@@ -533,6 +538,16 @@
       "last_1v1": "2026-10-13"
     },
     {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1948,
+      "max_1v1": 2078,
+      "cur_tg": 1695,
+      "max_tg": 1755,
+      "last_1v1": "2026-12-15",
+      "last_tg": "2026-12-13"
+    },
+    {
       "profile_id": 358501,
       "tag": "El Claut_One",
       "clan": "VENÓN",
@@ -564,21 +579,6 @@
       "max_tg": 1821,
       "last_tg": "2026-10-16",
       "last_1v1": "2026-09-18"
-    },
-    {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1928,
-      "max_1v1": 2078,
-      "cur_tg": 1695,
-      "max_tg": 1755,
-      "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 528057746,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4764520,
