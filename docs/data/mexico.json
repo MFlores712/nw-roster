@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-16T22:45:11Z",
+  "updated_at": "2026-12-16T22:50:09Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -60,6 +60,17 @@
   },
   "players": [
     {
+      "profile_id": 2776293,
+      "tag": "Kingstone",
+      "clan": "Oni",
+      "cur_1v1": 2827,
+      "max_1v1": 2867,
+      "cur_tg": 2152,
+      "max_tg": 2169,
+      "last_tg": "2026-10-08",
+      "last_1v1": "2026-12-16"
+    },
+    {
       "profile_id": 5984120,
       "tag": "Combitooo",
       "clan": "Ux",
@@ -71,22 +82,6 @@
       "last_tg": "2026-12-16",
       "live": {
         "match": 528254352,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
-      "profile_id": 2776293,
-      "tag": "Kingstone",
-      "clan": "Oni",
-      "cur_1v1": 2807,
-      "max_1v1": 2867,
-      "cur_tg": 2152,
-      "max_tg": 2169,
-      "last_tg": "2026-10-08",
-      "last_1v1": "2026-12-15",
-      "live": {
-        "match": 528252769,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -347,13 +342,7 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 528253186,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1947348,
