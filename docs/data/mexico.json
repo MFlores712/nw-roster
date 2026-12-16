@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-16T20:20:10Z",
+  "updated_at": "2026-12-16T20:40:15Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -337,7 +337,13 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 528232948,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "SynfonY17"
+      }
     },
     {
       "profile_id": 1947348,
@@ -602,14 +608,14 @@
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
-      "cur_1v1": 1870,
+      "cur_1v1": 1856,
       "max_1v1": 1997,
       "cur_tg": 1717,
       "max_tg": 1737,
       "last_1v1": "2026-12-16",
       "last_tg": "2026-12-12",
       "live": {
-        "match": 528228999,
+        "match": 528232947,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
