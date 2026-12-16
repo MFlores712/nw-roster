@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-16T00:55:09Z",
+  "updated_at": "2026-12-16T01:00:14Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -282,17 +282,12 @@
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
-      "cur_1v1": 2204,
+      "cur_1v1": 2213,
       "max_1v1": 2365,
       "cur_tg": 1946,
       "max_tg": 2142,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-15",
-      "live": {
-        "match": 528072117,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-15"
     },
     {
       "profile_id": 2850920,
@@ -383,22 +378,6 @@
       "last_tg": "2026-12-15"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2049,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-16",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 528072117,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1708286,
       "tag": "IamAlextremo",
       "cur_1v1": 2044,
@@ -407,6 +386,22 @@
       "max_tg": 1818,
       "last_tg": "2026-12-12",
       "last_1v1": "2026-03-21"
+    },
+    {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2040,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-16",
+      "last_tg": "2026-11-24",
+      "live": {
+        "match": 528076151,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2926018,
@@ -442,7 +437,12 @@
       "cur_tg": 1654,
       "max_tg": 1689,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 528076250,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 278380,
