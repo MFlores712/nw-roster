@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-16T05:05:09Z",
+  "updated_at": "2026-12-16T05:10:11Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -111,7 +111,13 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 528111841,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "[GDL] Chuchito"
+      }
     },
     {
       "profile_id": 2920057,
@@ -141,15 +147,10 @@
       "clan": "hK",
       "cur_1v1": 2418,
       "max_1v1": 2439,
-      "cur_tg": 1943,
+      "cur_tg": 1925,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528108417,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 2598146,
@@ -299,15 +300,10 @@
       "clan": "hK",
       "cur_1v1": 2213,
       "max_1v1": 2365,
-      "cur_tg": 1939,
+      "cur_tg": 1921,
       "max_tg": 2142,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528108417,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 2850920,
@@ -381,15 +377,10 @@
       "clan": "SotC",
       "cur_1v1": 2060,
       "max_1v1": 2098,
-      "cur_tg": 1863,
+      "cur_tg": 1847,
       "max_tg": 1894,
       "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-15",
-      "live": {
-        "match": 528108417,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 400111,
@@ -504,15 +495,10 @@
       "clan": "MZTK",
       "cur_1v1": 1961,
       "max_1v1": 1993,
-      "cur_tg": 1698,
+      "cur_tg": 1709,
       "max_tg": 1858,
       "last_1v1": "2026-11-02",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528108001,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 13192381,
