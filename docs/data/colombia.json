@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-16T02:55:09Z",
+  "updated_at": "2026-12-16T03:00:13Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -45,13 +45,7 @@
       "cur_tg": 1777,
       "max_tg": 1836,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-15",
-      "live": {
-        "match": 528092654,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "VoyMeta"
-      }
+      "last_tg": "2026-12-15"
     },
     {
       "profile_id": 13267917,
@@ -81,15 +75,10 @@
       "clan": "NuMa",
       "cur_1v1": 2130,
       "max_1v1": 2193,
-      "cur_tg": 1667,
+      "cur_tg": 1680,
       "max_tg": 1772,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528092654,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 2955846,
@@ -121,13 +110,7 @@
       "cur_tg": 1850,
       "max_tg": 1893,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-11-25",
-      "live": {
-        "match": 528092654,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "NuMa | Paradox"
-      }
+      "last_1v1": "2026-11-25"
     },
     {
       "profile_id": 5368998,
@@ -169,7 +152,12 @@
       "cur_tg": 1692,
       "max_tg": 1764,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 528094604,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 12722189,
