@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-16T02:05:09Z",
+  "updated_at": "2026-12-16T02:10:09Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -65,15 +65,10 @@
       "clan": "Ux",
       "cur_1v1": 2835,
       "max_1v1": 2835,
-      "cur_tg": 1845,
+      "cur_tg": 1855,
       "max_tg": 1885,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528083297,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 2776293,
@@ -323,6 +318,17 @@
       "last_tg": "2026-11-05"
     },
     {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2110,
+      "max_1v1": 2348,
+      "cur_tg": 1873,
+      "max_tg": 1907,
+      "last_1v1": "2026-12-16",
+      "last_tg": "2026-12-13"
+    },
+    {
       "profile_id": 9770338,
       "tag": "SynfonY",
       "clan": "CL",
@@ -332,22 +338,6 @@
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
       "last_tg": "2026-12-12"
-    },
-    {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2097,
-      "max_1v1": 2348,
-      "cur_tg": 1873,
-      "max_tg": 1907,
-      "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 528084357,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1947348,
@@ -464,7 +454,12 @@
       "cur_tg": 1678,
       "max_tg": 1865,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 528086472,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 6501299,
@@ -502,7 +497,12 @@
       "cur_tg": 1776,
       "max_tg": 1820,
       "last_tg": "2026-12-15",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 528086707,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3285258,
@@ -510,15 +510,10 @@
       "clan": "MZTK",
       "cur_1v1": 1961,
       "max_1v1": 1993,
-      "cur_tg": 1680,
+      "cur_tg": 1696,
       "max_tg": 1858,
       "last_1v1": "2026-11-02",
-      "last_tg": "2026-12-15",
-      "live": {
-        "match": 528081913,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 13192381,
@@ -551,7 +546,12 @@
       "cur_tg": 1646,
       "max_tg": 1824,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-10-13"
+      "last_1v1": "2026-10-13",
+      "live": {
+        "match": 528086472,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 467847,
