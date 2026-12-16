@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-16T15:40:11Z",
+  "updated_at": "2026-12-16T15:45:14Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -277,7 +277,7 @@
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
-      "cur_1v1": 2213,
+      "cur_1v1": 2196,
       "max_1v1": 2365,
       "cur_tg": 1921,
       "max_tg": 2142,
@@ -597,12 +597,17 @@
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
-      "cur_1v1": 1897,
+      "cur_1v1": 1903,
       "max_1v1": 1997,
       "cur_tg": 1717,
       "max_tg": 1737,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 528178945,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 233625,
