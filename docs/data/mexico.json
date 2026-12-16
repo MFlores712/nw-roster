@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-16T04:25:09Z",
+  "updated_at": "2026-12-16T04:30:14Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -68,7 +68,12 @@
       "cur_tg": 1823,
       "max_tg": 1885,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-16"
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 528107102,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2776293,
@@ -90,7 +95,12 @@
       "cur_tg": 1805,
       "max_tg": 1999,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-16"
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 528107102,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 9449579,
@@ -131,15 +141,10 @@
       "clan": "hK",
       "cur_1v1": 2418,
       "max_1v1": 2439,
-      "cur_tg": 1936,
+      "cur_tg": 1943,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528103767,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 2598146,
@@ -289,15 +294,10 @@
       "clan": "hK",
       "cur_1v1": 2213,
       "max_1v1": 2365,
-      "cur_tg": 1932,
+      "cur_tg": 1939,
       "max_tg": 2142,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528103767,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 2850920,
@@ -570,15 +570,10 @@
       "clan": "KH",
       "cur_1v1": 1909,
       "max_1v1": 2060,
-      "cur_tg": 1727,
+      "cur_tg": 1736,
       "max_tg": 1813,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 528102467,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 324005,
