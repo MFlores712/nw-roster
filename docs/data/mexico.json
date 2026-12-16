@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-16T00:50:09Z",
+  "updated_at": "2026-12-16T00:55:09Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -63,17 +63,12 @@
       "profile_id": 5984120,
       "tag": "Combitooo",
       "clan": "Ux",
-      "cur_1v1": 2833,
-      "max_1v1": 2833,
+      "cur_1v1": 2835,
+      "max_1v1": 2835,
       "cur_tg": 1834,
       "max_tg": 1885,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-15",
-      "live": {
-        "match": 528074033,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-15"
     },
     {
       "profile_id": 2776293,
@@ -344,6 +339,17 @@
       "last_tg": "2026-11-22"
     },
     {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2076,
+      "max_1v1": 2348,
+      "cur_tg": 1873,
+      "max_tg": 1907,
+      "last_1v1": "2026-12-16",
+      "last_tg": "2026-12-13"
+    },
+    {
       "profile_id": 13215279,
       "tag": "GO1_mx",
       "clan": "MZTK",
@@ -353,22 +359,6 @@
       "max_tg": 1860,
       "last_1v1": "2026-11-25",
       "last_tg": "2026-12-15"
-    },
-    {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2067,
-      "max_1v1": 2348,
-      "cur_tg": 1873,
-      "max_tg": 1907,
-      "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 528066797,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1261126,
@@ -437,7 +427,12 @@
       "cur_tg": 1705,
       "max_tg": 1705,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-20"
+      "last_tg": "2026-11-20",
+      "live": {
+        "match": 528074871,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 3254820,
