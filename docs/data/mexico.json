@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-16T04:30:14Z",
+  "updated_at": "2026-12-16T04:35:10Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -188,7 +188,12 @@
       "cur_tg": 1830,
       "max_tg": 1974,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-15"
+      "last_tg": "2026-12-15",
+      "live": {
+        "match": 528107908,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 312774,
@@ -199,7 +204,13 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24"
+      "last_1v1": "2026-10-24",
+      "live": {
+        "match": 528107908,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "hK | RanDoM"
+      }
     },
     {
       "profile_id": 9666666,
@@ -492,7 +503,12 @@
       "cur_tg": 1698,
       "max_tg": 1858,
       "last_1v1": "2026-11-02",
-      "last_tg": "2026-12-16"
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 528108001,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13192381,
@@ -528,21 +544,6 @@
       "last_1v1": "2026-10-13"
     },
     {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1944,
-      "max_1v1": 2078,
-      "cur_tg": 1695,
-      "max_tg": 1755,
-      "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 528102851,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -565,6 +566,16 @@
       "last_1v1": "2026-09-18"
     },
     {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1928,
+      "max_1v1": 2078,
+      "cur_tg": 1695,
+      "max_tg": 1755,
+      "last_1v1": "2026-12-16",
+      "last_tg": "2026-12-13"
+    },
+    {
       "profile_id": 4764520,
       "tag": "BooMBastic_",
       "clan": "KH",
@@ -573,7 +584,12 @@
       "cur_tg": 1736,
       "max_tg": 1813,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 528107908,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 324005,
