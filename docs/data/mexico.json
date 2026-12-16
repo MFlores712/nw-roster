@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-16T03:25:09Z",
+  "updated_at": "2026-12-16T03:30:13Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -435,6 +435,17 @@
       "last_tg": "2026-11-24"
     },
     {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 2005,
+      "max_1v1": 2115,
+      "cur_tg": 1776,
+      "max_tg": 1820,
+      "last_tg": "2026-12-15",
+      "last_1v1": "2026-12-16"
+    },
+    {
       "profile_id": 3254820,
       "tag": "__Chino",
       "cur_1v1": 2001,
@@ -455,15 +466,10 @@
       "clan": "VL",
       "cur_1v1": 2000,
       "max_1v1": 2000,
-      "cur_tg": 1656,
+      "cur_tg": 1640,
       "max_tg": 1865,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-11-25",
-      "live": {
-        "match": 528095144,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-25"
     },
     {
       "profile_id": 6501299,
@@ -486,22 +492,6 @@
       "max_tg": 1997,
       "last_1v1": "2026-12-16",
       "last_tg": "2026-12-14"
-    },
-    {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 1982,
-      "max_1v1": 2115,
-      "cur_tg": 1776,
-      "max_tg": 1820,
-      "last_tg": "2026-12-15",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 528097576,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 3285258,
@@ -547,15 +537,10 @@
       "clan": "VL",
       "cur_1v1": 1952,
       "max_1v1": 1972,
-      "cur_tg": 1626,
+      "cur_tg": 1611,
       "max_tg": 1824,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 528095144,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-10-13"
     },
     {
       "profile_id": 467847,
