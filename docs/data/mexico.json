@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-16T00:30:12Z",
+  "updated_at": "2026-12-16T00:35:10Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -292,7 +292,12 @@
       "cur_tg": 1946,
       "max_tg": 2142,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-15"
+      "last_tg": "2026-12-15",
+      "live": {
+        "match": 528072117,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2850920,
@@ -398,7 +403,7 @@
       "last_1v1": "2026-12-16",
       "last_tg": "2026-11-24",
       "live": {
-        "match": 528070882,
+        "match": 528072117,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -432,22 +437,11 @@
       "cur_tg": 1705,
       "max_tg": 1705,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-20"
-    },
-    {
-      "profile_id": 1249720,
-      "tag": "Lice_Slide",
-      "clan": "VN",
-      "cur_1v1": 2007,
-      "max_1v1": 2121,
-      "cur_tg": 1849,
-      "max_tg": 1997,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-14",
+      "last_tg": "2026-11-20",
       "live": {
-        "match": 528069379,
-        "game": "1v1 Random Map",
-        "format": "1v1"
+        "match": 528071790,
+        "game": "Unranked",
+        "format": "4v4"
       }
     },
     {
@@ -475,6 +469,17 @@
         "game": "1v1 Random Map",
         "format": "1v1"
       }
+    },
+    {
+      "profile_id": 1249720,
+      "tag": "Lice_Slide",
+      "clan": "VN",
+      "cur_1v1": 1990,
+      "max_1v1": 2121,
+      "cur_tg": 1849,
+      "max_tg": 1997,
+      "last_1v1": "2026-12-16",
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 6501299,
@@ -529,7 +534,12 @@
       "cur_tg": 1776,
       "max_tg": 1820,
       "last_tg": "2026-12-15",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 528072003,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2986966,
