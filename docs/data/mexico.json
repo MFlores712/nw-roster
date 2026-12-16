@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-16T00:35:10Z",
+  "updated_at": "2026-12-16T00:40:11Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -63,17 +63,12 @@
       "profile_id": 5984120,
       "tag": "Combitooo",
       "clan": "Ux",
-      "cur_1v1": 2829,
-      "max_1v1": 2829,
+      "cur_1v1": 2833,
+      "max_1v1": 2833,
       "cur_tg": 1834,
       "max_tg": 1885,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-15",
-      "live": {
-        "match": 528071535,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-15"
     },
     {
       "profile_id": 2776293,
@@ -445,6 +440,16 @@
       }
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 2003,
+      "max_1v1": 2058,
+      "cur_tg": 1654,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-16",
+      "last_tg": "2026-12-13"
+    },
+    {
       "profile_id": 278380,
       "tag": "Lemoine",
       "clan": "VL",
@@ -456,32 +461,6 @@
       "last_1v1": "2026-11-25"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1993,
-      "max_1v1": 2058,
-      "cur_tg": 1654,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 528070388,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
-      "profile_id": 1249720,
-      "tag": "Lice_Slide",
-      "clan": "VN",
-      "cur_1v1": 1990,
-      "max_1v1": 2121,
-      "cur_tg": 1849,
-      "max_tg": 1997,
-      "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-14"
-    },
-    {
       "profile_id": 6501299,
       "tag": "ShutAzarquay",
       "clan": "nW",
@@ -491,6 +470,17 @@
       "max_tg": 1750,
       "last_tg": "2026-11-22",
       "last_1v1": "2026-10-24"
+    },
+    {
+      "profile_id": 1249720,
+      "tag": "Lice_Slide",
+      "clan": "VN",
+      "cur_1v1": 1973,
+      "max_1v1": 2121,
+      "cur_tg": 1849,
+      "max_tg": 1997,
+      "last_1v1": "2026-12-16",
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 3285258,
