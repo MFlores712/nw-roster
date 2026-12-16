@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-16T05:20:17Z",
+  "updated_at": "2026-12-16T05:25:09Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -206,22 +206,22 @@
       "cur_tg": 1507,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-16"
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 528113382,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 3034651,
       "tag": "KinG of QUILLA",
-      "cur_1v1": 1873,
+      "cur_1v1": 1858,
       "max_1v1": 2035,
       "cur_tg": 1526,
       "max_tg": 1657,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-10-26",
-      "live": {
-        "match": 528110519,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-10-26"
     },
     {
       "profile_id": 4234652,
