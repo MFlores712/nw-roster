@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-16T01:15:17Z",
+  "updated_at": "2026-12-16T01:25:09Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:17Z",
     "ranks": {
@@ -422,27 +422,7 @@
       "cur_tg": 1705,
       "max_tg": 1705,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-11-20",
-      "live": {
-        "match": 528074871,
-        "game": "Unranked",
-        "format": "4v4"
-      }
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 2003,
-      "max_1v1": 2058,
-      "cur_tg": 1654,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 528076250,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-20"
     },
     {
       "profile_id": 278380,
@@ -454,6 +434,21 @@
       "max_tg": 1865,
       "last_tg": "2026-12-08",
       "last_1v1": "2026-11-25"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1990,
+      "max_1v1": 2058,
+      "cur_tg": 1654,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-16",
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 528080170,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 6501299,
