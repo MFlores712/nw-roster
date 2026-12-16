@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-16T21:10:12Z",
+  "updated_at": "2026-12-16T21:20:37Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -102,6 +102,16 @@
       "last_tg": "2026-12-13"
     },
     {
+      "profile_id": 5368998,
+      "tag": "El ñiño",
+      "cur_1v1": 1998,
+      "max_1v1": 2011,
+      "cur_tg": 1705,
+      "max_tg": 1975,
+      "last_tg": "2026-12-16",
+      "last_1v1": "2026-12-16"
+    },
+    {
       "profile_id": 6431793,
       "tag": "Toth",
       "clan": "NuMa",
@@ -111,21 +121,6 @@
       "max_tg": 1893,
       "last_tg": "2026-12-09",
       "last_1v1": "2026-11-25"
-    },
-    {
-      "profile_id": 5368998,
-      "tag": "El ñiño",
-      "cur_1v1": 1984,
-      "max_1v1": 2011,
-      "cur_tg": 1705,
-      "max_tg": 1975,
-      "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-15",
-      "live": {
-        "match": 528239213,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2479622,
