@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-17T17:50:11Z",
+  "updated_at": "2026-12-17T17:55:13Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -359,17 +359,12 @@
       "profile_id": 1261126,
       "tag": "Spirit",
       "clan": "SotC",
-      "cur_1v1": 2060,
+      "cur_1v1": 2069,
       "max_1v1": 2098,
       "cur_tg": 1795,
       "max_tg": 1894,
-      "last_1v1": "2026-11-20",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528397706,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-17",
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 400111,
@@ -443,7 +438,12 @@
       "cur_tg": 1638,
       "max_tg": 1689,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-16"
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 528401885,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 278380,
