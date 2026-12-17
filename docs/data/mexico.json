@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-17T02:55:09Z",
+  "updated_at": "2026-12-17T03:05:08Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -79,7 +79,12 @@
       "cur_tg": 1879,
       "max_tg": 1885,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-16"
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 528294770,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13099159,
@@ -189,13 +194,7 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24",
-      "live": {
-        "match": 528292567,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "hK | RanDoM"
-      }
+      "last_1v1": "2026-10-24"
     },
     {
       "profile_id": 9666666,
@@ -523,15 +522,20 @@
       "clan": "VL",
       "cur_1v1": 1952,
       "max_1v1": 1972,
-      "cur_tg": 1649,
+      "cur_tg": 1632,
       "max_tg": 1824,
       "last_tg": "2026-12-17",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 528288658,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-10-13"
+    },
+    {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1941,
+      "max_1v1": 2078,
+      "cur_tg": 1695,
+      "max_tg": 1755,
+      "last_1v1": "2026-12-17",
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 235877,
@@ -559,21 +563,6 @@
         "game": "Unranked",
         "format": "4v4",
         "account": "[GDL]BetoxAOE"
-      }
-    },
-    {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1922,
-      "max_1v1": 2078,
-      "cur_tg": 1695,
-      "max_tg": 1755,
-      "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 528290588,
-        "game": "1v1 Random Map",
-        "format": "1v1"
       }
     },
     {
