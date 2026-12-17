@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-17T02:55:09Z",
+  "updated_at": "2026-12-17T03:00:17Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -99,14 +99,20 @@
       "cur_tg": 2037,
       "max_tg": 2037,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-12-05"
+      "last_tg": "2026-12-05",
+      "live": {
+        "match": 528293816,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "CL_lorecs_diavlo"
+      }
     },
     {
       "profile_id": 6090060,
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1680,
+      "cur_tg": 1664,
       "max_tg": 1840,
       "last_tg": "2026-12-17",
       "last_1v1": "2026-09-24",
