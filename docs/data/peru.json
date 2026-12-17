@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-17T01:05:17Z",
+  "updated_at": "2026-12-17T01:15:11Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -120,7 +120,13 @@
       "cur_tg": 1655,
       "max_tg": 1703,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 528277974,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "HR PUGRRITO"
+      }
     },
     {
       "profile_id": 4229962,
