@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-17T04:00:16Z",
+  "updated_at": "2026-12-17T04:05:12Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -256,15 +256,10 @@
       "clan": "hK",
       "cur_1v1": 2263,
       "max_1v1": 2273,
-      "cur_tg": 1904,
+      "cur_tg": 1914,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-15",
-      "live": {
-        "match": 528299311,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 757886,
@@ -286,7 +281,12 @@
       "cur_tg": 1879,
       "max_tg": 1907,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-17"
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 528303085,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 310739,
@@ -341,13 +341,7 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 528299311,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "SynfonY__"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1947348,
@@ -449,17 +443,12 @@
     {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 2013,
+      "cur_1v1": 2004,
       "max_1v1": 2058,
       "cur_tg": 1638,
       "max_tg": 1689,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528299931,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 278380,
