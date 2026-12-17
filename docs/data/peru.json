@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-17T05:00:15Z",
+  "updated_at": "2026-12-17T05:05:10Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -96,12 +96,12 @@
       "clan": "nW",
       "cur_1v1": 2061,
       "max_1v1": 2123,
-      "cur_tg": 1640,
+      "cur_tg": 1626,
       "max_tg": 1670,
-      "last_tg": "2026-12-08",
+      "last_tg": "2026-12-17",
       "last_1v1": "2026-12-17",
       "live": {
-        "match": 528307384,
+        "match": 528310506,
         "game": "Team Random Map",
         "format": "2v2"
       }
@@ -194,7 +194,13 @@
       "cur_tg": 1812,
       "max_tg": 1856,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-17"
+      "last_1v1": "2026-12-17",
+      "live": {
+        "match": 528310146,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "CTM | Lelouch ELO bajito y sueñ"
+      }
     },
     {
       "profile_id": 1865687,
