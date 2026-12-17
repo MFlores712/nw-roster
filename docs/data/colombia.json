@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-17T01:35:09Z",
+  "updated_at": "2026-12-17T01:50:15Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -165,15 +165,10 @@
       "clan": "AiM",
       "cur_1v1": 1801,
       "max_1v1": 1903,
-      "cur_tg": 1438,
+      "cur_tg": 1458,
       "max_tg": 1630,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528278851,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 12722189,
