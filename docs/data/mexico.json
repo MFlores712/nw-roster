@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-17T01:50:15Z",
+  "updated_at": "2026-12-17T01:55:10Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -74,17 +74,12 @@
       "profile_id": 5984120,
       "tag": "Combitooo",
       "clan": "Ux",
-      "cur_1v1": 2782,
+      "cur_1v1": 2783,
       "max_1v1": 2836,
       "cur_tg": 1879,
       "max_tg": 1885,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528280101,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 13099159,
@@ -278,15 +273,10 @@
       "clan": "nW",
       "cur_1v1": 2209,
       "max_1v1": 2348,
-      "cur_tg": 1890,
+      "cur_tg": 1874,
       "max_tg": 1907,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528276281,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 4412109,
@@ -521,12 +511,12 @@
       "clan": "VL",
       "cur_1v1": 1952,
       "max_1v1": 1972,
-      "cur_tg": 1626,
+      "cur_tg": 1637,
       "max_tg": 1824,
-      "last_tg": "2026-12-16",
+      "last_tg": "2026-12-17",
       "last_1v1": "2026-10-13",
       "live": {
-        "match": 528281614,
+        "match": 528284611,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -562,7 +552,13 @@
       "cur_tg": 1820,
       "max_tg": 1821,
       "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
+      "last_1v1": "2026-09-18",
+      "live": {
+        "match": 528283954,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]BetoxAOE"
+      }
     },
     {
       "profile_id": 467847,
@@ -596,7 +592,7 @@
       "last_1v1": "2026-09-24",
       "last_tg": "2026-12-11",
       "live": {
-        "match": 528280814,
+        "match": 528284726,
         "game": "Team Random Map",
         "format": "4v4",
         "account": "EXILE | Don MessiRonaldo"

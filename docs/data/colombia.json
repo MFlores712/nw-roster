@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-17T01:50:15Z",
+  "updated_at": "2026-12-17T01:55:10Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -45,7 +45,12 @@
       "cur_tg": 1786,
       "max_tg": 1836,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-17"
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 528284158,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13267917,
@@ -53,15 +58,10 @@
       "clan": "nW",
       "cur_1v1": 2312,
       "max_1v1": 2495,
-      "cur_tg": 1890,
+      "cur_tg": 1874,
       "max_tg": 1945,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528276281,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 2825261,
@@ -125,7 +125,12 @@
       "cur_tg": 1739,
       "max_tg": 1975,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 528284283,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2479622,
@@ -168,7 +173,12 @@
       "cur_tg": 1458,
       "max_tg": 1630,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-17"
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 528284735,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 12722189,
