@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-17T18:20:11Z",
+  "updated_at": "2026-12-17T18:30:15Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -211,7 +211,12 @@
       "cur_tg": 1931,
       "max_tg": 1995,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-11-26"
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 528407781,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 5803221,
@@ -262,15 +267,10 @@
       "clan": "VN",
       "cur_1v1": 2248,
       "max_1v1": 2301,
-      "cur_tg": 1987,
+      "cur_tg": 2000,
       "max_tg": 2050,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528404713,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 310739,
@@ -361,22 +361,6 @@
       "last_tg": "2026-12-15"
     },
     {
-      "profile_id": 1261126,
-      "tag": "Spirit",
-      "clan": "SotC",
-      "cur_1v1": 2069,
-      "max_1v1": 2098,
-      "cur_tg": 1795,
-      "max_tg": 1894,
-      "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528403638,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 400111,
       "tag": "Mibel",
       "clan": "VL",
@@ -386,6 +370,22 @@
       "max_tg": 1919,
       "last_1v1": "2026-06-27",
       "last_tg": "2026-12-15"
+    },
+    {
+      "profile_id": 1261126,
+      "tag": "Spirit",
+      "clan": "SotC",
+      "cur_1v1": 2050,
+      "max_1v1": 2098,
+      "cur_tg": 1795,
+      "max_tg": 1894,
+      "last_1v1": "2026-12-17",
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 528408098,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1708286,
@@ -489,15 +489,10 @@
       "clan": "VN",
       "cur_1v1": 1969,
       "max_1v1": 2121,
-      "cur_tg": 1909,
+      "cur_tg": 1925,
       "max_tg": 1997,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528404713,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 13192381,
