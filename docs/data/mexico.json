@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-17T19:40:11Z",
+  "updated_at": "2026-12-17T19:50:10Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -393,22 +393,6 @@
       "last_1v1": "2026-03-21"
     },
     {
-      "profile_id": 1261126,
-      "tag": "Spirit",
-      "clan": "SotC",
-      "cur_1v1": 2036,
-      "max_1v1": 2098,
-      "cur_tg": 1795,
-      "max_tg": 1894,
-      "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528420726,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2926018,
       "tag": "PerezPodrido",
       "clan": "SotC",
@@ -418,6 +402,22 @@
       "max_tg": 1888,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-16"
+    },
+    {
+      "profile_id": 1261126,
+      "tag": "Spirit",
+      "clan": "SotC",
+      "cur_1v1": 2027,
+      "max_1v1": 2098,
+      "cur_tg": 1795,
+      "max_tg": 1894,
+      "last_1v1": "2026-12-17",
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 528423492,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2291749,
