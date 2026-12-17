@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-17T22:15:09Z",
+  "updated_at": "2026-12-17T22:25:09Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -252,21 +252,6 @@
       "last_tg": "2026-12-17"
     },
     {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2248,
-      "max_1v1": 2353,
-      "cur_tg": 1940,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528450379,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 757886,
       "tag": "DarK_KnighT_",
       "clan": "VN",
@@ -287,6 +272,21 @@
       "max_tg": 1959,
       "last_1v1": "2026-12-17",
       "last_tg": "2026-12-11"
+    },
+    {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2237,
+      "max_1v1": 2353,
+      "cur_tg": 1940,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-17",
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 528453519,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3816609,
@@ -568,13 +568,7 @@
       "cur_tg": 1751,
       "max_tg": 1813,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 528450949,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "hK | Charles Martel"
-      }
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 324005,
