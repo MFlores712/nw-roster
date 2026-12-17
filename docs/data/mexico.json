@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-17T03:40:18Z",
+  "updated_at": "2026-12-17T03:45:12Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -221,7 +221,12 @@
       "cur_tg": 1615,
       "max_tg": 1654,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-15"
+      "last_1v1": "2026-12-15",
+      "live": {
+        "match": 528300218,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1485562,
@@ -528,22 +533,6 @@
       "last_1v1": "2026-10-13"
     },
     {
-      "profile_id": 3285258,
-      "tag": "Kiss",
-      "clan": "MZTK",
-      "cur_1v1": 1947,
-      "max_1v1": 1993,
-      "cur_tg": 1701,
-      "max_tg": 1858,
-      "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528296290,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
       "cur_1v1": 1941,
@@ -552,6 +541,17 @@
       "max_tg": 1755,
       "last_1v1": "2026-12-17",
       "last_tg": "2026-12-13"
+    },
+    {
+      "profile_id": 3285258,
+      "tag": "Kiss",
+      "clan": "MZTK",
+      "cur_1v1": 1941,
+      "max_1v1": 1993,
+      "cur_tg": 1701,
+      "max_tg": 1858,
+      "last_1v1": "2026-12-17",
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 235877,
@@ -601,13 +601,7 @@
       "cur_tg": 1832,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 528296590,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "EXILE | Don MessiRonaldo"
-      }
+      "last_tg": "2026-12-11"
     },
     {
       "profile_id": 12472496,
