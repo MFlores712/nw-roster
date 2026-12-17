@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-17T19:30:14Z",
+  "updated_at": "2026-12-17T19:35:15Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -189,7 +189,13 @@
       "cur_tg": 1830,
       "max_tg": 2072,
       "last_tg": "2026-10-26",
-      "last_1v1": "2026-10-24"
+      "last_1v1": "2026-10-24",
+      "live": {
+        "match": 528420035,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "hK | RanDoM"
+      }
     },
     {
       "profile_id": 9666666,
@@ -213,7 +219,7 @@
       "last_1v1": "2026-12-13",
       "last_tg": "2026-12-17",
       "live": {
-        "match": 528414758,
+        "match": 528420052,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -385,17 +391,12 @@
       "profile_id": 1261126,
       "tag": "Spirit",
       "clan": "SotC",
-      "cur_1v1": 2042,
+      "cur_1v1": 2036,
       "max_1v1": 2098,
       "cur_tg": 1795,
       "max_tg": 1894,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528418325,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 2926018,
