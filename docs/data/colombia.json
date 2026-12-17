@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-17T03:55:13Z",
+  "updated_at": "2026-12-17T04:00:16Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -53,15 +53,10 @@
       "clan": "nW",
       "cur_1v1": 2312,
       "max_1v1": 2495,
-      "cur_tg": 1874,
+      "cur_tg": 1878,
       "max_tg": 1945,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528301008,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 2825261,
@@ -115,7 +110,13 @@
       "cur_tg": 1850,
       "max_tg": 1893,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 528302357,
+        "game": "Team Empire Wars",
+        "format": "2v2",
+        "account": "NuMa | Toth"
+      }
     },
     {
       "profile_id": 5368998,
