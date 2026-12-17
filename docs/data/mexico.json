@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-17T00:20:12Z",
+  "updated_at": "2026-12-17T00:25:33Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -79,7 +79,12 @@
       "cur_tg": 1879,
       "max_tg": 1885,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-16"
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 528271162,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13099159,
@@ -120,15 +125,10 @@
       "clan": "VENÓN",
       "cur_1v1": 2529,
       "max_1v1": 2529,
-      "cur_tg": 2096,
+      "cur_tg": 2112,
       "max_tg": 2190,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-15",
-      "live": {
-        "match": 528266427,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 4221810,
@@ -289,15 +289,10 @@
       "clan": "nW",
       "cur_1v1": 2209,
       "max_1v1": 2348,
-      "cur_tg": 1875,
+      "cur_tg": 1865,
       "max_tg": 1907,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528267474,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 310739,
@@ -359,7 +354,7 @@
       "last_1v1": "2026-11-17",
       "last_tg": "2026-12-12",
       "live": {
-        "match": 528266626,
+        "match": 528271530,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "SynfonY17"
