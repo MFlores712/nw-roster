@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-17T07:05:17Z",
+  "updated_at": "2026-12-17T07:10:09Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:18Z",
     "ranks": {
@@ -166,6 +166,21 @@
       "last_tg": "2026-11-19"
     },
     {
+      "profile_id": 2366434,
+      "via": {
+        "id": 3265324,
+        "listed_last": "2026-07-01"
+      },
+      "tag": "Lelouch",
+      "clan": "CTM",
+      "cur_1v1": 1942,
+      "max_1v1": 2222,
+      "cur_tg": 1812,
+      "max_tg": 1856,
+      "last_tg": "2026-12-14",
+      "last_1v1": "2026-12-17"
+    },
+    {
       "profile_id": 4210400,
       "tag": "La vacuna del dengue",
       "clan": "LE",
@@ -177,27 +192,6 @@
       "last_1v1": "2026-10-01"
     },
     {
-      "profile_id": 2366434,
-      "via": {
-        "id": 3265324,
-        "listed_last": "2026-07-01"
-      },
-      "tag": "Lelouch",
-      "clan": "CTM",
-      "cur_1v1": 1919,
-      "max_1v1": 2222,
-      "cur_tg": 1812,
-      "max_tg": 1856,
-      "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-17",
-      "live": {
-        "match": 528320522,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | Lelouch ELO bajito y sueñ"
-      }
-    },
-    {
       "profile_id": 1865687,
       "tag": "Pentrus",
       "clan": "CTM",
@@ -206,7 +200,13 @@
       "cur_tg": 1491,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-17"
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 528321808,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "CTM | VaccumDestroyer"
+      }
     },
     {
       "profile_id": 3034651,
