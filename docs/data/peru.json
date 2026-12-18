@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-17T23:55:14Z",
+  "updated_at": "2026-12-18T00:00:15Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -38,22 +38,6 @@
       "last_tg": "2026-07-16"
     },
     {
-      "profile_id": 9558892,
-      "tag": "WilliamS",
-      "clan": "LE",
-      "cur_1v1": 2455,
-      "max_1v1": 2522,
-      "cur_tg": 1918,
-      "max_tg": 1945,
-      "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528465994,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 3216208,
       "tag": "Dimo",
       "cur_1v1": 2450,
@@ -64,6 +48,22 @@
       "last_tg": "2026-12-14",
       "live": {
         "match": 528465224,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
+      "profile_id": 9558892,
+      "tag": "WilliamS",
+      "clan": "LE",
+      "cur_1v1": 2444,
+      "max_1v1": 2522,
+      "cur_tg": 1918,
+      "max_tg": 1945,
+      "last_1v1": "2026-12-17",
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 528468607,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -127,15 +127,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1788,
+      "cur_tg": 1808,
       "max_tg": 1840,
-      "last_tg": "2026-12-17",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 528466479,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-18",
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 13518993,
@@ -156,7 +151,12 @@
       "cur_tg": 1716,
       "max_tg": 1843,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-06"
+      "last_tg": "2026-12-06",
+      "live": {
+        "match": 528468171,
+        "game": "Team Death Match",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4167535,
@@ -193,13 +193,7 @@
       "cur_tg": 1812,
       "max_tg": 1856,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-17",
-      "live": {
-        "match": 528466479,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | Lelouch Jogo Bonito"
-      }
+      "last_1v1": "2026-12-17"
     },
     {
       "profile_id": 4210400,

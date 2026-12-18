@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-17T23:50:30Z",
+  "updated_at": "2026-12-18T00:00:15Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -107,14 +107,14 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2615,
+      "cur_1v1": 2616,
       "max_1v1": 2703,
       "cur_tg": 2118,
       "max_tg": 2254,
       "last_1v1": "2026-12-17",
       "last_tg": "2026-12-17",
       "live": {
-        "match": 528464975,
+        "match": 528468418,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -341,13 +341,7 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 528461474,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1947348,
@@ -560,17 +554,6 @@
       "last_tg": "2026-12-15"
     },
     {
-      "profile_id": 2969449,
-      "tag": "BetoxAOE",
-      "clan": "VENÓN",
-      "cur_1v1": 1931,
-      "max_1v1": 1996,
-      "cur_tg": 1820,
-      "max_tg": 1821,
-      "last_tg": "2026-10-16",
-      "last_1v1": "2026-09-18"
-    },
-    {
       "profile_id": 4764520,
       "tag": "BooMBastic_",
       "clan": "KH",
@@ -627,6 +610,21 @@
       "max_tg": 1871,
       "last_tg": "2026-09-28",
       "last_1v1": "2026-10-12"
+    },
+    {
+      "profile_id": 2969449,
+      "via": {
+        "id": 9880217,
+        "listed_last": "2026-09-18"
+      },
+      "tag": "James P. Solivan",
+      "clan": "VENÓN",
+      "cur_1v1": 1334,
+      "max_1v1": 1347,
+      "cur_tg": 1689,
+      "max_tg": 1689,
+      "last_tg": "2026-11-03",
+      "last_1v1": "2026-11-03"
     }
   ],
   "show_top": 45,
