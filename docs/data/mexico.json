@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-18T04:55:13Z",
+  "updated_at": "2026-12-18T05:00:30Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -112,7 +112,12 @@
       "cur_tg": 2118,
       "max_tg": 2254,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-17"
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 528511268,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 401359,
@@ -211,7 +216,12 @@
       "cur_tg": 1670,
       "max_tg": 1670,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-15"
+      "last_1v1": "2026-12-15",
+      "live": {
+        "match": 528511268,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1485562,
@@ -298,14 +308,14 @@
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
-      "cur_1v1": 2193,
+      "cur_1v1": 2204,
       "max_1v1": 2365,
       "cur_tg": 1921,
       "max_tg": 2142,
       "last_1v1": "2026-12-18",
       "last_tg": "2026-12-16",
       "live": {
-        "match": 528508300,
+        "match": 528511795,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -576,15 +586,10 @@
       "clan": "Ux",
       "cur_1v1": 1909,
       "max_1v1": 1909,
-      "cur_tg": 1785,
+      "cur_tg": 1779,
       "max_tg": 1824,
-      "last_tg": "2026-12-13",
-      "last_1v1": "2026-10-16",
-      "live": {
-        "match": 528509264,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-18",
+      "last_1v1": "2026-10-16"
     },
     {
       "profile_id": 13241217,
