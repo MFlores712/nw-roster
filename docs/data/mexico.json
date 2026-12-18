@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-18T03:00:19Z",
+  "updated_at": "2026-12-18T03:05:28Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -227,7 +227,12 @@
       "cur_tg": 1854,
       "max_tg": 2099,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 528494043,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 914665,
@@ -260,13 +265,7 @@
       "cur_tg": 1807,
       "max_tg": 1959,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 528491904,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "Warlock_Ndk"
-      }
+      "last_tg": "2026-12-11"
     },
     {
       "profile_id": 757886,
