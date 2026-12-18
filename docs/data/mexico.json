@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-18T00:55:26Z",
+  "updated_at": "2026-12-18T01:05:14Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -247,6 +247,17 @@
       "last_tg": "2026-12-17"
     },
     {
+      "profile_id": 310739,
+      "tag": "Hostión",
+      "clan": "hK",
+      "cur_1v1": 2259,
+      "max_1v1": 2484,
+      "cur_tg": 1807,
+      "max_tg": 1959,
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-12-11"
+    },
+    {
       "profile_id": 757886,
       "tag": "DarK_KnighT_",
       "clan": "VN",
@@ -256,22 +267,6 @@
       "max_tg": 2050,
       "last_1v1": "2026-12-12",
       "last_tg": "2026-12-17"
-    },
-    {
-      "profile_id": 310739,
-      "tag": "Hostión",
-      "clan": "hK",
-      "cur_1v1": 2247,
-      "max_1v1": 2484,
-      "cur_tg": 1807,
-      "max_tg": 1959,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 528475144,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 9031952,
@@ -292,7 +287,12 @@
       "cur_tg": 1905,
       "max_tg": 1907,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-18"
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528477381,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 4412109,
@@ -446,15 +446,10 @@
       "clan": "VL",
       "cur_1v1": 2000,
       "max_1v1": 2000,
-      "cur_tg": 1654,
+      "cur_tg": 1643,
       "max_tg": 1865,
-      "last_tg": "2026-12-16",
-      "last_1v1": "2026-11-25",
-      "live": {
-        "match": 528474449,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-18",
+      "last_1v1": "2026-11-25"
     },
     {
       "profile_id": 6501299,
@@ -578,7 +573,13 @@
       "cur_tg": 1867,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-17"
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 528477806,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "EXILE | Don MessiRonaldo"
+      }
     },
     {
       "profile_id": 12472496,
