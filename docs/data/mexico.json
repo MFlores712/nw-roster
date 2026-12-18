@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-18T02:25:13Z",
+  "updated_at": "2026-12-18T02:30:18Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -219,15 +219,10 @@
       "tag": "Mahmoud Ahmadinejad",
       "cur_1v1": 2296,
       "max_1v1": 2296,
-      "cur_tg": 1636,
+      "cur_tg": 1648,
       "max_tg": 1654,
-      "last_tg": "2026-12-17",
-      "last_1v1": "2026-12-15",
-      "live": {
-        "match": 528487340,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-18",
+      "last_1v1": "2026-12-15"
     },
     {
       "profile_id": 1485562,
@@ -536,7 +531,13 @@
       "cur_tg": 1632,
       "max_tg": 1824,
       "last_tg": "2026-12-17",
-      "last_1v1": "2026-10-13"
+      "last_1v1": "2026-10-13",
+      "live": {
+        "match": 528490364,
+        "game": "Unranked",
+        "format": "1v1",
+        "account": "eFotboll"
+      }
     },
     {
       "profile_id": 467847,
@@ -590,7 +591,13 @@
       "cur_tg": 1867,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-17"
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 528490416,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "EXILE | Don MessiRonaldo"
+      }
     },
     {
       "profile_id": 12472496,
