@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-18T04:45:13Z",
+  "updated_at": "2026-12-18T04:55:13Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -252,15 +252,10 @@
       "clan": "hK",
       "cur_1v1": 2263,
       "max_1v1": 2273,
-      "cur_tg": 1936,
+      "cur_tg": 1950,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528506721,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 757886,
@@ -346,13 +341,7 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 528506721,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "SynfonY__"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1947348,
@@ -538,22 +527,6 @@
       "last_tg": "2026-12-13"
     },
     {
-      "profile_id": 3285258,
-      "tag": "Kiss",
-      "clan": "MZTK",
-      "cur_1v1": 1941,
-      "max_1v1": 1993,
-      "cur_tg": 1701,
-      "max_tg": 1858,
-      "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528508242,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -563,6 +536,17 @@
       "max_tg": 1798,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-15"
+    },
+    {
+      "profile_id": 3285258,
+      "tag": "Kiss",
+      "clan": "MZTK",
+      "cur_1v1": 1927,
+      "max_1v1": 1993,
+      "cur_tg": 1701,
+      "max_tg": 1858,
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 4764520,
