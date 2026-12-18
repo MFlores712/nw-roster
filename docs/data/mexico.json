@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-18T23:15:16Z",
+  "updated_at": "2026-12-18T23:40:16Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -453,21 +453,6 @@
       "last_1v1": "2026-11-25"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1991,
-      "max_1v1": 2058,
-      "cur_tg": 1638,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528675497,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 6501299,
       "tag": "ShutAzarquay",
       "clan": "nW",
@@ -477,6 +462,16 @@
       "max_tg": 1750,
       "last_tg": "2026-11-22",
       "last_1v1": "2026-10-24"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1973,
+      "max_1v1": 2058,
+      "cur_tg": 1638,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 13192381,
@@ -563,13 +558,7 @@
       "cur_tg": 1854,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528671244,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "EXILE | Don MessiRonaldo"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 12472496,
