@@ -1,6 +1,6 @@
 # Linked accounts
 
-Generated 2026-12-17T14:00:19Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
+Generated 2026-12-18T14:00:18Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
 Used to show players LIVE when they play on any of their accounts. Ratings are RM 1v1.
 
 ## new Wave
@@ -26,8 +26,8 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | Ux Uzzi | Uzzi (2438), Metapod (—), Combi / Maruri (2364), 7Swords (—), Floki (—), Combi / 7Swords (2285), _Iridium_ (—), Maruri (—), El_Chompiras (—), Incadescence (1854), Reptar (1686, 2 links away) |
 | VENÓN Miauricio | xboxyyds8966 (—), [GDL] Chuchito (646), IranX (—), Mau AE1313 (—), DiscipuloDeSoldaditoDePlomo (1771), VENÓN / Mauricio (2523), Papa de Botzanga (—), Mauricioae13 (—), [GDL] Chuchito (—) |
 | VENÓN EnvyZ | S1mulated w (2213), KH / Murdock (2033) |
-| hK Hostión | Warlock_Ndk (2306) |
-| hK Keno_ | Ideas.Necias (2073), _Siesta (—), Stevenash_ (2429), hK / Siesta (2471), hK / RanDoM (2401) |
+| hK Hostión | Warlock_Ndk (2270) |
+| hK Keno_ | Ideas.Necias (2073), _Siesta (—), Stevenash_ (2429), hK / Siesta (2471), hK / RanDoM (2445) |
 | hK Imfury_ | _Imfury_ (2237), The_Fury (2371) |
 | VENÓN MrOsoVC8 | Combi / Noob (1987), Discipulo de eL / Bicho (2134), FlagPlayer (705), Danyselacome (2140), FanDelPerrubis (1947), babababa (2056) |
 | VENÓN SiNisTeR | VENÓN / SiNisTeR (2327), SiNisTeR (2114), Taquería El Primo (2041), OrangeKato (—), DSLG / Acuna (1516, 2 links away), Pichulita Feli (—, 3 links away), DSLG / NotAcuna (1649, 3 links away), NotAcuna_ (1529, 3 links away) |
@@ -45,7 +45,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | VENÓN El Claut_One | VENÓN / PARZIVAL (1733) |
 | ShutAzarquay | — |
 | themariach1 | SmartIgZ (2149), ZacK (1945), NobuNaga (1985), Hyohon (—) |
-| VENÓN BetoxAOE | [GDL]BetoxAOE (1938), El calienta Lomitos (1451), twitch.tv/BetoxAOE (1574), James P. Solivan (1334), xXx_69_xXx (1796), [GDL]CemenTox (1844), [GDL]FRIDA (—) |
+| VENÓN James P. Solivan | [GDL]BetoxAOE (1938), El calienta Lomitos (1451), twitch.tv/BetoxAOE (1574), James P. Solivan (1334), xXx_69_xXx (1796), [GDL]CemenTox (1844), [GDL]FRIDA (—) |
 | VN Lice_Slide | — |
 | VN Zko | Chepe (—), [GDL] Zuko (—), EXILE / Don MessiRonaldo (1783) |
 | VL Lemoine | VL Formolin (—) |
@@ -55,7 +55,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | KH BooMBastic_ | hK / Charles Martel (1543) |
 | SotC PerezPodrido | — |
 | __Chino | — |
-| CL SynfonY | SynfonY (1949), The_Godfather (1648, 2 links away), Combi / Volker (1654, 2 links away), SynfonY__ (2100, 2 links away), SynfonY17 (1656, 2 links away) |
+| CL SynfonY | SynfonY (1949), The_Godfather (1648, 2 links away), Combi / Volker (1654, 2 links away), SynfonY__ (2100, 2 links away), SynfonY17 (1750, 2 links away) |
 | hK HGB | HelloGoodBye_ (1997) |
 | VENÓN PuNii | VENÓN / Aweonao Qliao (2009), ERICH VON MANSTEIN (1856, 2 links away), Parcero Erotico (2034, 2 links away), ReBeL_Roshi (—, 2 links away), [5oy] RockLee_ (—, 2 links away), GaiSensei (1341, 2 links away), PIKACHU95 (973, 2 links away), OmegaFC (1232, 2 links away), VENÓN / FRIDOTA (2041, 2 links away), VENÓN / seemylame (2031, 2 links away), ElMiauricho (2035, 2 links away) |
 | Mahmoud Ahmadinejad | emmanueldltq08 (1480) |
@@ -89,7 +89,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | NuMa Toth | NuMa / Toth (2034), SH / Toth (1801, 2 links away), NuMa / Paradox (2037, 2 links away), CD JJ / Heda (1773, 2 links away) |
 | CLB PEGASO | Ares (1783) |
 | AiM Alexander the conqueror | alexnub (1405) |
-| obi11 | orquideas (1909), Tintin (1909) |
+| obi11 | orquideas (1909), Tintin (1921) |
 | Jacko | — |
 | The .Gocho | — |
 
@@ -110,8 +110,8 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | AtilA | AtilA (1831) |
 | Tempo | — |
 | _The_Oldergold | — |
-| LE Dia franptom | LE / Emaxcito2 (1921), LE/ valx1111 (—) |
+| LE Dia franptom | LE / Emaxcito2 (1949), LE/ valx1111 (—) |
 | KinG of QUILLA | — |
-| CTM Pentrus | EXILE / lopy32 (712), CTM / VaccumDestroyer (1700), alexandra1845 (—), levatoan96 (—) |
+| CTM Pentrus | EXILE / lopy32 (712), CTM / VaccumDestroyer (1715), alexandra1845 (—), levatoan96 (—) |
 | HR RH | HR PUGRRITO (2124), Mini pug (1572, 2 links away), Panini (—, 2 links away), BACHIRA (1505, 2 links away), PN / FULL DEFEND (1800, 2 links away), Andreu pero sin manos (1823, 2 links away), Susy Diaz (1601, 2 links away), Ceviche de elite (1838, 2 links away), Pugrrito (2008, 2 links away), HR SHOKO (2076, 2 links away) |
 | LE La vacuna del dengue | julio123 (—) |
