@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2026-12-18T19:45:14Z",
+  "updated_at": "2026-12-18T20:00:35Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -42,17 +42,12 @@
       "profile_id": 3816609,
       "tag": "iamkaito",
       "country": "Mexico",
-      "cur_1v1": 2187,
+      "cur_1v1": 2193,
       "max_1v1": 2348,
       "cur_tg": 1898,
       "max_tg": 1933,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528632578,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 1947348,
@@ -102,17 +97,12 @@
       "profile_id": 2876835,
       "tag": "Abejorro",
       "country": "Mexico",
-      "cur_1v1": 1972,
+      "cur_1v1": 1984,
       "max_1v1": 2152,
       "cur_tg": 1791,
       "max_tg": 1844,
-      "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-01",
-      "live": {
-        "match": 528631870,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-12-01"
     }
   ]
 }
