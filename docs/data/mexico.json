@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-18T00:15:25Z",
+  "updated_at": "2026-12-18T00:20:23Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -263,6 +263,22 @@
       "last_tg": "2026-12-17"
     },
     {
+      "profile_id": 310739,
+      "tag": "Hostión",
+      "clan": "hK",
+      "cur_1v1": 2233,
+      "max_1v1": 2484,
+      "cur_tg": 1807,
+      "max_tg": 1959,
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 528471418,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 9031952,
       "tag": "ChossMx",
       "cur_1v1": 2227,
@@ -273,36 +289,15 @@
       "last_tg": "2026-12-17"
     },
     {
-      "profile_id": 310739,
-      "tag": "Hostión",
-      "clan": "hK",
-      "cur_1v1": 2218,
-      "max_1v1": 2484,
-      "cur_tg": 1807,
-      "max_tg": 1959,
-      "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 528466991,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 3816609,
       "tag": "iamkaito",
       "clan": "nW",
       "cur_1v1": 2209,
       "max_1v1": 2348,
-      "cur_tg": 1888,
+      "cur_tg": 1895,
       "max_tg": 1907,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528468928,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 4412109,
@@ -597,15 +592,10 @@
       "clan": "Ux",
       "cur_1v1": 1854,
       "max_1v1": 1997,
-      "cur_tg": 1717,
+      "cur_tg": 1709,
       "max_tg": 1737,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 528468928,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 233625,
