@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-18T03:20:14Z",
+  "updated_at": "2026-12-18T03:25:09Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -535,7 +535,13 @@
       "cur_tg": 1632,
       "max_tg": 1824,
       "last_tg": "2026-12-17",
-      "last_1v1": "2026-10-13"
+      "last_1v1": "2026-10-13",
+      "live": {
+        "match": 528498333,
+        "game": "Unranked",
+        "format": "1v1",
+        "account": "eFotboll"
+      }
     },
     {
       "profile_id": 467847,
