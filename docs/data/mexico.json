@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-18T03:10:14Z",
+  "updated_at": "2026-12-18T03:15:11Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -211,7 +211,12 @@
       "cur_tg": 1657,
       "max_tg": 1657,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-15"
+      "last_1v1": "2026-12-15",
+      "live": {
+        "match": 528497591,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 1485562,
@@ -436,21 +441,6 @@
       "last_tg": "2026-11-24"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 2000,
-      "max_1v1": 2058,
-      "cur_tg": 1638,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528495834,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 278380,
       "tag": "Lemoine",
       "clan": "VL",
@@ -471,6 +461,16 @@
       "max_tg": 1750,
       "last_tg": "2026-11-22",
       "last_1v1": "2026-10-24"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1984,
+      "max_1v1": 2058,
+      "cur_tg": 1638,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 2876835,
@@ -514,13 +514,7 @@
       "cur_tg": 1632,
       "max_tg": 1824,
       "last_tg": "2026-12-17",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 528494145,
-        "game": "Unranked",
-        "format": "1v1",
-        "account": "eFotboll"
-      }
+      "last_1v1": "2026-10-13"
     },
     {
       "profile_id": 467847,
