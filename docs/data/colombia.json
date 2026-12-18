@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-18T22:15:16Z",
+  "updated_at": "2026-12-18T22:35:12Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -59,6 +59,17 @@
       "last_tg": "2026-12-17"
     },
     {
+      "profile_id": 1743420,
+      "tag": "OliverAtom",
+      "clan": "NuMa",
+      "cur_1v1": 2181,
+      "max_1v1": 2193,
+      "cur_tg": 1693,
+      "max_tg": 1772,
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-12-18"
+    },
+    {
       "profile_id": 2825261,
       "tag": "Tou",
       "clan": "VL",
@@ -68,22 +79,6 @@
       "max_tg": 1947,
       "last_1v1": "2026-12-13",
       "last_tg": "2026-12-12"
-    },
-    {
-      "profile_id": 1743420,
-      "tag": "OliverAtom",
-      "clan": "NuMa",
-      "cur_1v1": 2158,
-      "max_1v1": 2193,
-      "cur_tg": 1693,
-      "max_tg": 1772,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528662213,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2955846,
@@ -122,15 +117,10 @@
       "tag": "El ñiño",
       "cur_1v1": 1960,
       "max_1v1": 2011,
-      "cur_tg": 1723,
+      "cur_tg": 1738,
       "max_tg": 1975,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-18",
-      "live": {
-        "match": 528663725,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-18"
     },
     {
       "profile_id": 2479622,
