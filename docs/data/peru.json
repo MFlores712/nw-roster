@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-18T00:40:13Z",
+  "updated_at": "2026-12-18T00:45:32Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -151,12 +151,7 @@
       "cur_tg": 1716,
       "max_tg": 1843,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 528469391,
-        "game": "Team Death Match",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 4167535,
@@ -193,7 +188,13 @@
       "cur_tg": 1812,
       "max_tg": 1856,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-17"
+      "last_1v1": "2026-12-17",
+      "live": {
+        "match": 528475034,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "CTM | Lelouch Jogo Bonito"
+      }
     },
     {
       "profile_id": 4210400,
@@ -220,14 +221,14 @@
     {
       "profile_id": 3034651,
       "tag": "KinG of QUILLA",
-      "cur_1v1": 1882,
+      "cur_1v1": 1866,
       "max_1v1": 2035,
       "cur_tg": 1526,
       "max_tg": 1657,
-      "last_1v1": "2026-12-16",
+      "last_1v1": "2026-12-18",
       "last_tg": "2026-10-26",
       "live": {
-        "match": 528471526,
+        "match": 528475136,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
