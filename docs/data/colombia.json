@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-18T02:20:14Z",
+  "updated_at": "2026-12-18T02:35:23Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -199,6 +199,21 @@
       "last_1v1": "2026-12-06"
     },
     {
+      "profile_id": 2134856,
+      "tag": "Jacko",
+      "cur_1v1": 1706,
+      "max_1v1": 1867,
+      "cur_tg": 1119,
+      "max_tg": 1119,
+      "last_1v1": "2026-12-18",
+      "last_tg": "2025-03-14",
+      "live": {
+        "match": 528491390,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 12930522,
       "tag": "Kevin",
       "clan": "VENÓN",
@@ -208,21 +223,6 @@
       "max_tg": 1893,
       "last_tg": "2026-12-12",
       "last_1v1": "2026-12-17"
-    },
-    {
-      "profile_id": 2134856,
-      "tag": "Jacko",
-      "cur_1v1": 1689,
-      "max_1v1": 1867,
-      "cur_tg": 1119,
-      "max_tg": 1119,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2025-03-14",
-      "live": {
-        "match": 528485208,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     }
   ],
   "show_top": 15
