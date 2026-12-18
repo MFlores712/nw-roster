@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-18T02:05:09Z",
+  "updated_at": "2026-12-18T02:10:14Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -141,7 +141,13 @@
       "cur_tg": 1871,
       "max_tg": 1871,
       "last_tg": "2026-11-14",
-      "last_1v1": "2026-11-23"
+      "last_1v1": "2026-11-23",
+      "live": {
+        "match": 528487597,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "Tintin"
+      }
     },
     {
       "profile_id": 1062980,
@@ -158,7 +164,7 @@
       "profile_id": 5981761,
       "tag": "Alexander the conqueror",
       "clan": "AiM",
-      "cur_1v1": 1796,
+      "cur_1v1": 1806,
       "max_1v1": 1903,
       "cur_tg": 1474,
       "max_tg": 1630,
