@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-18T05:20:15Z",
+  "updated_at": "2026-12-18T05:25:14Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -209,21 +209,6 @@
       "last_tg": "2026-12-18"
     },
     {
-      "profile_id": 3034651,
-      "tag": "KinG of QUILLA",
-      "cur_1v1": 1857,
-      "max_1v1": 2035,
-      "cur_tg": 1507,
-      "max_tg": 1657,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528513008,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4234652,
       "tag": "_The_Oldergold",
       "cur_1v1": 1856,
@@ -232,6 +217,21 @@
       "max_tg": 1719,
       "last_1v1": "2026-12-14",
       "last_tg": "2026-12-15"
+    },
+    {
+      "profile_id": 3034651,
+      "tag": "KinG of QUILLA",
+      "cur_1v1": 1854,
+      "max_1v1": 2035,
+      "cur_tg": 1507,
+      "max_tg": 1657,
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528514134,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     }
   ],
   "show_top": 15
