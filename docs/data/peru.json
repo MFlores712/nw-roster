@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-18T03:45:14Z",
+  "updated_at": "2026-12-18T03:50:23Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -88,17 +88,12 @@
     {
       "profile_id": 3244108,
       "tag": "Legendario",
-      "cur_1v1": 2071,
+      "cur_1v1": 2084,
       "max_1v1": 2174,
       "cur_tg": 1634,
       "max_tg": 1834,
-      "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 528498903,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 1359694,
@@ -136,7 +131,12 @@
       "cur_tg": 1827,
       "max_tg": 1840,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-09-24"
+      "last_1v1": "2026-09-24",
+      "live": {
+        "match": 528502813,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13518993,
@@ -194,7 +194,13 @@
       "cur_tg": 1812,
       "max_tg": 1856,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-17"
+      "last_1v1": "2026-12-17",
+      "live": {
+        "match": 528502813,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "CTM | Lelouch Jogo Bonito"
+      }
     },
     {
       "profile_id": 4210400,
@@ -216,7 +222,12 @@
       "cur_tg": 1510,
       "max_tg": 1608,
       "last_1v1": "2026-09-19",
-      "last_tg": "2026-12-18"
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528502813,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 3034651,
