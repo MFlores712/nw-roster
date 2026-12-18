@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-18T01:40:15Z",
+  "updated_at": "2026-12-18T01:43:20Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -155,6 +155,22 @@
       "last_tg": "2026-12-16"
     },
     {
+      "profile_id": 5981761,
+      "tag": "Alexander the conqueror",
+      "clan": "AiM",
+      "cur_1v1": 1796,
+      "max_1v1": 1903,
+      "cur_tg": 1474,
+      "max_tg": 1630,
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528483569,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 12722189,
       "tag": "PEGASO",
       "clan": "CLB",
@@ -174,22 +190,6 @@
       "max_tg": 1870,
       "last_tg": "2026-12-16",
       "last_1v1": "2026-12-06"
-    },
-    {
-      "profile_id": 5981761,
-      "tag": "Alexander the conqueror",
-      "clan": "AiM",
-      "cur_1v1": 1777,
-      "max_1v1": 1903,
-      "cur_tg": 1474,
-      "max_tg": 1630,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528480447,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 12930522,
