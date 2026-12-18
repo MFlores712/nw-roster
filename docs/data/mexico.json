@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-18T02:20:14Z",
+  "updated_at": "2026-12-18T02:25:13Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -431,6 +431,17 @@
       "last_tg": "2026-12-16"
     },
     {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 2026,
+      "max_1v1": 2115,
+      "cur_tg": 1776,
+      "max_tg": 1820,
+      "last_tg": "2026-12-15",
+      "last_1v1": "2026-12-18"
+    },
+    {
       "profile_id": 2291749,
       "tag": "Biner",
       "cur_1v1": 2023,
@@ -452,22 +463,6 @@
       "last_tg": "2026-11-24"
     },
     {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 2013,
-      "max_1v1": 2115,
-      "cur_tg": 1776,
-      "max_tg": 1820,
-      "last_tg": "2026-12-15",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 528485768,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 3254820,
       "tag": "__Chino",
       "cur_1v1": 2001,
@@ -483,15 +478,10 @@
       "clan": "VL",
       "cur_1v1": 2000,
       "max_1v1": 2000,
-      "cur_tg": 1657,
+      "cur_tg": 1645,
       "max_tg": 1865,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-11-25",
-      "live": {
-        "match": 528486948,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-25"
     },
     {
       "profile_id": 6501299,
@@ -600,13 +590,7 @@
       "cur_tg": 1867,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528485218,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "EXILE | Don MessiRonaldo"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 12472496,
