@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-18T02:55:15Z",
+  "updated_at": "2026-12-18T03:00:19Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -110,7 +110,13 @@
       "cur_tg": 1850,
       "max_tg": 1893,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 528495304,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "NuMa | Paradox"
+      }
     },
     {
       "profile_id": 5368998,
