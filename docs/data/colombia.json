@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-18T01:45:15Z",
+  "updated_at": "2026-12-18T01:50:10Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:19Z",
     "ranks": {
@@ -110,7 +110,13 @@
       "cur_tg": 1850,
       "max_tg": 1893,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 528484352,
+        "game": "1v1 Empire Wars",
+        "format": "1v1",
+        "account": "NuMa | Toth"
+      }
     },
     {
       "profile_id": 5368998,
