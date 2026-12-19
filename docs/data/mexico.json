@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T01:45:15Z",
+  "updated_at": "2026-12-19T01:50:28Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -137,22 +137,6 @@
       "last_tg": "2026-12-16"
     },
     {
-      "profile_id": 12723994,
-      "tag": "PuNii",
-      "clan": "VENÓN",
-      "cur_1v1": 2415,
-      "max_1v1": 2415,
-      "cur_tg": 1915,
-      "max_tg": 1959,
-      "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-18",
-      "live": {
-        "match": 528696690,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2598146,
       "tag": "SiNisTeR",
       "clan": "VENÓN",
@@ -162,6 +146,22 @@
       "max_tg": 2242,
       "last_tg": "2026-12-13",
       "last_1v1": "2026-10-31"
+    },
+    {
+      "profile_id": 12723994,
+      "tag": "PuNii",
+      "clan": "VENÓN",
+      "cur_1v1": 2405,
+      "max_1v1": 2415,
+      "cur_tg": 1915,
+      "max_tg": 1959,
+      "last_tg": "2026-12-01",
+      "last_1v1": "2026-12-19",
+      "live": {
+        "match": 528699163,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2295504,
@@ -568,7 +568,13 @@
       "cur_tg": 1854,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-18"
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528699459,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "EXILE | Don MessiRonaldo"
+      }
     },
     {
       "profile_id": 12472496,
