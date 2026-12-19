@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T01:10:13Z",
+  "updated_at": "2026-12-19T01:15:15Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -268,7 +268,7 @@
       "clan": "nW",
       "cur_1v1": 2254,
       "max_1v1": 2348,
-      "cur_tg": 1902,
+      "cur_tg": 1918,
       "max_tg": 1933,
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-19"
@@ -336,13 +336,7 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 528692513,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1947348,
@@ -574,7 +568,13 @@
       "cur_tg": 1854,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-18"
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528693676,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "EXILE | Don MessiRonaldo"
+      }
     },
     {
       "profile_id": 12472496,
@@ -596,7 +596,12 @@
       "cur_tg": 1718,
       "max_tg": 1737,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18"
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528693461,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 233625,
