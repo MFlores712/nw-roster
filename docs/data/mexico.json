@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T02:40:12Z",
+  "updated_at": "2026-12-19T02:45:29Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -346,7 +346,13 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 528708678,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "SynfonY17"
+      }
     },
     {
       "profile_id": 1947348,
@@ -470,7 +476,12 @@
       "cur_tg": 1658,
       "max_tg": 1865,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 528708145,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 6501299,
@@ -635,7 +646,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 528707944,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]BetoxAOE"
+      }
     }
   ],
   "show_top": 45,
