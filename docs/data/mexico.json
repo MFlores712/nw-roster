@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T20:00:30Z",
+  "updated_at": "2026-12-19T20:05:14Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -271,7 +271,12 @@
       "cur_tg": 1984,
       "max_tg": 2050,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-19"
+      "last_tg": "2026-12-19",
+      "live": {
+        "match": 528877414,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 4412109,
@@ -457,15 +462,10 @@
       "clan": "VL",
       "cur_1v1": 2000,
       "max_1v1": 2000,
-      "cur_tg": 1640,
+      "cur_tg": 1656,
       "max_tg": 1865,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-11-25",
-      "live": {
-        "match": 528874090,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_1v1": "2026-11-25"
     },
     {
       "profile_id": 6501299,
@@ -486,7 +486,12 @@
       "cur_tg": 1638,
       "max_tg": 1689,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-16"
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 528878010,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13192381,
@@ -559,15 +564,10 @@
       "clan": "KH",
       "cur_1v1": 1921,
       "max_1v1": 2060,
-      "cur_tg": 1775,
+      "cur_tg": 1767,
       "max_tg": 1813,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-19",
-      "live": {
-        "match": 528872872,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_1v1": "2026-12-19"
     },
     {
       "profile_id": 324005,
