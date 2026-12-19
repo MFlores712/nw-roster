@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T20:05:14Z",
+  "updated_at": "2026-12-19T20:10:14Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -236,22 +236,6 @@
       "last_tg": "2026-12-19"
     },
     {
-      "profile_id": 914665,
-      "tag": "Caguamas",
-      "clan": "nW",
-      "cur_1v1": 2274,
-      "max_1v1": 2289,
-      "cur_tg": 1905,
-      "max_tg": 2024,
-      "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 528872945,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13138746,
       "tag": "FraKTal_Black",
       "clan": "hK",
@@ -261,6 +245,17 @@
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
       "last_tg": "2026-12-18"
+    },
+    {
+      "profile_id": 914665,
+      "tag": "Caguamas",
+      "clan": "nW",
+      "cur_1v1": 2252,
+      "max_1v1": 2289,
+      "cur_tg": 1905,
+      "max_tg": 2024,
+      "last_1v1": "2026-12-19",
+      "last_tg": "2026-12-19"
     },
     {
       "profile_id": 757886,
@@ -279,6 +274,16 @@
       }
     },
     {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2236,
+      "max_1v1": 2353,
+      "cur_tg": 1940,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-19",
+      "last_tg": "2026-12-17"
+    },
+    {
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
@@ -288,21 +293,6 @@
       "max_tg": 2142,
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-19"
-    },
-    {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2227,
-      "max_1v1": 2353,
-      "cur_tg": 1940,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528876934,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 310739,
@@ -465,7 +455,12 @@
       "cur_tg": 1656,
       "max_tg": 1865,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 528879386,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 6501299,
