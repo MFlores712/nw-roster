@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T04:30:17Z",
+  "updated_at": "2026-12-19T04:35:29Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -107,17 +107,12 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2605,
+      "cur_1v1": 2590,
       "max_1v1": 2703,
       "cur_tg": 2133,
       "max_tg": 2254,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528721630,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 401359,
@@ -289,7 +284,7 @@
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-11",
       "live": {
-        "match": 528722997,
+        "match": 528725642,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -377,22 +372,6 @@
       "last_tg": "2026-12-15"
     },
     {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 2063,
-      "max_1v1": 2115,
-      "cur_tg": 1776,
-      "max_tg": 1820,
-      "last_tg": "2026-12-15",
-      "last_1v1": "2026-12-19",
-      "live": {
-        "match": 528720745,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 400111,
       "tag": "Mibel",
       "clan": "VL",
@@ -402,6 +381,17 @@
       "max_tg": 1919,
       "last_1v1": "2026-06-27",
       "last_tg": "2026-12-15"
+    },
+    {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 2051,
+      "max_1v1": 2115,
+      "cur_tg": 1776,
+      "max_tg": 1820,
+      "last_tg": "2026-12-15",
+      "last_1v1": "2026-12-19"
     },
     {
       "profile_id": 1261126,
@@ -476,12 +466,7 @@
       "cur_tg": 1640,
       "max_tg": 1865,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-11-25",
-      "live": {
-        "match": 528721535,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-11-25"
     },
     {
       "profile_id": 6501299,
