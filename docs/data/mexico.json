@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T02:50:12Z",
+  "updated_at": "2026-12-19T02:55:11Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -85,17 +85,12 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2658,
+      "cur_1v1": 2659,
       "max_1v1": 2703,
       "cur_tg": 2133,
       "max_tg": 2254,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528707251,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-19",
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 13099159,
@@ -235,6 +230,17 @@
       "last_1v1": "2026-12-19"
     },
     {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2275,
+      "max_1v1": 2348,
+      "cur_tg": 1922,
+      "max_tg": 1933,
+      "last_1v1": "2026-12-19",
+      "last_tg": "2026-12-19"
+    },
+    {
       "profile_id": 914665,
       "tag": "Caguamas",
       "clan": "nW",
@@ -255,22 +261,6 @@
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
       "last_tg": "2026-12-18"
-    },
-    {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2254,
-      "max_1v1": 2348,
-      "cur_tg": 1922,
-      "max_tg": 1933,
-      "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 528706412,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 310739,
