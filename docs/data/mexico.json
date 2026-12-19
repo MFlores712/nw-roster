@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T22:30:15Z",
+  "updated_at": "2026-12-19T22:45:13Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -112,13 +112,7 @@
       "cur_tg": 2133,
       "max_tg": 2254,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528907858,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Winter"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 401359,
@@ -557,21 +551,6 @@
       "last_1v1": "2026-12-19"
     },
     {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1919,
-      "max_1v1": 2078,
-      "cur_tg": 1695,
-      "max_tg": 1755,
-      "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 528903628,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 324005,
       "tag": "Zko",
       "clan": "VN",
@@ -592,6 +571,21 @@
       "max_tg": 1824,
       "last_tg": "2026-12-18",
       "last_1v1": "2026-10-16"
+    },
+    {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1901,
+      "max_1v1": 2078,
+      "cur_tg": 1695,
+      "max_tg": 1755,
+      "last_1v1": "2026-12-19",
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 528912742,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13241217,
