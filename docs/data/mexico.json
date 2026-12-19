@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T05:20:21Z",
+  "updated_at": "2026-12-19T05:30:15Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -299,14 +299,14 @@
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
-      "cur_1v1": 2194,
+      "cur_1v1": 2209,
       "max_1v1": 2365,
       "cur_tg": 1921,
       "max_tg": 2142,
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-16",
       "live": {
-        "match": 528729696,
+        "match": 528733028,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -620,7 +620,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 528730169,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]BetoxAOE"
+      }
     }
   ],
   "show_top": 45,
