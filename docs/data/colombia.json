@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-19T01:20:15Z",
+  "updated_at": "2026-12-19T01:25:16Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -64,14 +64,14 @@
       "clan": "NuMa",
       "cur_1v1": 2181,
       "max_1v1": 2193,
-      "cur_tg": 1712,
+      "cur_tg": 1700,
       "max_tg": 1772,
       "last_1v1": "2026-12-18",
       "last_tg": "2026-12-19",
       "live": {
-        "match": 528690956,
-        "game": "Team Random Map",
-        "format": "2v2"
+        "match": 528695293,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
@@ -115,28 +115,17 @@
       "cur_tg": 1850,
       "max_tg": 1893,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-11-25",
-      "live": {
-        "match": 528693130,
-        "game": "Team Random Map",
-        "format": "2v2",
-        "account": "NuMa | Paradox"
-      }
+      "last_1v1": "2026-11-25"
     },
     {
       "profile_id": 5368998,
       "tag": "El ñiño",
       "cur_1v1": 1960,
       "max_1v1": 2011,
-      "cur_tg": 1675,
+      "cur_tg": 1693,
       "max_tg": 1975,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-18",
-      "live": {
-        "match": 528693130,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_1v1": "2026-12-18"
     },
     {
       "profile_id": 2479622,
@@ -187,15 +176,10 @@
       "clan": "CLB",
       "cur_1v1": 1795,
       "max_1v1": 1889,
-      "cur_tg": 1680,
+      "cur_tg": 1665,
       "max_tg": 1855,
       "last_1v1": "2026-12-06",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 528693130,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-19"
     },
     {
       "profile_id": 10733016,
