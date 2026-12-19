@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T18:40:31Z",
+  "updated_at": "2026-12-19T18:50:16Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -228,13 +228,7 @@
       "cur_tg": 1670,
       "max_tg": 1670,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-19",
-      "live": {
-        "match": 528844408,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "emmanueldltq08"
-      }
+      "last_1v1": "2026-12-19"
     },
     {
       "profile_id": 3816609,
@@ -285,15 +279,10 @@
       "clan": "VN",
       "cur_1v1": 2248,
       "max_1v1": 2301,
-      "cur_tg": 1974,
+      "cur_tg": 1979,
       "max_tg": 2050,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 528858855,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-19"
     },
     {
       "profile_id": 4412109,
@@ -579,7 +568,12 @@
       "cur_tg": 1775,
       "max_tg": 1813,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 528861363,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 324005,
