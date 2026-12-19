@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T02:35:13Z",
+  "updated_at": "2026-12-19T02:40:12Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -90,7 +90,12 @@
       "cur_tg": 2133,
       "max_tg": 2254,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18"
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528707251,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13099159,
@@ -220,6 +225,16 @@
       "last_tg": "2026-12-13"
     },
     {
+      "profile_id": 5803221,
+      "tag": "Mahmoud Ahmadinejad",
+      "cur_1v1": 2278,
+      "max_1v1": 2296,
+      "cur_tg": 1670,
+      "max_tg": 1670,
+      "last_tg": "2026-12-18",
+      "last_1v1": "2026-12-19"
+    },
+    {
       "profile_id": 914665,
       "tag": "Caguamas",
       "clan": "nW",
@@ -229,21 +244,6 @@
       "max_tg": 2024,
       "last_1v1": "2026-12-06",
       "last_tg": "2026-12-15"
-    },
-    {
-      "profile_id": 5803221,
-      "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2272,
-      "max_1v1": 2296,
-      "cur_tg": 1670,
-      "max_tg": 1670,
-      "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-19",
-      "live": {
-        "match": 528705702,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13138746,
@@ -346,13 +346,7 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 528702643,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1947348,
@@ -473,15 +467,10 @@
       "clan": "VL",
       "cur_1v1": 2000,
       "max_1v1": 2000,
-      "cur_tg": 1645,
+      "cur_tg": 1658,
       "max_tg": 1865,
-      "last_tg": "2026-12-18",
-      "last_1v1": "2026-11-25",
-      "live": {
-        "match": 528703677,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-19",
+      "last_1v1": "2026-11-25"
     },
     {
       "profile_id": 6501299,

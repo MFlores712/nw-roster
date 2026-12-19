@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-19T02:35:13Z",
+  "updated_at": "2026-12-19T02:40:12Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -121,14 +121,14 @@
     {
       "profile_id": 5368998,
       "tag": "El ñiño",
-      "cur_1v1": 1953,
+      "cur_1v1": 1931,
       "max_1v1": 2011,
       "cur_tg": 1693,
       "max_tg": 1975,
       "last_tg": "2026-12-19",
       "last_1v1": "2026-12-19",
       "live": {
-        "match": 528704955,
+        "match": 528707530,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -174,7 +174,12 @@
       "cur_tg": 1459,
       "max_tg": 1630,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-19"
+      "last_tg": "2026-12-19",
+      "live": {
+        "match": 528707233,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12722189,
