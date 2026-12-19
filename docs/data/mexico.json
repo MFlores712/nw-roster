@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-18T23:55:13Z",
+  "updated_at": "2026-12-19T00:20:14Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -258,6 +258,17 @@
       "last_tg": "2026-12-18"
     },
     {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2254,
+      "max_1v1": 2348,
+      "cur_tg": 1898,
+      "max_tg": 1933,
+      "last_1v1": "2026-12-19",
+      "last_tg": "2026-12-18"
+    },
+    {
       "profile_id": 757886,
       "tag": "DarK_KnighT_",
       "clan": "VN",
@@ -267,22 +278,6 @@
       "max_tg": 2050,
       "last_1v1": "2026-12-12",
       "last_tg": "2026-12-18"
-    },
-    {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2236,
-      "max_1v1": 2348,
-      "cur_tg": 1898,
-      "max_tg": 1933,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528682186,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 9031952,
@@ -563,13 +558,7 @@
       "cur_tg": 1854,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528680389,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "EXILE | Don MessiRonaldo"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 12472496,
