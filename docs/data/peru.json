@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-19T03:40:14Z",
+  "updated_at": "2026-12-19T03:45:12Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -53,15 +53,10 @@
       "clan": "LE",
       "cur_1v1": 2445,
       "max_1v1": 2522,
-      "cur_tg": 1843,
+      "cur_tg": 1848,
       "max_tg": 1945,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528712659,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-19"
     },
     {
       "profile_id": 4706179,
@@ -115,7 +110,13 @@
       "cur_tg": 2037,
       "max_tg": 2037,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-12-05"
+      "last_tg": "2026-12-05",
+      "live": {
+        "match": 528718026,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "CL_lorecs_diavlo"
+      }
     },
     {
       "profile_id": 6090060,
@@ -177,13 +178,7 @@
       "cur_tg": 1812,
       "max_tg": 1856,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-17",
-      "live": {
-        "match": 528703916,
-        "game": "Unranked",
-        "format": "FFA",
-        "account": "CTM | Lelouch Jogo Bonito"
-      }
+      "last_1v1": "2026-12-17"
     },
     {
       "profile_id": 4210400,
@@ -240,12 +235,7 @@
       "cur_tg": 1509,
       "max_tg": 1630,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528703916,
-        "game": "Unranked",
-        "format": "FFA"
-      }
+      "last_tg": "2026-12-17"
     }
   ],
   "show_top": 15
