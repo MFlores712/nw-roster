@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-19T18:20:15Z",
+  "updated_at": "2026-12-19T18:40:31Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -123,15 +123,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1784,
+      "cur_tg": 1794,
       "max_tg": 1883,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 528846962,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 13518993,
@@ -178,13 +173,7 @@
       "cur_tg": 1812,
       "max_tg": 1856,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-17",
-      "live": {
-        "match": 528855022,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | Lelouch Jogo Bonito"
-      }
+      "last_1v1": "2026-12-17"
     },
     {
       "profile_id": 4210400,
