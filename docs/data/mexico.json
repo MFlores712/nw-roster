@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T21:05:30Z",
+  "updated_at": "2026-12-19T21:10:28Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -112,7 +112,13 @@
       "cur_tg": 2133,
       "max_tg": 2254,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-18"
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528892210,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Winter"
+      }
     },
     {
       "profile_id": 401359,
@@ -341,7 +347,13 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 528892896,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "SynfonY17"
+      }
     },
     {
       "profile_id": 1947348,
