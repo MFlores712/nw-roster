@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-19T03:40:14Z",
+  "updated_at": "2026-12-19T03:50:14Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -42,15 +42,10 @@
       "clan": "nW",
       "cur_1v1": 2364,
       "max_1v1": 2495,
-      "cur_tg": 1922,
+      "cur_tg": 1901,
       "max_tg": 1945,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 528711034,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-19"
     },
     {
       "profile_id": 6838238,
@@ -152,13 +147,7 @@
       "cur_tg": 1871,
       "max_tg": 1871,
       "last_tg": "2026-11-14",
-      "last_1v1": "2026-11-23",
-      "live": {
-        "match": 528712247,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Tintin"
-      }
+      "last_1v1": "2026-11-23"
     },
     {
       "profile_id": 1062980,
