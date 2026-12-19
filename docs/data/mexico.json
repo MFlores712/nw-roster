@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T03:15:14Z",
+  "updated_at": "2026-12-19T03:20:14Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -361,22 +361,6 @@
       "last_tg": "2026-11-22"
     },
     {
-      "profile_id": 358501,
-      "tag": "El Claut_One",
-      "clan": "VENÓN",
-      "cur_1v1": 2079,
-      "max_1v1": 2115,
-      "cur_tg": 1776,
-      "max_tg": 1820,
-      "last_tg": "2026-12-15",
-      "last_1v1": "2026-12-19",
-      "live": {
-        "match": 528709347,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13215279,
       "tag": "GO1_mx",
       "clan": "MZTK",
@@ -386,6 +370,17 @@
       "max_tg": 1860,
       "last_1v1": "2026-11-25",
       "last_tg": "2026-12-15"
+    },
+    {
+      "profile_id": 358501,
+      "tag": "El Claut_One",
+      "clan": "VENÓN",
+      "cur_1v1": 2063,
+      "max_1v1": 2115,
+      "cur_tg": 1776,
+      "max_tg": 1820,
+      "last_tg": "2026-12-15",
+      "last_1v1": "2026-12-19"
     },
     {
       "profile_id": 400111,
@@ -579,13 +574,7 @@
       "cur_tg": 1854,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528710653,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "EXILE | Don MessiRonaldo"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 12472496,
