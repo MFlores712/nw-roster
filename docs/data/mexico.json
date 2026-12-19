@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T20:25:18Z",
+  "updated_at": "2026-12-19T20:29:41Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -630,7 +630,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 528883163,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "[GDL]BetoxAOE"
+      }
     }
   ],
   "show_top": 45,
