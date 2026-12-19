@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2026-12-19T23:10:16Z",
+  "updated_at": "2026-12-19T23:30:16Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -64,33 +64,23 @@
       "profile_id": 1359694,
       "tag": "AtilA",
       "country": "Peru",
-      "cur_1v1": 2061,
+      "cur_1v1": 2076,
       "max_1v1": 2123,
       "cur_tg": 1602,
       "max_tg": 1670,
       "last_tg": "2026-12-17",
-      "last_1v1": "2026-12-17",
-      "live": {
-        "match": 528917297,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-19"
     },
     {
       "profile_id": 2934597,
       "tag": "Sgt.Pepper",
       "country": "Mexico",
-      "cur_1v1": 2030,
+      "cur_1v1": 2015,
       "max_1v1": 2210,
       "cur_tg": 1729,
       "max_tg": 1747,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 528917297,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-24"
     },
     {
       "profile_id": 2876835,
