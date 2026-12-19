@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T18:05:13Z",
+  "updated_at": "2026-12-19T18:20:15Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -101,7 +101,13 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 528855034,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "VENÓN | Mauricio"
+      }
     },
     {
       "profile_id": 2920057,
@@ -554,15 +560,10 @@
       "clan": "MZTK",
       "cur_1v1": 1927,
       "max_1v1": 1993,
-      "cur_tg": 1715,
+      "cur_tg": 1728,
       "max_tg": 1858,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 528847475,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-19"
     },
     {
       "profile_id": 4764520,
