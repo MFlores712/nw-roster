@@ -1,6 +1,6 @@
 # Linked accounts
 
-Generated 2026-12-18T14:00:18Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
+Generated 2026-12-19T14:00:17Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
 Used to show players LIVE when they play on any of their accounts. Ratings are RM 1v1.
 
 ## new Wave
@@ -26,7 +26,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | Ux Uzzi | Uzzi (2438), Metapod (—), Combi / Maruri (2364), 7Swords (—), Floki (—), Combi / 7Swords (2285), _Iridium_ (—), Maruri (—), El_Chompiras (—), Incadescence (1854), Reptar (1686, 2 links away) |
 | VENÓN Miauricio | xboxyyds8966 (—), [GDL] Chuchito (646), IranX (—), Mau AE1313 (—), DiscipuloDeSoldaditoDePlomo (1771), VENÓN / Mauricio (2523), Papa de Botzanga (—), Mauricioae13 (—), [GDL] Chuchito (—) |
 | VENÓN EnvyZ | S1mulated w (2213), KH / Murdock (2033) |
-| hK Hostión | Warlock_Ndk (2270) |
+| hK Hostión | Warlock_Ndk (2258) |
 | hK Keno_ | Ideas.Necias (2073), _Siesta (—), Stevenash_ (2429), hK / Siesta (2471), hK / RanDoM (2445) |
 | hK Imfury_ | _Imfury_ (2237), The_Fury (2371) |
 | VENÓN MrOsoVC8 | Combi / Noob (1987), Discipulo de eL / Bicho (2134), FlagPlayer (705), Danyselacome (2140), FanDelPerrubis (1947), babababa (2056) |
@@ -41,7 +41,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | Sgt.Pepper | Hozmi (2160) |
 | Abejorro | El_Abejorro (1609), Benito Juárez (—), Benito Camelo (—), nW / Obsidian Dragon (1933) |
 | hK FraKTal_Black | Chapulin Colorado (2151) |
-| Ux Chimtzin | Chimirindo (2070) |
+| Ux Chimtzin | Chimirindo (2063) |
 | VENÓN El Claut_One | VENÓN / PARZIVAL (1733) |
 | ShutAzarquay | — |
 | themariach1 | SmartIgZ (2149), ZacK (1945), NobuNaga (1985), Hyohon (—) |
@@ -55,7 +55,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | KH BooMBastic_ | hK / Charles Martel (1543) |
 | SotC PerezPodrido | — |
 | __Chino | — |
-| CL SynfonY | SynfonY (1949), The_Godfather (1648, 2 links away), Combi / Volker (1654, 2 links away), SynfonY__ (2100, 2 links away), SynfonY17 (1750, 2 links away) |
+| CL SynfonY | SynfonY (1949), The_Godfather (1648, 2 links away), Combi / Volker (1654, 2 links away), SynfonY__ (2100, 2 links away), SynfonY17 (1811, 2 links away) |
 | hK HGB | HelloGoodBye_ (1997) |
 | VENÓN PuNii | VENÓN / Aweonao Qliao (2009), ERICH VON MANSTEIN (1856, 2 links away), Parcero Erotico (2034, 2 links away), ReBeL_Roshi (—, 2 links away), [5oy] RockLee_ (—, 2 links away), GaiSensei (1341, 2 links away), PIKACHU95 (973, 2 links away), OmegaFC (1232, 2 links away), VENÓN / FRIDOTA (2041, 2 links away), VENÓN / seemylame (2031, 2 links away), ElMiauricho (2035, 2 links away) |
 | Mahmoud Ahmadinejad | emmanueldltq08 (1480) |
@@ -77,11 +77,11 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 |---|---|
 | Ux Ozone | Marcus Fenix (—), O3 (2123), DS_Negan (—) |
 | Manuel | — |
-| NuMa AngelR | monroyjohan29 (—), [NuMa] MancoFarfan (1340), Xever Clan de Hpts (1427), NuMa / AngelR2 (2382), NuMa / Empire (1747, 2 links away), VoyMeta (1568, 3 links away) |
+| NuMa AngelR | monroyjohan29 (—), [NuMa] MancoFarfan (1340), Xever Clan de Hpts (1427), NuMa / AngelR2 (2382), NuMa / Empire (1731, 2 links away), VoyMeta (1568, 3 links away) |
 | VL Tou | Retember (2015), Seteada Remix (1503, 2 links away) |
 | JOLIAT | Alvaro_Uribest (1931), Man_at_Laptop (2049) |
 | NuMa OliverAtom | Voywall (1859) |
-| FMG KauTrEnS | DkT / HuecoYoruga (1710), KaUTreNS (1812), El Chanchullero (1769) |
+| FMG KauTrEnS | DkT / HuecoYoruga (1710), KaUTreNS (1812), El Chanchullero (1813) |
 | VLC DeaH | VLC / 3L0Ki (1795), RamZú (1704) |
 | VENÓN Nicky | [GDL] Capitan Nicky (1824) |
 | El ñiño | — |
@@ -112,6 +112,6 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | _The_Oldergold | — |
 | LE Dia franptom | LE / Emaxcito2 (1949), LE/ valx1111 (—) |
 | KinG of QUILLA | — |
-| CTM Pentrus | EXILE / lopy32 (712), CTM / VaccumDestroyer (1715), alexandra1845 (—), levatoan96 (—) |
+| CTM VaccumDestroyer | EXILE / lopy32 (712), CTM / VaccumDestroyer (1715), alexandra1845 (—), levatoan96 (—) |
 | HR RH | HR PUGRRITO (2124), Mini pug (1572, 2 links away), Panini (—, 2 links away), BACHIRA (1505, 2 links away), PN / FULL DEFEND (1800, 2 links away), Andreu pero sin manos (1823, 2 links away), Susy Diaz (1601, 2 links away), Ceviche de elite (1838, 2 links away), Pugrrito (2008, 2 links away), HR SHOKO (2076, 2 links away) |
 | LE La vacuna del dengue | julio123 (—) |
