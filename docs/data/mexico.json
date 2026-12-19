@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-19T01:35:12Z",
+  "updated_at": "2026-12-19T01:37:09Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:18Z",
     "ranks": {
@@ -183,7 +183,12 @@
       "cur_tg": 1840,
       "max_tg": 1974,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-18"
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528697401,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 312774,
@@ -241,22 +246,6 @@
       "last_1v1": "2026-12-19"
     },
     {
-      "profile_id": 310739,
-      "tag": "Hostión",
-      "clan": "hK",
-      "cur_1v1": 2264,
-      "max_1v1": 2484,
-      "cur_tg": 1807,
-      "max_tg": 1959,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 528693373,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13138746,
       "tag": "FraKTal_Black",
       "clan": "hK",
@@ -282,6 +271,17 @@
         "game": "Team Random Map",
         "format": "2v2"
       }
+    },
+    {
+      "profile_id": 310739,
+      "tag": "Hostión",
+      "clan": "hK",
+      "cur_1v1": 2250,
+      "max_1v1": 2484,
+      "cur_tg": 1807,
+      "max_tg": 1959,
+      "last_1v1": "2026-12-19",
+      "last_tg": "2026-12-11"
     },
     {
       "profile_id": 757886,
