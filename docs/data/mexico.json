@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T15:55:12Z",
+  "updated_at": "2026-12-20T16:05:14Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -226,6 +226,17 @@
       "last_tg": "2026-12-19"
     },
     {
+      "profile_id": 914665,
+      "tag": "Caguamas",
+      "clan": "nW",
+      "cur_1v1": 2267,
+      "max_1v1": 2289,
+      "cur_tg": 1905,
+      "max_tg": 2024,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-12-19"
+    },
+    {
       "profile_id": 13138746,
       "tag": "FraKTal_Black",
       "clan": "hK",
@@ -235,22 +246,6 @@
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
       "last_tg": "2026-12-20"
-    },
-    {
-      "profile_id": 914665,
-      "tag": "Caguamas",
-      "clan": "nW",
-      "cur_1v1": 2259,
-      "max_1v1": 2289,
-      "cur_tg": 1905,
-      "max_tg": 2024,
-      "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529071358,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4412109,
@@ -479,7 +474,7 @@
       "last_1v1": "2026-10-25",
       "last_tg": "2026-12-13",
       "live": {
-        "match": 529070191,
+        "match": 529074283,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "jax_teller"
