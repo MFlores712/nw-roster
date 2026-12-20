@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T05:50:16Z",
+  "updated_at": "2026-12-20T05:55:13Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -588,6 +588,16 @@
       "last_1v1": "2026-10-16"
     },
     {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1875,
+      "max_1v1": 2078,
+      "cur_tg": 1695,
+      "max_tg": 1755,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-12-13"
+    },
+    {
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
@@ -597,21 +607,6 @@
       "max_tg": 1737,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-18"
-    },
-    {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1864,
-      "max_1v1": 2078,
-      "cur_tg": 1695,
-      "max_tg": 1755,
-      "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 528976933,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 233625,
