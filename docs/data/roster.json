@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2026-12-20T17:40:29Z",
+  "updated_at": "2026-12-20T17:45:13Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -52,7 +52,13 @@
       "cur_tg": 1905,
       "max_tg": 2024,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-19"
+      "last_tg": "2026-12-19",
+      "live": {
+        "match": 529095198,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "nW | Cawi"
+      }
     },
     {
       "profile_id": 1359694,
