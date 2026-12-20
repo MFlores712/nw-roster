@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T21:10:13Z",
+  "updated_at": "2026-12-20T21:15:28Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -92,12 +92,12 @@
       "clan": "Ux",
       "cur_1v1": 2652,
       "max_1v1": 2658,
-      "cur_tg": 1794,
+      "cur_tg": 1806,
       "max_tg": 1999,
       "last_1v1": "2026-12-18",
       "last_tg": "2026-12-20",
       "live": {
-        "match": 529135543,
+        "match": 529144458,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -372,12 +372,12 @@
       "clan": "MZTK",
       "cur_1v1": 2073,
       "max_1v1": 2093,
-      "cur_tg": 1736,
+      "cur_tg": 1749,
       "max_tg": 1860,
       "last_1v1": "2026-11-25",
       "last_tg": "2026-12-20",
       "live": {
-        "match": 529135543,
+        "match": 529144458,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -466,7 +466,12 @@
       "cur_tg": 1729,
       "max_tg": 1747,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-11-24"
+      "last_tg": "2026-11-24",
+      "live": {
+        "match": 529144075,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 278380,
@@ -591,7 +596,12 @@
       "cur_tg": 1783,
       "max_tg": 1824,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-10-16"
+      "last_1v1": "2026-10-16",
+      "live": {
+        "match": 529141003,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 467847,
@@ -612,7 +622,12 @@
       "cur_tg": 1702,
       "max_tg": 1737,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529141003,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 233625,
@@ -641,13 +656,7 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03",
-      "live": {
-        "match": 529133535,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL]BetoxAOE"
-      }
+      "last_1v1": "2026-11-03"
     }
   ],
   "show_top": 45,

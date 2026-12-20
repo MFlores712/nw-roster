@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-20T20:45:26Z",
+  "updated_at": "2026-12-20T21:15:28Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -102,6 +102,16 @@
       "last_tg": "2026-12-20"
     },
     {
+      "profile_id": 633255,
+      "tag": "Tempo",
+      "cur_1v1": 2044,
+      "max_1v1": 2177,
+      "cur_tg": 1705,
+      "max_tg": 1843,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-12-20"
+    },
+    {
       "profile_id": 12167914,
       "tag": "lorecs",
       "clan": "CL",
@@ -111,21 +121,6 @@
       "max_tg": 2037,
       "last_1v1": "2026-11-09",
       "last_tg": "2026-12-05"
-    },
-    {
-      "profile_id": 633255,
-      "tag": "Tempo",
-      "cur_1v1": 2033,
-      "max_1v1": 2177,
-      "cur_tg": 1705,
-      "max_tg": 1843,
-      "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529135060,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 6090060,
