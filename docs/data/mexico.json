@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T20:25:14Z",
+  "updated_at": "2026-12-20T20:30:32Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -87,7 +87,7 @@
       "clan": "Ux",
       "cur_1v1": 2652,
       "max_1v1": 2658,
-      "cur_tg": 1809,
+      "cur_tg": 1794,
       "max_tg": 1999,
       "last_1v1": "2026-12-18",
       "last_tg": "2026-12-20",
@@ -342,13 +342,7 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 529130666,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1947348,
@@ -504,7 +498,13 @@
       "cur_tg": 1723,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529132390,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "jax_teller"
+      }
     },
     {
       "profile_id": 1249720,
@@ -571,7 +571,7 @@
       "clan": "MZTK",
       "cur_1v1": 1927,
       "max_1v1": 1993,
-      "cur_tg": 1722,
+      "cur_tg": 1710,
       "max_tg": 1858,
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-20",
