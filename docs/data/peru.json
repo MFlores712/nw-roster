@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-20T01:30:16Z",
+  "updated_at": "2026-12-20T01:35:31Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -230,18 +230,12 @@
       },
       "tag": "VaccumDestroyer",
       "clan": "CTM",
-      "cur_1v1": 1699,
+      "cur_1v1": 1683,
       "max_1v1": 1817,
       "cur_tg": 1509,
       "max_tg": 1630,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528938405,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | VaccumDestroyer"
-      }
+      "last_tg": "2026-12-17"
     }
   ],
   "show_top": 15
