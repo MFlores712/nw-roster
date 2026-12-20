@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2026-12-20T05:20:14Z",
+  "updated_at": "2026-12-20T06:05:14Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -22,15 +22,10 @@
       "country": "Colombia",
       "cur_1v1": 2351,
       "max_1v1": 2495,
-      "cur_tg": 1879,
+      "cur_tg": 1857,
       "max_tg": 1945,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 528975518,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 3816609,
@@ -71,15 +66,10 @@
       "country": "Mexico",
       "cur_1v1": 2094,
       "max_1v1": 2211,
-      "cur_tg": 1799,
+      "cur_tg": 1779,
       "max_tg": 2034,
       "last_1v1": "2026-07-08",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 528975518,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 2876835,
@@ -87,14 +77,14 @@
       "country": "Mexico",
       "cur_1v1": 2004,
       "max_1v1": 2152,
-      "cur_tg": 1769,
+      "cur_tg": 1750,
       "max_tg": 1844,
       "last_1v1": "2026-12-18",
       "last_tg": "2026-12-20",
       "live": {
-        "match": 528975518,
-        "game": "Team Random Map",
-        "format": "4v4"
+        "match": 528981407,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {

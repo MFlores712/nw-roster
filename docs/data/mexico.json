@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T06:00:33Z",
+  "updated_at": "2026-12-20T06:05:14Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -249,7 +249,12 @@
       "cur_tg": 1965,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 528981187,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 914665,
@@ -336,7 +341,13 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 528981187,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "SynfonY__"
+      }
     },
     {
       "profile_id": 1947348,
@@ -344,15 +355,10 @@
       "clan": "nW",
       "cur_1v1": 2094,
       "max_1v1": 2211,
-      "cur_tg": 1799,
+      "cur_tg": 1779,
       "max_tg": 2034,
       "last_1v1": "2026-07-08",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 528975518,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 13215279,
@@ -435,14 +441,14 @@
       "clan": "nW",
       "cur_1v1": 2004,
       "max_1v1": 2152,
-      "cur_tg": 1769,
+      "cur_tg": 1750,
       "max_tg": 1844,
       "last_1v1": "2026-12-18",
       "last_tg": "2026-12-20",
       "live": {
-        "match": 528975518,
-        "game": "Team Random Map",
-        "format": "4v4"
+        "match": 528981407,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
