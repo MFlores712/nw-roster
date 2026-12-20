@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-20T05:05:13Z",
+  "updated_at": "2026-12-20T06:10:26Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -209,7 +209,12 @@
       "cur_tg": 1567,
       "max_tg": 1719,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 528981654,
+        "game": "1v1 Empire Wars",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1865687,
