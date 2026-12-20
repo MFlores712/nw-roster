@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T22:15:14Z",
+  "updated_at": "2026-12-20T22:25:28Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -475,22 +475,6 @@
       "last_1v1": "2026-10-24"
     },
     {
-      "profile_id": 4764520,
-      "tag": "BooMBastic_",
-      "clan": "KH",
-      "cur_1v1": 1971,
-      "max_1v1": 2060,
-      "cur_tg": 1767,
-      "max_tg": 1813,
-      "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529155173,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13192381,
       "tag": "niiino",
       "clan": "VL",
@@ -528,6 +512,17 @@
       "max_tg": 1824,
       "last_tg": "2026-12-17",
       "last_1v1": "2026-10-13"
+    },
+    {
+      "profile_id": 4764520,
+      "tag": "BooMBastic_",
+      "clan": "KH",
+      "cur_1v1": 1950,
+      "max_1v1": 2060,
+      "cur_tg": 1767,
+      "max_tg": 1813,
+      "last_tg": "2026-12-19",
+      "last_1v1": "2026-12-20"
     },
     {
       "profile_id": 3254820,
@@ -581,7 +576,12 @@
       "cur_tg": 1783,
       "max_tg": 1824,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-10-16"
+      "last_1v1": "2026-10-16",
+      "live": {
+        "match": 529158587,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 467847,
