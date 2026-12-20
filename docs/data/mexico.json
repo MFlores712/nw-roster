@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T23:45:24Z",
+  "updated_at": "2026-12-20T23:55:15Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -68,7 +68,12 @@
       "cur_tg": 2152,
       "max_tg": 2169,
       "last_tg": "2026-10-08",
-      "last_1v1": "2026-12-20"
+      "last_1v1": "2026-12-20",
+      "live": {
+        "match": 529174738,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 5984120,
@@ -79,7 +84,12 @@
       "cur_tg": 1838,
       "max_tg": 1885,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-17"
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 529174738,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13099159,
@@ -107,14 +117,14 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2608,
+      "cur_1v1": 2624,
       "max_1v1": 2703,
       "cur_tg": 2126,
       "max_tg": 2254,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-20",
       "live": {
-        "match": 529168914,
+        "match": 529175556,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -292,13 +302,7 @@
       "cur_tg": 1670,
       "max_tg": 1670,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529169303,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "emmanueldltq08"
-      }
+      "last_1v1": "2026-12-20"
     },
     {
       "profile_id": 310739,
@@ -356,22 +360,6 @@
       "last_tg": "2026-12-20"
     },
     {
-      "profile_id": 13215279,
-      "tag": "GO1_mx",
-      "clan": "MZTK",
-      "cur_1v1": 2073,
-      "max_1v1": 2093,
-      "cur_tg": 1787,
-      "max_tg": 1860,
-      "last_1v1": "2026-11-25",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529172492,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 358501,
       "tag": "El Claut_One",
       "clan": "VENÓN",
@@ -381,6 +369,22 @@
       "max_tg": 1820,
       "last_tg": "2026-12-15",
       "last_1v1": "2026-12-19"
+    },
+    {
+      "profile_id": 13215279,
+      "tag": "GO1_mx",
+      "clan": "MZTK",
+      "cur_1v1": 2057,
+      "max_1v1": 2093,
+      "cur_tg": 1787,
+      "max_tg": 1860,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529175811,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 400111,
@@ -415,6 +419,17 @@
       "last_1v1": "2026-03-21"
     },
     {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2040,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-11-24"
+    },
+    {
       "profile_id": 2926018,
       "tag": "PerezPodrido",
       "clan": "SotC",
@@ -435,22 +450,6 @@
       "max_tg": 1844,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-20"
-    },
-    {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2025,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-20",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 529173687,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2291749,
@@ -493,7 +492,12 @@
       "cur_tg": 1767,
       "max_tg": 1813,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-20"
+      "last_1v1": "2026-12-20",
+      "live": {
+        "match": 529175330,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13192381,
@@ -518,6 +522,16 @@
       "last_tg": "2026-12-18"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1957,
+      "max_1v1": 2058,
+      "cur_tg": 1638,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-12-16"
+    },
+    {
       "profile_id": 2986966,
       "tag": "JPGP",
       "clan": "VL",
@@ -527,21 +541,6 @@
       "max_tg": 1824,
       "last_tg": "2026-12-17",
       "last_1v1": "2026-10-13"
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1948,
-      "max_1v1": 2058,
-      "cur_tg": 1638,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 529173092,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 235877,
@@ -574,13 +573,7 @@
       "cur_tg": 1854,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 529169870,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "EXILE | Don MessiRonaldo"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 12472496,
@@ -646,13 +639,7 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03",
-      "live": {
-        "match": 529169680,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL]BetoxAOE"
-      }
+      "last_1v1": "2026-11-03"
     }
   ],
   "show_top": 45,

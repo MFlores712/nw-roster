@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-20T23:45:24Z",
+  "updated_at": "2026-12-20T23:55:15Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -42,12 +42,12 @@
       "tag": "me mordió un deaker",
       "cur_1v1": 2578,
       "max_1v1": 2623,
-      "cur_tg": 1887,
+      "cur_tg": 1897,
       "max_tg": 1946,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-20",
       "live": {
-        "match": 529173572,
+        "match": 529176616,
         "game": "Team Random Map",
         "format": "2v2"
       }
@@ -172,7 +172,13 @@
       "cur_tg": 1812,
       "max_tg": 1856,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-17"
+      "last_1v1": "2026-12-17",
+      "live": {
+        "match": 529174688,
+        "game": "Unranked",
+        "format": "FFA",
+        "account": "CTM | Lelouch Jogo Bonito"
+      }
     },
     {
       "profile_id": 4210400,
@@ -214,7 +220,12 @@
       "cur_tg": 1567,
       "max_tg": 1719,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529175158,
+        "game": "1v1 Empire Wars",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1865687,
