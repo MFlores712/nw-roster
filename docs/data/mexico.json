@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T20:55:13Z",
+  "updated_at": "2026-12-20T21:00:28Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -294,7 +294,7 @@
       "last_tg": "2026-12-18",
       "last_1v1": "2026-12-20",
       "live": {
-        "match": 529137418,
+        "match": 529140123,
         "game": "Team Random Map",
         "format": "4v4",
         "account": "emmanueldltq08"
@@ -342,7 +342,13 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 529140553,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "SynfonY17"
+      }
     },
     {
       "profile_id": 1947348,
@@ -485,6 +491,22 @@
       "last_1v1": "2026-10-24"
     },
     {
+      "profile_id": 4764520,
+      "tag": "BooMBastic_",
+      "clan": "KH",
+      "cur_1v1": 1960,
+      "max_1v1": 2060,
+      "cur_tg": 1767,
+      "max_tg": 1813,
+      "last_tg": "2026-12-19",
+      "last_1v1": "2026-12-20",
+      "live": {
+        "match": 529140449,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 13192381,
       "tag": "niiino",
       "clan": "VL",
@@ -534,22 +556,6 @@
       "last_tg": "2026-12-16"
     },
     {
-      "profile_id": 4764520,
-      "tag": "BooMBastic_",
-      "clan": "KH",
-      "cur_1v1": 1942,
-      "max_1v1": 2060,
-      "cur_tg": 1767,
-      "max_tg": 1813,
-      "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529139774,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -591,12 +597,7 @@
       "cur_tg": 1783,
       "max_tg": 1824,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-10-16",
-      "live": {
-        "match": 529130014,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-10-16"
     },
     {
       "profile_id": 467847,
@@ -617,12 +618,7 @@
       "cur_tg": 1702,
       "max_tg": 1737,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529130014,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 233625,
