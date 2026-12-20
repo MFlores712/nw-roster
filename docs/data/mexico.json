@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T18:45:21Z",
+  "updated_at": "2026-12-20T19:00:19Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -267,13 +267,7 @@
       "cur_tg": 1905,
       "max_tg": 2024,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529100985,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "nW | Cawi"
-      }
+      "last_tg": "2026-12-19"
     },
     {
       "profile_id": 9031952,
@@ -532,7 +526,12 @@
       "cur_tg": 1728,
       "max_tg": 1858,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-19"
+      "last_tg": "2026-12-19",
+      "live": {
+        "match": 529110824,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4764520,
