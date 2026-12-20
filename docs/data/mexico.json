@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T23:30:16Z",
+  "updated_at": "2026-12-20T23:35:13Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -447,6 +447,17 @@
       "last_tg": "2026-12-20"
     },
     {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2025,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-11-24"
+    },
+    {
       "profile_id": 2291749,
       "tag": "Biner",
       "cur_1v1": 2023,
@@ -455,22 +466,6 @@
       "max_tg": 1705,
       "last_1v1": "2026-12-16",
       "last_tg": "2026-11-20"
-    },
-    {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2009,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-20",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 529171046,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 278380,
@@ -551,7 +546,12 @@
       "cur_tg": 1638,
       "max_tg": 1689,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-16"
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 529173092,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 235877,
