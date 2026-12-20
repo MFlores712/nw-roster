@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-20T02:20:34Z",
+  "updated_at": "2026-12-20T02:25:15Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -96,10 +96,10 @@
       "tag": "Legendario",
       "cur_1v1": 2080,
       "max_1v1": 2174,
-      "cur_tg": 1634,
+      "cur_tg": 1643,
       "max_tg": 1834,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-09",
+      "last_tg": "2026-12-20",
       "live": {
         "match": 528945033,
         "game": "Team Random Map",
@@ -220,7 +220,12 @@
       "cur_tg": 1591,
       "max_tg": 1719,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 528948460,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 1865687,
