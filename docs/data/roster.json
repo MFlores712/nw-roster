@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2026-12-20T02:50:13Z",
+  "updated_at": "2026-12-20T02:55:14Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -20,14 +20,14 @@
       "profile_id": 13267917,
       "tag": "Manuel",
       "country": "Colombia",
-      "cur_1v1": 2350,
+      "cur_1v1": 2358,
       "max_1v1": 2495,
       "cur_tg": 1879,
       "max_tg": 1945,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-20",
       "live": {
-        "match": 528950543,
+        "match": 528953469,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -87,15 +87,10 @@
       "country": "Mexico",
       "cur_1v1": 2004,
       "max_1v1": 2152,
-      "cur_tg": 1769,
+      "cur_tg": 1779,
       "max_tg": 1844,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 528951948,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 6501299,
