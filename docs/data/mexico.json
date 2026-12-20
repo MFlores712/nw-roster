@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T15:10:14Z",
+  "updated_at": "2026-12-20T15:15:15Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -248,6 +248,22 @@
       "last_tg": "2026-12-19"
     },
     {
+      "profile_id": 4412109,
+      "tag": "HGB",
+      "clan": "hK",
+      "cur_1v1": 2249,
+      "max_1v1": 2365,
+      "cur_tg": 1923,
+      "max_tg": 2142,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-12-19",
+      "live": {
+        "match": 529063887,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 757886,
       "tag": "DarK_KnighT_",
       "clan": "VN",
@@ -267,22 +283,6 @@
       "max_tg": 1995,
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-19"
-    },
-    {
-      "profile_id": 4412109,
-      "tag": "HGB",
-      "clan": "hK",
-      "cur_1v1": 2230,
-      "max_1v1": 2365,
-      "cur_tg": 1923,
-      "max_tg": 2142,
-      "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529060198,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 5803221,
@@ -477,7 +477,13 @@
       "cur_tg": 1736,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 529062950,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "jax_teller"
+      }
     },
     {
       "profile_id": 1249720,
