@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2026-12-20T04:10:14Z",
+  "updated_at": "2026-12-20T04:50:15Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -25,7 +25,12 @@
       "cur_tg": 1879,
       "max_tg": 1945,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 528970912,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3816609,
@@ -58,12 +63,7 @@
       "cur_tg": 1590,
       "max_tg": 1670,
       "last_tg": "2026-12-20",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 528962514,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-12-20"
     },
     {
       "profile_id": 1947348,
@@ -85,12 +85,7 @@
       "cur_tg": 1762,
       "max_tg": 1844,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 528962514,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 2934597,
@@ -101,12 +96,7 @@
       "cur_tg": 1729,
       "max_tg": 1747,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 528962514,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_tg": "2026-11-24"
     },
     {
       "profile_id": 6501299,
