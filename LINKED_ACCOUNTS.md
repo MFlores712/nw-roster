@@ -1,6 +1,6 @@
 # Linked accounts
 
-Generated 2026-12-19T14:00:17Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
+Generated 2026-12-20T14:00:19Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
 Used to show players LIVE when they play on any of their accounts. Ratings are RM 1v1.
 
 ## new Wave
@@ -64,7 +64,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | Biner | — |
 | VENÓN AsMelodiant | VENÓN / Meliodas (1905) |
 | MZTK Kiss | Kiss (1846), Horseman (1691, 2 links away) |
-| VL niiino | jax_teller (1915), Combi / elseñordeloshelados (1760, 2 links away), Combi / salario_minimo (—, 2 links away), Combi / crack (1679, 2 links away), Combi / niino (1726, 2 links away), VL Niino (1932, 2 links away), V (1832, 2 links away) |
+| VL niiino | jax_teller (1883), Combi / elseñordeloshelados (1760, 2 links away), Combi / salario_minimo (—, 2 links away), Combi / crack (1679, 2 links away), Combi / niino (1726, 2 links away), VL Niino (1932, 2 links away), V (1832, 2 links away) |
 | Ux BlueUltra | — |
 | Ux Nova | — |
 | MooN | Annlost13 (1712), Luna (1644), MooN / Lunatico (1831), al03069175 (1478) |
@@ -78,7 +78,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | Ux Ozone | Marcus Fenix (—), O3 (2123), DS_Negan (—) |
 | Manuel | — |
 | NuMa AngelR | monroyjohan29 (—), [NuMa] MancoFarfan (1340), Xever Clan de Hpts (1427), NuMa / AngelR2 (2382), NuMa / Empire (1731, 2 links away), VoyMeta (1568, 3 links away) |
-| VL Tou | Retember (2015), Seteada Remix (1503, 2 links away) |
+| VL Tou | Retember (2026), Seteada Remix (1503, 2 links away) |
 | JOLIAT | Alvaro_Uribest (1931), Man_at_Laptop (2049) |
 | NuMa OliverAtom | Voywall (1859) |
 | FMG KauTrEnS | DkT / HuecoYoruga (1710), KaUTreNS (1812), El Chanchullero (1813) |
@@ -105,13 +105,13 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | VL Lil Franco | Ferxxo (1998) |
 | LvSP Réyiman | Akira Toreyama (—) |
 | noru | — |
-| CL lorecs | CL_lorecs_diavlo (1986), Di4vl0 (1247), Dratz (1494) |
+| CL lorecs | CL_lorecs_diavlo (1984), Di4vl0 (1247), Dratz (1494) |
 | Legendario | LE / dabighead (2021), Take (1984), Denniz (1971), Igor (1957) |
 | AtilA | AtilA (1831) |
 | Tempo | — |
 | _The_Oldergold | — |
-| LE Dia franptom | LE / Emaxcito2 (1949), LE/ valx1111 (—) |
+| LE Dia franptom | LE / Emaxcito2 (1964), LE/ valx1111 (—) |
 | KinG of QUILLA | — |
-| CTM VaccumDestroyer | EXILE / lopy32 (712), CTM / VaccumDestroyer (1715), alexandra1845 (—), levatoan96 (—) |
+| CTM VaccumDestroyer | EXILE / lopy32 (712), CTM / VaccumDestroyer (1683), alexandra1845 (—), levatoan96 (—) |
 | HR RH | HR PUGRRITO (2124), Mini pug (1572, 2 links away), Panini (—, 2 links away), BACHIRA (1505, 2 links away), PN / FULL DEFEND (1800, 2 links away), Andreu pero sin manos (1823, 2 links away), Susy Diaz (1601, 2 links away), Ceviche de elite (1838, 2 links away), Pugrrito (2008, 2 links away), HR SHOKO (2076, 2 links away) |
 | LE La vacuna del dengue | julio123 (—) |
