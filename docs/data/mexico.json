@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T05:20:14Z",
+  "updated_at": "2026-12-20T05:30:15Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -107,17 +107,12 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2565,
+      "cur_1v1": 2581,
       "max_1v1": 2703,
       "cur_tg": 2133,
       "max_tg": 2254,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528973266,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 401359,
@@ -588,21 +583,6 @@
       "last_1v1": "2026-10-16"
     },
     {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1879,
-      "max_1v1": 2078,
-      "cur_tg": 1695,
-      "max_tg": 1755,
-      "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 528974309,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
@@ -612,6 +592,21 @@
       "max_tg": 1737,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-18"
+    },
+    {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1864,
+      "max_1v1": 2078,
+      "cur_tg": 1695,
+      "max_tg": 1755,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 528976933,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 233625,
