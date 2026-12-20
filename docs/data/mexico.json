@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T20:45:26Z",
+  "updated_at": "2026-12-20T20:50:21Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -292,7 +292,13 @@
       "cur_tg": 1670,
       "max_tg": 1670,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-20"
+      "last_1v1": "2026-12-20",
+      "live": {
+        "match": 529137418,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "emmanueldltq08"
+      }
     },
     {
       "profile_id": 310739,
@@ -534,6 +540,17 @@
       "last_tg": "2026-12-16"
     },
     {
+      "profile_id": 4764520,
+      "tag": "BooMBastic_",
+      "clan": "KH",
+      "cur_1v1": 1942,
+      "max_1v1": 2060,
+      "cur_tg": 1767,
+      "max_tg": 1813,
+      "last_tg": "2026-12-19",
+      "last_1v1": "2026-12-20"
+    },
+    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -543,22 +560,6 @@
       "max_tg": 1798,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-15"
-    },
-    {
-      "profile_id": 4764520,
-      "tag": "BooMBastic_",
-      "clan": "KH",
-      "cur_1v1": 1928,
-      "max_1v1": 2060,
-      "cur_tg": 1767,
-      "max_tg": 1813,
-      "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529132195,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 3285258,
