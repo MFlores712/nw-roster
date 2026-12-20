@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T21:25:31Z",
+  "updated_at": "2026-12-20T21:30:16Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -442,6 +442,17 @@
       "last_tg": "2026-12-20"
     },
     {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 2025,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-11-24"
+    },
+    {
       "profile_id": 2291749,
       "tag": "Biner",
       "cur_1v1": 2023,
@@ -450,22 +461,6 @@
       "max_tg": 1705,
       "last_1v1": "2026-12-16",
       "last_tg": "2026-11-20"
-    },
-    {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 2010,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-20",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 529144075,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 278380,
@@ -498,7 +493,12 @@
       "cur_tg": 1767,
       "max_tg": 1813,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-20"
+      "last_1v1": "2026-12-20",
+      "live": {
+        "match": 529148206,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13192381,
@@ -585,12 +585,7 @@
       "cur_tg": 1783,
       "max_tg": 1824,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-10-16",
-      "live": {
-        "match": 529141003,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-10-16"
     },
     {
       "profile_id": 467847,
@@ -611,12 +606,7 @@
       "cur_tg": 1702,
       "max_tg": 1737,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529141003,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 233625,
