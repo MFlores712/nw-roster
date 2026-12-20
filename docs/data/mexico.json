@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T00:15:26Z",
+  "updated_at": "2026-12-20T00:20:13Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:17Z",
     "ranks": {
@@ -79,7 +79,12 @@
       "cur_tg": 1838,
       "max_tg": 1885,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-17"
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 528929455,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13099159,
@@ -442,22 +447,6 @@
       "last_1v1": "2026-11-25"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "nW",
-      "cur_1v1": 1999,
-      "max_1v1": 2210,
-      "cur_tg": 1729,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-19",
-      "last_tg": "2026-11-24",
-      "live": {
-        "match": 528924383,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 6501299,
       "tag": "ShutAzarquay",
       "clan": "nW",
@@ -467,6 +456,17 @@
       "max_tg": 1750,
       "last_tg": "2026-11-22",
       "last_1v1": "2026-10-24"
+    },
+    {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "nW",
+      "cur_1v1": 1989,
+      "max_1v1": 2210,
+      "cur_tg": 1729,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-11-24"
     },
     {
       "profile_id": 13192381,
@@ -548,7 +548,12 @@
       "cur_tg": 1767,
       "max_tg": 1813,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-19"
+      "last_1v1": "2026-12-19",
+      "live": {
+        "match": 528928791,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 324005,
@@ -583,22 +588,6 @@
       "last_tg": "2026-12-13"
     },
     {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1840,
-      "max_1v1": 1997,
-      "cur_tg": 1718,
-      "max_tg": 1737,
-      "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528928695,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 233625,
       "via": {
         "id": 21631461,
@@ -611,6 +600,17 @@
       "max_tg": 1871,
       "last_tg": "2026-09-28",
       "last_1v1": "2026-10-12"
+    },
+    {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1827,
+      "max_1v1": 1997,
+      "cur_tg": 1718,
+      "max_tg": 1737,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 2969449,
