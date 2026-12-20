@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-20T23:05:15Z",
+  "updated_at": "2026-12-20T23:10:14Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -119,14 +119,14 @@
       "clan": "Ux",
       "cur_1v1": 2608,
       "max_1v1": 2703,
-      "cur_tg": 2143,
+      "cur_tg": 2126,
       "max_tg": 2254,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-20",
       "live": {
-        "match": 529163753,
-        "game": "Team Random Map",
-        "format": "4v4"
+        "match": 529168914,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
@@ -302,13 +302,7 @@
       "cur_tg": 1670,
       "max_tg": 1670,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529163583,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "emmanueldltq08"
-      }
+      "last_1v1": "2026-12-20"
     },
     {
       "profile_id": 310739,
@@ -503,7 +497,12 @@
       "cur_tg": 1767,
       "max_tg": 1813,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-20"
+      "last_1v1": "2026-12-20",
+      "live": {
+        "match": 529168185,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13192381,
@@ -585,13 +584,7 @@
       "cur_tg": 1854,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 529163416,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "EXILE | Don MessiRonaldo"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 12472496,
