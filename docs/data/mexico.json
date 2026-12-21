@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T02:35:21Z",
+  "updated_at": "2026-12-21T02:40:13Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -106,7 +106,12 @@
       "cur_tg": 2126,
       "max_tg": 2254,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529202931,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9449579,
@@ -214,15 +219,10 @@
       "clan": "VENÓN",
       "cur_1v1": 2296,
       "max_1v1": 2394,
-      "cur_tg": 1854,
+      "cur_tg": 1865,
       "max_tg": 2099,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 529198872,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 3816609,
@@ -230,15 +230,10 @@
       "clan": "nW",
       "cur_1v1": 2271,
       "max_1v1": 2348,
-      "cur_tg": 1912,
+      "cur_tg": 1920,
       "max_tg": 1933,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529198872,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 13138746,
@@ -279,15 +274,10 @@
       "clan": "nW",
       "cur_1v1": 2245,
       "max_1v1": 2289,
-      "cur_tg": 1905,
+      "cur_tg": 1913,
       "max_tg": 2024,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529198872,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 9031952,
@@ -472,6 +462,17 @@
       "last_tg": "2026-11-20"
     },
     {
+      "profile_id": 4764520,
+      "tag": "BooMBastic_",
+      "clan": "KH",
+      "cur_1v1": 2007,
+      "max_1v1": 2060,
+      "cur_tg": 1767,
+      "max_tg": 1813,
+      "last_tg": "2026-12-19",
+      "last_1v1": "2026-12-21"
+    },
+    {
       "profile_id": 278380,
       "tag": "Lemoine",
       "clan": "VL",
@@ -481,22 +482,6 @@
       "max_tg": 1865,
       "last_tg": "2026-12-19",
       "last_1v1": "2026-11-25"
-    },
-    {
-      "profile_id": 4764520,
-      "tag": "BooMBastic_",
-      "clan": "KH",
-      "cur_1v1": 1990,
-      "max_1v1": 2060,
-      "cur_tg": 1767,
-      "max_tg": 1813,
-      "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-21",
-      "live": {
-        "match": 529200493,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 6501299,
@@ -599,7 +584,12 @@
       "cur_tg": 1638,
       "max_tg": 1689,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-16"
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 529202349,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 467847,
