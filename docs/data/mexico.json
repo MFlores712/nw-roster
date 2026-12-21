@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T02:25:14Z",
+  "updated_at": "2026-12-21T02:30:18Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -87,15 +87,21 @@
       "clan": "Ux",
       "cur_1v1": 2652,
       "max_1v1": 2658,
-      "cur_tg": 1788,
+      "cur_tg": 1808,
       "max_tg": 1999,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529199440,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-21"
+    },
+    {
+      "profile_id": 2920057,
+      "tag": "Lobo",
+      "clan": "Ux",
+      "cur_1v1": 2636,
+      "max_1v1": 2703,
+      "cur_tg": 2126,
+      "max_tg": 2254,
+      "last_1v1": "2026-12-21",
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 9449579,
@@ -107,22 +113,6 @@
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
       "last_tg": "2026-12-13"
-    },
-    {
-      "profile_id": 2920057,
-      "tag": "Lobo",
-      "clan": "Ux",
-      "cur_1v1": 2634,
-      "max_1v1": 2703,
-      "cur_tg": 2126,
-      "max_tg": 2254,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529198843,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 401359,
@@ -331,15 +321,10 @@
       "clan": "Ux",
       "cur_1v1": 2122,
       "max_1v1": 2176,
-      "cur_tg": 1610,
+      "cur_tg": 1634,
       "max_tg": 1820,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529199440,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 917863,
@@ -413,14 +398,14 @@
       "clan": "MZTK",
       "cur_1v1": 2054,
       "max_1v1": 2093,
-      "cur_tg": 1787,
+      "cur_tg": 1803,
       "max_tg": 1860,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-20",
+      "last_tg": "2026-12-21",
       "live": {
-        "match": 529196913,
-        "game": "Team Random Map",
-        "format": "4v4"
+        "match": 529201413,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
