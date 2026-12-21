@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T16:50:16Z",
+  "updated_at": "2026-12-21T16:55:15Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -126,22 +126,6 @@
       "last_tg": "2026-12-17"
     },
     {
-      "profile_id": 12723994,
-      "tag": "PuNii",
-      "clan": "VENÓN",
-      "cur_1v1": 2419,
-      "max_1v1": 2419,
-      "cur_tg": 1915,
-      "max_tg": 1959,
-      "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-19",
-      "live": {
-        "match": 529308663,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4221810,
       "tag": "Imfury_",
       "clan": "hK",
@@ -162,6 +146,17 @@
       "max_tg": 2242,
       "last_tg": "2026-12-13",
       "last_1v1": "2026-10-31"
+    },
+    {
+      "profile_id": 12723994,
+      "tag": "PuNii",
+      "clan": "VENÓN",
+      "cur_1v1": 2395,
+      "max_1v1": 2419,
+      "cur_tg": 1915,
+      "max_tg": 1959,
+      "last_tg": "2026-12-01",
+      "last_1v1": "2026-12-21"
     },
     {
       "profile_id": 2295504,
@@ -242,6 +237,21 @@
       "last_tg": "2026-12-20"
     },
     {
+      "profile_id": 5803221,
+      "tag": "Mahmoud Ahmadinejad",
+      "cur_1v1": 2260,
+      "max_1v1": 2296,
+      "cur_tg": 1670,
+      "max_tg": 1670,
+      "last_tg": "2026-12-18",
+      "last_1v1": "2026-12-21",
+      "live": {
+        "match": 529309412,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
@@ -283,21 +293,6 @@
       "max_tg": 1995,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-19"
-    },
-    {
-      "profile_id": 5803221,
-      "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2236,
-      "max_1v1": 2296,
-      "cur_tg": 1670,
-      "max_tg": 1670,
-      "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-21",
-      "live": {
-        "match": 529308663,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 310739,
@@ -531,17 +526,12 @@
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
-      "cur_1v1": 1938,
+      "cur_1v1": 1927,
       "max_1v1": 2013,
       "cur_tg": 1679,
       "max_tg": 1798,
-      "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529303029,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-21",
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 3285258,
