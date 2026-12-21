@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T18:25:15Z",
+  "updated_at": "2026-12-21T18:30:17Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -126,6 +126,22 @@
       "last_tg": "2026-12-17"
     },
     {
+      "profile_id": 12723994,
+      "tag": "PuNii",
+      "clan": "VENÓN",
+      "cur_1v1": 2428,
+      "max_1v1": 2428,
+      "cur_tg": 1915,
+      "max_tg": 1959,
+      "last_tg": "2026-12-01",
+      "last_1v1": "2026-12-21",
+      "live": {
+        "match": 529327953,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 4221810,
       "tag": "Imfury_",
       "clan": "hK",
@@ -135,22 +151,6 @@
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-20"
-    },
-    {
-      "profile_id": 12723994,
-      "tag": "PuNii",
-      "clan": "VENÓN",
-      "cur_1v1": 2412,
-      "max_1v1": 2419,
-      "cur_tg": 1915,
-      "max_tg": 1959,
-      "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-21",
-      "live": {
-        "match": 529323754,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2598146,
@@ -536,7 +536,12 @@
       "cur_tg": 1930,
       "max_tg": 1997,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-18"
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 529327696,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 235877,
