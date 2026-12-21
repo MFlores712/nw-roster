@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T22:20:15Z",
+  "updated_at": "2026-12-21T22:25:14Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -93,22 +93,6 @@
       "last_tg": "2026-12-21"
     },
     {
-      "profile_id": 2920057,
-      "tag": "Lobo",
-      "clan": "Ux",
-      "cur_1v1": 2635,
-      "max_1v1": 2703,
-      "cur_tg": 2126,
-      "max_tg": 2254,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529373692,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 9449579,
       "tag": "Miauricio",
       "clan": "VENÓN",
@@ -118,6 +102,22 @@
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
       "last_tg": "2026-12-13"
+    },
+    {
+      "profile_id": 2920057,
+      "tag": "Lobo",
+      "clan": "Ux",
+      "cur_1v1": 2628,
+      "max_1v1": 2703,
+      "cur_tg": 2126,
+      "max_tg": 2254,
+      "last_1v1": "2026-12-21",
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529378791,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 401359,
