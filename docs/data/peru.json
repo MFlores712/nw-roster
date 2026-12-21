@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-21T17:30:18Z",
+  "updated_at": "2026-12-21T17:35:18Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -130,7 +130,12 @@
       "cur_tg": 1777,
       "max_tg": 1883,
       "last_tg": "2026-12-21",
-      "last_1v1": "2026-09-24"
+      "last_1v1": "2026-09-24",
+      "live": {
+        "match": 529317005,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13518993,
@@ -196,15 +201,10 @@
       "clan": "LvSP",
       "cur_1v1": 1904,
       "max_1v1": 2139,
-      "cur_tg": 1464,
+      "cur_tg": 1480,
       "max_tg": 1719,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529312864,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 4234652,
