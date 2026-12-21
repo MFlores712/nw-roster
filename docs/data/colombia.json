@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-21T04:15:29Z",
+  "updated_at": "2026-12-21T04:20:14Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -37,6 +37,17 @@
       "last_tg": "2026-12-08"
     },
     {
+      "profile_id": 13267917,
+      "tag": "Manuu",
+      "clan": "MTZK",
+      "cur_1v1": 2324,
+      "max_1v1": 2495,
+      "cur_tg": 1857,
+      "max_tg": 1945,
+      "last_1v1": "2026-12-21",
+      "last_tg": "2026-12-20"
+    },
+    {
       "profile_id": 6838238,
       "tag": "AngelR",
       "clan": "NuMa",
@@ -46,22 +57,6 @@
       "max_tg": 1836,
       "last_1v1": "2026-12-17",
       "last_tg": "2026-12-17"
-    },
-    {
-      "profile_id": 13267917,
-      "tag": "Manuu",
-      "clan": "MTZK",
-      "cur_1v1": 2308,
-      "max_1v1": 2495,
-      "cur_tg": 1857,
-      "max_tg": 1945,
-      "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529215679,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2825261,
