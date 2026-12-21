@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T02:50:14Z",
+  "updated_at": "2026-12-21T03:00:29Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -408,22 +408,6 @@
       "last_tg": "2026-11-24"
     },
     {
-      "profile_id": 13215279,
-      "tag": "GO1_mx",
-      "clan": "MZTK",
-      "cur_1v1": 2054,
-      "max_1v1": 2093,
-      "cur_tg": 1803,
-      "max_tg": 1860,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529201413,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1261126,
       "tag": "Spirit",
       "clan": "SotC",
@@ -443,6 +427,17 @@
       "max_tg": 1818,
       "last_tg": "2026-12-12",
       "last_1v1": "2026-03-21"
+    },
+    {
+      "profile_id": 13215279,
+      "tag": "GO1_mx",
+      "clan": "MZTK",
+      "cur_1v1": 2036,
+      "max_1v1": 2093,
+      "cur_tg": 1803,
+      "max_tg": 1860,
+      "last_1v1": "2026-12-21",
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 2926018,
@@ -594,17 +589,12 @@
     {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 1899,
+      "cur_1v1": 1908,
       "max_1v1": 2058,
       "cur_tg": 1638,
       "max_tg": 1689,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 529202349,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 467847,
