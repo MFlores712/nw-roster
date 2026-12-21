@@ -1,6 +1,6 @@
 # Linked accounts
 
-Generated 2026-12-20T14:00:19Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
+Generated 2026-12-21T14:00:19Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
 Used to show players LIVE when they play on any of their accounts. Ratings are RM 1v1.
 
 ## new Wave
@@ -9,7 +9,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 |---|---|
 | Manuel | — |
 | iamkaito | nW / iamkaito (2085) |
-| Caguamas | Fontana Bella (2076), Jose Ali (1660), nW / Cawi (2232) |
+| Caguamas | Fontana Bella (2076), Jose Ali (1660), CTM / Santo Enmascarado (2232) |
 | Sgt.Pepper | Hozmi (2160) |
 | Abejorro | El_Abejorro (1609), Benito Juárez (—), Benito Camelo (—), nW / Obsidian Dragon (1933) |
 | AtilA | AtilA (1831) |
@@ -24,7 +24,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | Ux Combitooo | Skirmisher Timing (2483), C, (2417, 2 links away), White Knight (2416, 2 links away) |
 | Ux Lobo | Ux'LobodeLaNieve (2599), BlackSlayer (1974), Combi / JyuVioleGrace (—), Winter (—), BlackSlayer (1461) |
 | Ux Uzzi | Uzzi (2438), Metapod (—), Combi / Maruri (2364), 7Swords (—), Floki (—), Combi / 7Swords (2285), _Iridium_ (—), Maruri (—), El_Chompiras (—), Incadescence (1854), Reptar (1686, 2 links away) |
-| VENÓN Miauricio | xboxyyds8966 (—), [GDL] Chuchito (646), IranX (—), Mau AE1313 (—), DiscipuloDeSoldaditoDePlomo (1771), VENÓN / Mauricio (2523), Papa de Botzanga (—), Mauricioae13 (—), [GDL] Chuchito (—) |
+| VENÓN Miauricio | xboxyyds8966 (—), [GDL] Chuchito (646), IranX (—), Mau AE1313 (—), DiscipuloDeSoldaditoDePlomo (1771), VENÓN / Mauricio (2541), Papa de Botzanga (—), Mauricioae13 (—), [GDL] Chuchito (—) |
 | VENÓN EnvyZ | S1mulated w (2213), KH / Murdock (2033) |
 | hK Hostión | Warlock_Ndk (2258) |
 | hK Keno_ | Ideas.Necias (2073), _Siesta (—), Stevenash_ (2429), hK / Siesta (2471), hK / RanDoM (2445) |
@@ -36,7 +36,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | iamkaito | nW / iamkaito (2085) |
 | ChossMx | FierroFlash (2271) |
 | VN DarK_KnighT_ | 1106779817143 (1979) |
-| Caguamas | Fontana Bella (2076), Jose Ali (1660), nW / Cawi (2232) |
+| Caguamas | Fontana Bella (2076), Jose Ali (1660), CTM / Santo Enmascarado (2232) |
 | hK Romell13 | ang (1788) |
 | Sgt.Pepper | Hozmi (2160) |
 | Abejorro | El_Abejorro (1609), Benito Juárez (—), Benito Camelo (—), nW / Obsidian Dragon (1933) |
@@ -58,13 +58,13 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | CL SynfonY | SynfonY (1949), The_Godfather (1648, 2 links away), Combi / Volker (1654, 2 links away), SynfonY__ (2100, 2 links away), SynfonY17 (1811, 2 links away) |
 | hK HGB | HelloGoodBye_ (1997) |
 | VENÓN PuNii | VENÓN / Aweonao Qliao (2009), ERICH VON MANSTEIN (1856, 2 links away), Parcero Erotico (2034, 2 links away), ReBeL_Roshi (—, 2 links away), [5oy] RockLee_ (—, 2 links away), GaiSensei (1341, 2 links away), PIKACHU95 (973, 2 links away), OmegaFC (1232, 2 links away), VENÓN / FRIDOTA (2041, 2 links away), VENÓN / seemylame (2031, 2 links away), ElMiauricho (2035, 2 links away) |
-| Mahmoud Ahmadinejad | emmanueldltq08 (1480) |
+| Mahmoud Ahmadinejad | emmanueldltq08 (1463) |
 | IamAlextremo | _WiZarD_ (1768), Combi / IamAlextremo (1956), Melano (—), IamSasha (2101), SIR Prosonazo (2136), ELO Forge (1739) |
 | Guki | — |
 | Biner | — |
 | VENÓN AsMelodiant | VENÓN / Meliodas (1905) |
 | MZTK Kiss | Kiss (1846), Horseman (1691, 2 links away) |
-| VL niiino | jax_teller (1883), Combi / elseñordeloshelados (1760, 2 links away), Combi / salario_minimo (—, 2 links away), Combi / crack (1679, 2 links away), Combi / niino (1726, 2 links away), VL Niino (1932, 2 links away), V (1832, 2 links away) |
+| VL niiino | jax_teller (1913), Combi / elseñordeloshelados (1760, 2 links away), Combi / salario_minimo (—, 2 links away), Combi / crack (1679, 2 links away), Combi / niino (1726, 2 links away), VL Niino (1932, 2 links away), V (1832, 2 links away) |
 | Ux BlueUltra | — |
 | Ux Nova | — |
 | MooN | Annlost13 (1712), Luna (1644), MooN / Lunatico (1831), al03069175 (1478) |
@@ -81,12 +81,12 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | VL Tou | Retember (2026), Seteada Remix (1503, 2 links away) |
 | JOLIAT | Alvaro_Uribest (1931), Man_at_Laptop (2049) |
 | NuMa OliverAtom | Voywall (1859) |
-| FMG KauTrEnS | DkT / HuecoYoruga (1710), KaUTreNS (1812), El Chanchullero (1813) |
+| FMG KauTrEnS | DkT / HuecoYoruga (1710), KaUTreNS (1812), El Chanchullero (1830) |
 | VLC DeaH | VLC / 3L0Ki (1795), RamZú (1704) |
-| VENÓN Nicky | [GDL] Capitan Nicky (1824) |
+| GDL Capitan Nicky | [GDL] Capitan Nicky (1824) |
 | El ñiño | — |
 | VENÓN Kevin | Chupapimuñeño (1916), GDL Kevin (374, 2 links away) |
-| NuMa Toth | NuMa / Toth (2034), SH / Toth (1801, 2 links away), NuMa / Paradox (2037, 2 links away), CD JJ / Heda (1773, 2 links away) |
+| NuMa Toth | NuMa / Toth (2034), SH / Toth (1801, 2 links away), NuMa / Susanoo no Mikoto (2037, 2 links away), CD JJ / Heda (1773, 2 links away) |
 | CLB PEGASO | Ares (1783) |
 | AiM Alexander the conqueror | alexnub (1405) |
 | obi11 | orquideas (1909), Tintin (1921) |
@@ -98,7 +98,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | Player | Linked accounts |
 |---|---|
 | VIT Hearttt | X (—) |
-| Dimo | Dimo (2447), Anubis (2152), _DonCagón (2370), Mongol (2314) |
+| me mordió un deaker | Dimo (2447), Anubis (2152), _DonCagón (2370), Mongol (2323) |
 | LE WilliamS | LE / WilliamS (2360) |
 | CTM Lelouch | CTM / Lelouch ELO bajito y sueñ (1942), CTM / Lelouch Jogo Bonito (2235), DK_Chris Evans (1769), IA (2134), CTM / Lelouch jugando borracho (2222), Combi / Controla tus palabras (1740) |
 | CL Rey Enigmaaa | [CL] The Fabulous Merasmus (1731), Lord Of War con Tuberculosis (—, 2 links away), [CL] Tatán (1471, 2 links away), CL / PainFelipeJupyCastigador (2011, 2 links away) |
