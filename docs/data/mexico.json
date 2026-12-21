@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T21:30:18Z",
+  "updated_at": "2026-12-21T21:35:15Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -101,7 +101,12 @@
       "cur_tg": 2126,
       "max_tg": 2254,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529368043,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9449579,
@@ -167,13 +172,7 @@
       "cur_tg": 1845,
       "max_tg": 1907,
       "last_1v1": "2026-11-11",
-      "last_tg": "2026-10-14",
-      "live": {
-        "match": 529363280,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "hk | SexyFox"
-      }
+      "last_tg": "2026-10-14"
     },
     {
       "profile_id": 580573,
@@ -242,6 +241,17 @@
       "last_tg": "2026-12-20"
     },
     {
+      "profile_id": 757886,
+      "tag": "DarK_KnighT_",
+      "clan": "VN",
+      "cur_1v1": 2259,
+      "max_1v1": 2301,
+      "cur_tg": 1953,
+      "max_tg": 2050,
+      "last_1v1": "2026-12-21",
+      "last_tg": "2026-12-21"
+    },
+    {
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
@@ -251,22 +261,6 @@
       "max_tg": 2142,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-20"
-    },
-    {
-      "profile_id": 757886,
-      "tag": "DarK_KnighT_",
-      "clan": "VN",
-      "cur_1v1": 2248,
-      "max_1v1": 2301,
-      "cur_tg": 1953,
-      "max_tg": 2050,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529364318,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 914665,
