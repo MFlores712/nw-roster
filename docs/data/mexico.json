@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T21:10:14Z",
+  "updated_at": "2026-12-21T21:15:14Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -172,7 +172,13 @@
       "cur_tg": 1845,
       "max_tg": 1907,
       "last_1v1": "2026-11-11",
-      "last_tg": "2026-10-14"
+      "last_tg": "2026-10-14",
+      "live": {
+        "match": 529363280,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "hk | SexyFox"
+      }
     },
     {
       "profile_id": 580573,
@@ -265,7 +271,12 @@
       "cur_tg": 1953,
       "max_tg": 2050,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 529364318,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 914665,
