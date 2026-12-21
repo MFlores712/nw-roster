@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T19:40:27Z",
+  "updated_at": "2026-12-21T19:50:14Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -134,7 +134,12 @@
       "cur_tg": 1915,
       "max_tg": 1959,
       "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-21"
+      "last_1v1": "2026-12-21",
+      "live": {
+        "match": 529344431,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4221810,
@@ -218,7 +223,12 @@
       "cur_tg": 1839,
       "max_tg": 2099,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 529345385,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 5803221,
@@ -397,13 +407,7 @@
       "cur_tg": 1822,
       "max_tg": 1894,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529339000,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Capibarita"
-      }
+      "last_tg": "2026-12-19"
     },
     {
       "profile_id": 2876835,
