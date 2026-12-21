@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T00:50:15Z",
+  "updated_at": "2026-12-21T00:55:14Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -117,7 +117,7 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2606,
+      "cur_1v1": 2617,
       "max_1v1": 2703,
       "cur_tg": 2126,
       "max_tg": 2254,
@@ -371,6 +371,22 @@
       "last_1v1": "2026-12-19"
     },
     {
+      "profile_id": 13215279,
+      "tag": "GO1_mx",
+      "clan": "MZTK",
+      "cur_1v1": 2063,
+      "max_1v1": 2093,
+      "cur_tg": 1787,
+      "max_tg": 1860,
+      "last_1v1": "2026-12-21",
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529185992,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 400111,
       "tag": "Mibel",
       "clan": "VL",
@@ -391,22 +407,6 @@
       "max_tg": 1747,
       "last_1v1": "2026-12-21",
       "last_tg": "2026-11-24"
-    },
-    {
-      "profile_id": 13215279,
-      "tag": "GO1_mx",
-      "clan": "MZTK",
-      "cur_1v1": 2052,
-      "max_1v1": 2093,
-      "cur_tg": 1787,
-      "max_tg": 1860,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529184164,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1261126,
