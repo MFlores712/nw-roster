@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-21T02:40:13Z",
+  "updated_at": "2026-12-21T02:50:14Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -42,15 +42,10 @@
       "tag": "me mordió un deaker",
       "cur_1v1": 2578,
       "max_1v1": 2623,
-      "cur_tg": 1902,
+      "cur_tg": 1921,
       "max_tg": 1946,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529201260,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 9558892,
@@ -111,15 +106,10 @@
       "tag": "Tempo",
       "cur_1v1": 2044,
       "max_1v1": 2177,
-      "cur_tg": 1720,
+      "cur_tg": 1743,
       "max_tg": 1843,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529201260,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 12167914,
@@ -219,7 +209,12 @@
       "cur_tg": 1567,
       "max_tg": 1719,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529204375,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1865687,
