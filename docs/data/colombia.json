@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-20T23:40:13Z",
+  "updated_at": "2026-12-21T00:00:21Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -89,13 +89,7 @@
       "cur_tg": 1768,
       "max_tg": 1771,
       "last_1v1": "2026-11-07",
-      "last_tg": "2026-11-07",
-      "live": {
-        "match": 529171816,
-        "game": "Team Random Map",
-        "format": "2v2",
-        "account": "El Chanchullero"
-      }
+      "last_tg": "2026-11-07"
     },
     {
       "profile_id": 2955183,
@@ -129,17 +123,6 @@
       "last_1v1": "2026-12-20"
     },
     {
-      "profile_id": 2479622,
-      "tag": "Nicky",
-      "clan": "VENÓN",
-      "cur_1v1": 1912,
-      "max_1v1": 1912,
-      "cur_tg": 1900,
-      "max_tg": 1905,
-      "last_1v1": "2026-09-21",
-      "last_tg": "2026-10-02"
-    },
-    {
       "profile_id": 1542191,
       "tag": "obi11",
       "cur_1v1": 1901,
@@ -159,6 +142,21 @@
       "max_tg": 1764,
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-16"
+    },
+    {
+      "profile_id": 2479622,
+      "via": {
+        "id": 21164226,
+        "listed_last": "2026-09-21"
+      },
+      "tag": "Capitan Nicky",
+      "clan": "GDL",
+      "cur_1v1": 1824,
+      "max_1v1": 1890,
+      "cur_tg": 1593,
+      "max_tg": 1690,
+      "last_1v1": "2026-10-22",
+      "last_tg": "2026-11-20"
     },
     {
       "profile_id": 5981761,
