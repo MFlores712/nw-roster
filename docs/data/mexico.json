@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T01:05:12Z",
+  "updated_at": "2026-12-21T01:20:14Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -68,12 +68,7 @@
       "cur_tg": 2152,
       "max_tg": 2169,
       "last_tg": "2026-10-08",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529182918,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-20"
     },
     {
       "profile_id": 5984120,
@@ -84,12 +79,7 @@
       "cur_tg": 1838,
       "max_tg": 1885,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 529182918,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 13099159,
@@ -371,22 +361,6 @@
       "last_1v1": "2026-12-19"
     },
     {
-      "profile_id": 13215279,
-      "tag": "GO1_mx",
-      "clan": "MZTK",
-      "cur_1v1": 2063,
-      "max_1v1": 2093,
-      "cur_tg": 1787,
-      "max_tg": 1860,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529185992,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 400111,
       "tag": "Mibel",
       "clan": "VL",
@@ -418,6 +392,22 @@
       "max_tg": 1894,
       "last_1v1": "2026-12-17",
       "last_tg": "2026-12-19"
+    },
+    {
+      "profile_id": 13215279,
+      "tag": "GO1_mx",
+      "clan": "MZTK",
+      "cur_1v1": 2046,
+      "max_1v1": 2093,
+      "cur_tg": 1787,
+      "max_tg": 1860,
+      "last_1v1": "2026-12-21",
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529190059,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1708286,
@@ -525,7 +515,12 @@
       "cur_tg": 1632,
       "max_tg": 1824,
       "last_tg": "2026-12-17",
-      "last_1v1": "2026-10-13"
+      "last_1v1": "2026-10-13",
+      "live": {
+        "match": 529189783,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 235877,
@@ -578,13 +573,7 @@
       "cur_tg": 1854,
       "max_tg": 1874,
       "last_1v1": "2026-09-24",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 529184884,
-        "game": "Team Random Map",
-        "format": "2v2",
-        "account": "EXILE | Don MessiRonaldo"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 12472496,
