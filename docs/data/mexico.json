@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T19:05:21Z",
+  "updated_at": "2026-12-21T19:10:13Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -172,7 +172,13 @@
       "cur_tg": 1845,
       "max_tg": 1907,
       "last_1v1": "2026-11-11",
-      "last_tg": "2026-10-14"
+      "last_tg": "2026-10-14",
+      "live": {
+        "match": 529335999,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "hK | Andobienmachinsobrelaidea"
+      }
     },
     {
       "profile_id": 580573,
@@ -271,7 +277,12 @@
       "cur_tg": 1961,
       "max_tg": 2050,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 529336220,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 914665,
@@ -526,7 +537,12 @@
       "cur_tg": 1930,
       "max_tg": 1997,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-18"
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 529336220,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 235877,
