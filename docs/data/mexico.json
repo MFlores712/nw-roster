@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T18:20:17Z",
+  "updated_at": "2026-12-21T18:25:15Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -220,6 +220,21 @@
       "last_tg": "2026-12-21"
     },
     {
+      "profile_id": 5803221,
+      "tag": "Mahmoud Ahmadinejad",
+      "cur_1v1": 2274,
+      "max_1v1": 2296,
+      "cur_tg": 1670,
+      "max_tg": 1670,
+      "last_tg": "2026-12-18",
+      "last_1v1": "2026-12-21",
+      "live": {
+        "match": 529326705,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 3816609,
       "tag": "iamkaito",
       "clan": "nW",
@@ -251,21 +266,6 @@
       "max_tg": 2142,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-20"
-    },
-    {
-      "profile_id": 5803221,
-      "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2254,
-      "max_1v1": 2296,
-      "cur_tg": 1670,
-      "max_tg": 1670,
-      "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-21",
-      "live": {
-        "match": 529325868,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 757886,
@@ -507,17 +507,6 @@
       "last_tg": "2026-12-20"
     },
     {
-      "profile_id": 1249720,
-      "tag": "Lice_Slide",
-      "clan": "VN",
-      "cur_1v1": 1959,
-      "max_1v1": 2121,
-      "cur_tg": 1930,
-      "max_tg": 1997,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18"
-    },
-    {
       "profile_id": 3254820,
       "tag": "__Chino",
       "cur_1v1": 1955,
@@ -537,6 +526,17 @@
       "max_tg": 1824,
       "last_tg": "2026-12-21",
       "last_1v1": "2026-10-13"
+    },
+    {
+      "profile_id": 1249720,
+      "tag": "Lice_Slide",
+      "clan": "VN",
+      "cur_1v1": 1942,
+      "max_1v1": 2121,
+      "cur_tg": 1930,
+      "max_tg": 1997,
+      "last_1v1": "2026-12-21",
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 235877,
