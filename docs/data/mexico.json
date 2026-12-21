@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T04:55:23Z",
+  "updated_at": "2026-12-21T05:00:21Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -212,7 +212,12 @@
       "cur_tg": 1864,
       "max_tg": 2099,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 529222029,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 3816609,
@@ -223,7 +228,12 @@
       "cur_tg": 1918,
       "max_tg": 1933,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 529222029,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13138746,
@@ -267,7 +277,12 @@
       "cur_tg": 1911,
       "max_tg": 2024,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 529222029,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 9031952,
@@ -304,17 +319,12 @@
       "profile_id": 2850920,
       "tag": "Chimtzin",
       "clan": "Ux",
-      "cur_1v1": 2122,
+      "cur_1v1": 2119,
       "max_1v1": 2176,
       "cur_tg": 1663,
       "max_tg": 1820,
-      "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529220848,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-21",
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 917863,
@@ -347,7 +357,12 @@
       "cur_tg": 1779,
       "max_tg": 2034,
       "last_1v1": "2026-07-08",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529222029,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 358501,
@@ -434,7 +449,12 @@
       "cur_tg": 1721,
       "max_tg": 1844,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 529222029,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2291749,
