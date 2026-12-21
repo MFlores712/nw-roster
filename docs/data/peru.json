@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-21T04:15:29Z",
+  "updated_at": "2026-12-21T04:25:13Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -40,17 +40,12 @@
     {
       "profile_id": 3216208,
       "tag": "me mordió un deaker",
-      "cur_1v1": 2586,
+      "cur_1v1": 2596,
       "max_1v1": 2623,
       "cur_tg": 1925,
       "max_tg": 1946,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529213511,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 9558892,
@@ -214,7 +209,12 @@
       "cur_tg": 1567,
       "max_tg": 1719,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529217567,
+        "game": "Team Empire Wars",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 1865687,
