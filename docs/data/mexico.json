@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T19:20:17Z",
+  "updated_at": "2026-12-21T19:25:16Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -274,15 +274,10 @@
       "clan": "VN",
       "cur_1v1": 2248,
       "max_1v1": 2301,
-      "cur_tg": 1961,
+      "cur_tg": 1964,
       "max_tg": 2050,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529336220,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 914665,
@@ -402,7 +397,13 @@
       "cur_tg": 1822,
       "max_tg": 1894,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-19"
+      "last_tg": "2026-12-19",
+      "live": {
+        "match": 529339000,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Capibarita"
+      }
     },
     {
       "profile_id": 2876835,
@@ -482,7 +483,7 @@
     {
       "profile_id": 6501299,
       "tag": "ShutAzarquay",
-      "clan": "nW",
+      "clan": "MZTK",
       "cur_1v1": 1990,
       "max_1v1": 2011,
       "cur_tg": 1733,
@@ -528,15 +529,10 @@
       "clan": "VN",
       "cur_1v1": 1933,
       "max_1v1": 2121,
-      "cur_tg": 1930,
+      "cur_tg": 1933,
       "max_tg": 1997,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 529336220,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 235877,
