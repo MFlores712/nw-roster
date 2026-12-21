@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-21T01:50:14Z",
+  "updated_at": "2026-12-21T02:00:17Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -75,15 +75,10 @@
       "clan": "NuMa",
       "cur_1v1": 2086,
       "max_1v1": 2193,
-      "cur_tg": 1718,
+      "cur_tg": 1703,
       "max_tg": 1772,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529190863,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 2955846,
@@ -94,13 +89,7 @@
       "cur_tg": 1768,
       "max_tg": 1771,
       "last_1v1": "2026-11-07",
-      "last_tg": "2026-11-07",
-      "live": {
-        "match": 529192395,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "El Chanchullero"
-      }
+      "last_tg": "2026-11-07"
     },
     {
       "profile_id": 2955183,
@@ -178,7 +167,12 @@
       "cur_tg": 1423,
       "max_tg": 1630,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-19"
+      "last_tg": "2026-12-19",
+      "live": {
+        "match": 529196232,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 10733016,
