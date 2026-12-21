@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T02:30:18Z",
+  "updated_at": "2026-12-21T02:35:21Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -90,7 +90,12 @@
       "cur_tg": 1808,
       "max_tg": 1999,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 529201986,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2920057,
@@ -324,7 +329,12 @@
       "cur_tg": 1634,
       "max_tg": 1820,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 529201986,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 917863,
@@ -538,12 +548,12 @@
       "clan": "VENÓN",
       "cur_1v1": 1938,
       "max_1v1": 2013,
-      "cur_tg": 1651,
+      "cur_tg": 1665,
       "max_tg": 1798,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-21",
       "live": {
-        "match": 529193967,
+        "match": 529201965,
         "game": "Team Random Map",
         "format": "2v2"
       }
@@ -558,21 +568,6 @@
       "max_tg": 1858,
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-20"
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1914,
-      "max_1v1": 2058,
-      "cur_tg": 1638,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 529199573,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 324005,
@@ -595,6 +590,16 @@
       "max_tg": 1824,
       "last_tg": "2026-12-18",
       "last_1v1": "2026-10-16"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1899,
+      "max_1v1": 2058,
+      "cur_tg": 1638,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-21",
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 467847,
@@ -644,7 +649,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 529196773,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]BetoxAOE"
+      }
     }
   ],
   "show_top": 45,

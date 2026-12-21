@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-21T02:30:18Z",
+  "updated_at": "2026-12-21T02:35:21Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -89,13 +89,7 @@
       "cur_tg": 1768,
       "max_tg": 1771,
       "last_1v1": "2026-11-07",
-      "last_tg": "2026-11-07",
-      "live": {
-        "match": 529196870,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "El Chanchullero"
-      }
+      "last_tg": "2026-11-07"
     },
     {
       "profile_id": 2955183,
@@ -225,7 +219,13 @@
       "cur_tg": 1768,
       "max_tg": 1893,
       "last_tg": "2026-12-12",
-      "last_1v1": "2026-12-17"
+      "last_1v1": "2026-12-17",
+      "live": {
+        "match": 529196773,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "GDL Kevin"
+      }
     }
   ],
   "show_top": 15
