@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-21T23:39:26Z",
+  "updated_at": "2026-12-21T23:50:14Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -293,17 +293,12 @@
       "profile_id": 310739,
       "tag": "Hostión",
       "clan": "hK",
-      "cur_1v1": 2190,
+      "cur_1v1": 2203,
       "max_1v1": 2484,
       "cur_tg": 1807,
       "max_tg": 1959,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 529392067,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-11"
     },
     {
       "profile_id": 2850920,
@@ -480,21 +475,6 @@
       "last_1v1": "2026-10-24"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1962,
-      "max_1v1": 2058,
-      "cur_tg": 1638,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 529391532,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13192381,
       "tag": "niiino",
       "clan": "VL",
@@ -504,6 +484,21 @@
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
       "last_tg": "2026-12-20"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1959,
+      "max_1v1": 2058,
+      "cur_tg": 1638,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-21",
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 529394053,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2986966,
@@ -535,7 +530,12 @@
       "cur_tg": 1695,
       "max_tg": 1755,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 529393992,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3285258,
