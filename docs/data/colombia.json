@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-22T01:30:15Z",
+  "updated_at": "2026-12-22T01:40:15Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -115,22 +115,23 @@
       "cur_tg": 1850,
       "max_tg": 1893,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 529410874,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "NuMa | Susanoo no Mikoto"
+      }
     },
     {
       "profile_id": 5368998,
       "tag": "El ñiño",
       "cur_1v1": 1934,
       "max_1v1": 2011,
-      "cur_tg": 1704,
+      "cur_tg": 1720,
       "max_tg": 1975,
       "last_tg": "2026-12-22",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529409720,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_1v1": "2026-12-20"
     },
     {
       "profile_id": 1542191,
