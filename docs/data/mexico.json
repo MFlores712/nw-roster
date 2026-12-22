@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-22T18:15:14Z",
+  "updated_at": "2026-12-22T18:25:14Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:19Z",
     "ranks": {
@@ -236,22 +236,6 @@
       "last_tg": "2026-12-20"
     },
     {
-      "profile_id": 1485562,
-      "tag": "MrOsoVC8",
-      "clan": "VENÓN",
-      "cur_1v1": 2244,
-      "max_1v1": 2394,
-      "cur_tg": 1839,
-      "max_tg": 2099,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529540964,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 9031952,
       "tag": "ChossMx",
       "cur_1v1": 2243,
@@ -259,7 +243,12 @@
       "cur_tg": 1933,
       "max_tg": 1995,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-19"
+      "last_tg": "2026-12-19",
+      "live": {
+        "match": 529545576,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 757886,
@@ -284,6 +273,22 @@
       "last_tg": "2026-12-22",
       "live": {
         "match": 529543227,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
+      "profile_id": 1485562,
+      "tag": "MrOsoVC8",
+      "clan": "VENÓN",
+      "cur_1v1": 2229,
+      "max_1v1": 2394,
+      "cur_tg": 1839,
+      "max_tg": 2099,
+      "last_1v1": "2026-12-22",
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 529540964,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -396,13 +401,7 @@
       "cur_tg": 1858,
       "max_tg": 1894,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 529542439,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "Capibarita"
-      }
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 2876835,
