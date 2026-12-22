@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-22T00:30:20Z",
+  "updated_at": "2026-12-22T00:35:27Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -39,7 +39,7 @@
     {
       "profile_id": 13267917,
       "tag": "Manu",
-      "clan": "MTZK",
+      "clan": "MZTK",
       "cur_1v1": 2324,
       "max_1v1": 2495,
       "cur_tg": 1832,
@@ -123,15 +123,10 @@
       "tag": "El ñiño",
       "cur_1v1": 1934,
       "max_1v1": 2011,
-      "cur_tg": 1691,
+      "cur_tg": 1701,
       "max_tg": 1975,
       "last_tg": "2026-12-22",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529397701,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-20"
     },
     {
       "profile_id": 1542191,
