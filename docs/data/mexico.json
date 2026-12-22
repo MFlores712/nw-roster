@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-22T00:15:15Z",
+  "updated_at": "2026-12-22T00:20:15Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -79,7 +79,12 @@
       "cur_tg": 1838,
       "max_tg": 1885,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-17"
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 529398814,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13099159,
@@ -308,7 +313,12 @@
       "cur_tg": 1807,
       "max_tg": 1959,
       "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 529398930,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2850920,
@@ -466,7 +476,12 @@
       "cur_tg": 1767,
       "max_tg": 1813,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-21"
+      "last_1v1": "2026-12-21",
+      "live": {
+        "match": 529399131,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 278380,
@@ -502,21 +517,6 @@
       "last_tg": "2026-12-20"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1959,
-      "max_1v1": 2058,
-      "cur_tg": 1638,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 529394053,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2986966,
       "tag": "JPGP",
       "clan": "VL",
@@ -526,6 +526,21 @@
       "max_tg": 1824,
       "last_tg": "2026-12-21",
       "last_1v1": "2026-10-13"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1945,
+      "max_1v1": 2058,
+      "cur_tg": 1638,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-22",
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 529399131,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1249720,
