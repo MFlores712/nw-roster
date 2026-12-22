@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-22T18:25:14Z",
+  "updated_at": "2026-12-22T18:30:19Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:19Z",
     "ranks": {
@@ -262,22 +262,6 @@
       "last_tg": "2026-12-21"
     },
     {
-      "profile_id": 3816609,
-      "tag": "iamkaito",
-      "clan": "nW",
-      "cur_1v1": 2233,
-      "max_1v1": 2348,
-      "cur_tg": 1903,
-      "max_tg": 1933,
-      "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 529543227,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1485562,
       "tag": "MrOsoVC8",
       "clan": "VENÓN",
@@ -288,10 +272,21 @@
       "last_1v1": "2026-12-22",
       "last_tg": "2026-12-21",
       "live": {
-        "match": 529540964,
+        "match": 529546318,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
+    },
+    {
+      "profile_id": 3816609,
+      "tag": "iamkaito",
+      "clan": "nW",
+      "cur_1v1": 2226,
+      "max_1v1": 2348,
+      "cur_tg": 1903,
+      "max_tg": 1933,
+      "last_1v1": "2026-12-22",
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 914665,
@@ -401,7 +396,13 @@
       "cur_tg": 1858,
       "max_tg": 1894,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 529546086,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "Capibarita"
+      }
     },
     {
       "profile_id": 2876835,
