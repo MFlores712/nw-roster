@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-22T00:45:15Z",
+  "updated_at": "2026-12-22T00:50:16Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -243,22 +243,11 @@
       "cur_tg": 1985,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-20"
-    },
-    {
-      "profile_id": 757886,
-      "tag": "DarK_KnighT_",
-      "clan": "VN",
-      "cur_1v1": 2259,
-      "max_1v1": 2301,
-      "cur_tg": 1953,
-      "max_tg": 2050,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-21",
+      "last_tg": "2026-12-20",
       "live": {
-        "match": 529397296,
-        "game": "1v1 Random Map",
-        "format": "1v1"
+        "match": 529399911,
+        "game": "Unranked",
+        "format": "3v3"
       }
     },
     {
@@ -305,17 +294,28 @@
       "last_tg": "2026-12-19"
     },
     {
+      "profile_id": 757886,
+      "tag": "DarK_KnighT_",
+      "clan": "VN",
+      "cur_1v1": 2240,
+      "max_1v1": 2301,
+      "cur_tg": 1953,
+      "max_tg": 2050,
+      "last_1v1": "2026-12-22",
+      "last_tg": "2026-12-21"
+    },
+    {
       "profile_id": 310739,
       "tag": "Hostión",
       "clan": "hK",
-      "cur_1v1": 2187,
+      "cur_1v1": 2156,
       "max_1v1": 2484,
       "cur_tg": 1807,
       "max_tg": 1959,
       "last_1v1": "2026-12-22",
       "last_tg": "2026-12-11",
       "live": {
-        "match": 529398930,
+        "match": 529403725,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -471,14 +471,14 @@
       "profile_id": 4764520,
       "tag": "BooMBastic_",
       "clan": "KH",
-      "cur_1v1": 2007,
+      "cur_1v1": 2012,
       "max_1v1": 2060,
       "cur_tg": 1767,
       "max_tg": 1813,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-21",
+      "last_1v1": "2026-12-22",
       "live": {
-        "match": 529399131,
+        "match": 529403864,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -506,6 +506,16 @@
       "last_1v1": "2026-10-24"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1964,
+      "max_1v1": 2058,
+      "cur_tg": 1638,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-22",
+      "last_tg": "2026-12-16"
+    },
+    {
       "profile_id": 13192381,
       "tag": "niiino",
       "clan": "VL",
@@ -526,21 +536,6 @@
       "max_tg": 1824,
       "last_tg": "2026-12-21",
       "last_1v1": "2026-10-13"
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1945,
-      "max_1v1": 2058,
-      "cur_tg": 1638,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 529399131,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1249720,
@@ -607,7 +602,7 @@
       "last_1v1": "2026-12-22",
       "last_tg": "2026-12-13",
       "live": {
-        "match": 529400686,
+        "match": 529403450,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
