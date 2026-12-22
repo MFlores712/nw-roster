@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-22T04:35:12Z",
+  "updated_at": "2026-12-22T04:45:15Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -341,7 +341,13 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 529439703,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "SynfonY17"
+      }
     },
     {
       "profile_id": 1947348,
@@ -353,6 +359,17 @@
       "max_tg": 2034,
       "last_1v1": "2026-07-08",
       "last_tg": "2026-12-21"
+    },
+    {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "MZTK",
+      "cur_1v1": 2076,
+      "max_1v1": 2210,
+      "cur_tg": 1739,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-22",
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 358501,
@@ -377,22 +394,6 @@
       "last_tg": "2026-12-15"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "MZTK",
-      "cur_1v1": 2054,
-      "max_1v1": 2210,
-      "cur_tg": 1739,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 529435161,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1261126,
       "tag": "Spirit",
       "clan": "SotC",
@@ -401,7 +402,12 @@
       "cur_tg": 1822,
       "max_tg": 1894,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-19"
+      "last_tg": "2026-12-19",
+      "live": {
+        "match": 529438371,
+        "game": "Unranked",
+        "format": "3v4"
+      }
     },
     {
       "profile_id": 2876835,
@@ -490,6 +496,16 @@
       }
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1998,
+      "max_1v1": 2058,
+      "cur_tg": 1638,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-22",
+      "last_tg": "2026-12-16"
+    },
+    {
       "profile_id": 6501299,
       "tag": "ShutAzarquay",
       "clan": "MZTK",
@@ -499,21 +515,6 @@
       "max_tg": 1750,
       "last_tg": "2026-11-22",
       "last_1v1": "2026-10-24"
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1976,
-      "max_1v1": 2058,
-      "cur_tg": 1638,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 529436820,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13192381,
