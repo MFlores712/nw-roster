@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-22T23:45:15Z",
+  "updated_at": "2026-12-22T23:53:07Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:19Z",
     "ranks": {
@@ -115,7 +115,13 @@
       "cur_tg": 1850,
       "max_tg": 1893,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 529612727,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "NuMa | Susanoo no Mikoto"
+      }
     },
     {
       "profile_id": 5368998,
@@ -193,7 +199,12 @@
       "cur_tg": 1698,
       "max_tg": 1855,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 529612727,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2134856,
