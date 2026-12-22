@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-22T21:00:37Z",
+  "updated_at": "2026-12-22T21:05:13Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:19Z",
     "ranks": {
@@ -214,20 +214,9 @@
       "last_seen": "2025-06-11"
     },
     {
-      "profile_id": 13138746,
-      "tag": "FraKTal_Black",
-      "clan": "hK",
-      "cur_1v1": 2263,
-      "max_1v1": 2273,
-      "cur_tg": 1985,
-      "max_tg": 2010,
-      "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-20"
-    },
-    {
       "profile_id": 5803221,
       "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2260,
+      "cur_1v1": 2270,
       "max_1v1": 2296,
       "cur_tg": 1683,
       "max_tg": 1704,
@@ -238,6 +227,17 @@
         "game": "1v1 Random Map",
         "format": "1v1"
       }
+    },
+    {
+      "profile_id": 13138746,
+      "tag": "FraKTal_Black",
+      "clan": "hK",
+      "cur_1v1": 2263,
+      "max_1v1": 2273,
+      "cur_tg": 1985,
+      "max_tg": 2010,
+      "last_1v1": "2026-11-29",
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 1485562,

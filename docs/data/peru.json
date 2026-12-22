@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-22T20:40:16Z",
+  "updated_at": "2026-12-22T21:05:13Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:19Z",
     "ranks": {
@@ -165,22 +165,6 @@
       "last_tg": "2026-12-18"
     },
     {
-      "profile_id": 4229962,
-      "tag": "Réyiman",
-      "clan": "LvSP",
-      "cur_1v1": 1933,
-      "max_1v1": 2139,
-      "cur_tg": 1480,
-      "max_tg": 1719,
-      "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529574906,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4210400,
       "tag": "La vacuna del dengue",
       "clan": "LE",
@@ -190,6 +174,17 @@
       "max_tg": 2009,
       "last_tg": "2026-12-09",
       "last_1v1": "2026-10-01"
+    },
+    {
+      "profile_id": 4229962,
+      "tag": "Réyiman",
+      "clan": "LvSP",
+      "cur_1v1": 1917,
+      "max_1v1": 2139,
+      "cur_tg": 1480,
+      "max_tg": 1719,
+      "last_1v1": "2026-12-22",
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 2366434,
