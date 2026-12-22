@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-22T03:10:21Z",
+  "updated_at": "2026-12-22T03:15:14Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -211,7 +211,12 @@
       "cur_tg": 1683,
       "max_tg": 1704,
       "last_tg": "2026-12-22",
-      "last_1v1": "2026-12-21"
+      "last_1v1": "2026-12-21",
+      "live": {
+        "match": 529426799,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13138746,
@@ -276,7 +281,12 @@
       "cur_tg": 1897,
       "max_tg": 1933,
       "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 529426799,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 914665,
@@ -293,7 +303,7 @@
       "profile_id": 310739,
       "tag": "Hostión",
       "clan": "hK",
-      "cur_1v1": 2184,
+      "cur_1v1": 2172,
       "max_1v1": 2484,
       "cur_tg": 1807,
       "max_tg": 1959,
@@ -380,7 +390,12 @@
       "cur_tg": 1729,
       "max_tg": 1747,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-11-24"
+      "last_tg": "2026-11-24",
+      "live": {
+        "match": 529426799,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1261126,
@@ -490,6 +505,16 @@
       "last_1v1": "2026-10-24"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1970,
+      "max_1v1": 2058,
+      "cur_tg": 1638,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-22",
+      "last_tg": "2026-12-16"
+    },
+    {
       "profile_id": 13192381,
       "tag": "niiino",
       "clan": "VL",
@@ -499,21 +524,6 @@
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
       "last_tg": "2026-12-20"
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1956,
-      "max_1v1": 2058,
-      "cur_tg": 1638,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 529424033,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2986966,
@@ -547,21 +557,6 @@
       "max_tg": 1858,
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-20"
-    },
-    {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1918,
-      "max_1v1": 2078,
-      "cur_tg": 1695,
-      "max_tg": 1755,
-      "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 529424033,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 235877,
@@ -600,6 +595,21 @@
       "max_tg": 1824,
       "last_tg": "2026-12-18",
       "last_1v1": "2026-10-16"
+    },
+    {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1904,
+      "max_1v1": 2078,
+      "cur_tg": 1695,
+      "max_tg": 1755,
+      "last_1v1": "2026-12-22",
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 529427376,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13241217,
