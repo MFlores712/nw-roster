@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2026-12-22T01:25:11Z",
+  "updated_at": "2026-12-22T01:30:15Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:19Z",
     "ranks": {
@@ -47,17 +47,12 @@
       "profile_id": 914665,
       "tag": "Caguamas",
       "country": "Mexico",
-      "cur_1v1": 2245,
+      "cur_1v1": 2223,
       "max_1v1": 2289,
       "cur_tg": 1911,
       "max_tg": 2024,
-      "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529407087,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-22",
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 1359694,
