@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T00:40:28Z",
+  "updated_at": "2026-12-23T00:50:16Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:19Z",
     "ranks": {
@@ -248,21 +248,6 @@
       "last_tg": "2026-12-21"
     },
     {
-      "profile_id": 5803221,
-      "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2237,
-      "max_1v1": 2296,
-      "cur_tg": 1683,
-      "max_tg": 1704,
-      "last_tg": "2026-12-22",
-      "last_1v1": "2026-12-23",
-      "live": {
-        "match": 529618392,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 914665,
       "tag": "Caguamas",
       "clan": "MZTK",
@@ -282,6 +267,16 @@
       "max_tg": 1995,
       "last_1v1": "2026-12-22",
       "last_tg": "2026-12-19"
+    },
+    {
+      "profile_id": 5803221,
+      "tag": "Mahmoud Ahmadinejad",
+      "cur_1v1": 2215,
+      "max_1v1": 2296,
+      "cur_tg": 1683,
+      "max_tg": 1704,
+      "last_tg": "2026-12-22",
+      "last_1v1": "2026-12-23"
     },
     {
       "profile_id": 310739,
@@ -460,14 +455,14 @@
     {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 2020,
+      "cur_1v1": 2005,
       "max_1v1": 2058,
       "cur_tg": 1650,
       "max_tg": 1689,
       "last_1v1": "2026-12-23",
       "last_tg": "2026-12-22",
       "live": {
-        "match": 529619168,
+        "match": 529622085,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -557,7 +552,12 @@
       "cur_tg": 1686,
       "max_tg": 1798,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 529621444,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 324005,
