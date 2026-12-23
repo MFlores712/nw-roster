@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T04:40:17Z",
+  "updated_at": "2026-12-23T04:50:16Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:19Z",
     "ranks": {
@@ -280,6 +280,16 @@
       "last_tg": "2026-12-11"
     },
     {
+      "profile_id": 5803221,
+      "tag": "Mahmoud Ahmadinejad",
+      "cur_1v1": 2207,
+      "max_1v1": 2296,
+      "cur_tg": 1683,
+      "max_tg": 1704,
+      "last_tg": "2026-12-22",
+      "last_1v1": "2026-12-23"
+    },
+    {
       "profile_id": 3816609,
       "tag": "iamkaito",
       "clan": "nW",
@@ -289,21 +299,6 @@
       "max_tg": 1933,
       "last_1v1": "2026-12-22",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 5803221,
-      "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2199,
-      "max_1v1": 2296,
-      "cur_tg": 1683,
-      "max_tg": 1704,
-      "last_tg": "2026-12-22",
-      "last_1v1": "2026-12-23",
-      "live": {
-        "match": 529656501,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2850920,
@@ -442,15 +437,10 @@
       "clan": "SotC",
       "cur_1v1": 2031,
       "max_1v1": 2039,
-      "cur_tg": 1856,
+      "cur_tg": 1838,
       "max_tg": 1888,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 529656600,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-23"
     },
     {
       "profile_id": 2291749,
@@ -536,7 +526,12 @@
       "cur_tg": 1710,
       "max_tg": 1858,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529659013,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 324005,
