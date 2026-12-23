@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T22:40:14Z",
+  "updated_at": "2026-12-23T22:50:16Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -194,7 +194,12 @@
       "cur_tg": 1802,
       "max_tg": 2072,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-23"
+      "last_1v1": "2026-12-23",
+      "live": {
+        "match": 529823188,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9666666,
@@ -229,15 +234,10 @@
       "clan": "hK",
       "cur_1v1": 2263,
       "max_1v1": 2273,
-      "cur_tg": 1895,
+      "cur_tg": 1909,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-23",
-      "live": {
-        "match": 529821142,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-23"
     },
     {
       "profile_id": 4412109,
@@ -313,14 +313,14 @@
     {
       "profile_id": 5803221,
       "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
-      "cur_1v1": 2211,
+      "cur_1v1": 2189,
       "max_1v1": 2296,
       "cur_tg": 1683,
       "max_tg": 1704,
       "last_tg": "2026-12-22",
       "last_1v1": "2026-12-23",
       "live": {
-        "match": 529819303,
+        "match": 529824055,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -345,13 +345,7 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 529821142,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 917863,
