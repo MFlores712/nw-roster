@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T02:10:24Z",
+  "updated_at": "2026-12-23T02:20:16Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:19Z",
     "ranks": {
@@ -189,7 +189,12 @@
       "cur_tg": 1795,
       "max_tg": 2072,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-22"
+      "last_1v1": "2026-12-22",
+      "live": {
+        "match": 529636542,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 9666666,
@@ -212,7 +217,12 @@
       "cur_tg": 1937,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-23"
+      "last_tg": "2026-12-23",
+      "live": {
+        "match": 529636542,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1485562,
@@ -269,21 +279,6 @@
       "last_tg": "2026-12-19"
     },
     {
-      "profile_id": 5803221,
-      "tag": "Mahmoud Ahmadinejad",
-      "cur_1v1": 2215,
-      "max_1v1": 2296,
-      "cur_tg": 1683,
-      "max_tg": 1704,
-      "last_tg": "2026-12-22",
-      "last_1v1": "2026-12-23",
-      "live": {
-        "match": 529631979,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 310739,
       "tag": "Hostión",
       "clan": "hK",
@@ -304,6 +299,16 @@
       "max_tg": 1933,
       "last_1v1": "2026-12-22",
       "last_tg": "2026-12-22"
+    },
+    {
+      "profile_id": 5803221,
+      "tag": "Mahmoud Ahmadinejad",
+      "cur_1v1": 2194,
+      "max_1v1": 2296,
+      "cur_tg": 1683,
+      "max_tg": 1704,
+      "last_tg": "2026-12-22",
+      "last_1v1": "2026-12-23"
     },
     {
       "profile_id": 2850920,
