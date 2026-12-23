@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-23T14:00:36Z",
+  "updated_at": "2026-12-23T16:00:25Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -224,7 +224,13 @@
       "cur_tg": 1196,
       "max_tg": 1314,
       "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 529741509,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "EXILE | lopy32"
+      }
     }
   ],
   "show_top": 15
