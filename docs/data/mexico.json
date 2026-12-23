@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T06:45:13Z",
+  "updated_at": "2026-12-23T06:50:13Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:19Z",
     "ranks": {
@@ -237,6 +237,16 @@
       "last_tg": "2026-12-22"
     },
     {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2238,
+      "max_1v1": 2353,
+      "cur_tg": 1933,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-23",
+      "last_tg": "2026-12-19"
+    },
+    {
       "profile_id": 757886,
       "tag": "DarK_KnighT_",
       "clan": "VN",
@@ -246,21 +256,6 @@
       "max_tg": 2050,
       "last_1v1": "2026-12-22",
       "last_tg": "2026-12-21"
-    },
-    {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2234,
-      "max_1v1": 2353,
-      "cur_tg": 1933,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529669987,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 3816609,
@@ -358,7 +353,13 @@
       "cur_tg": 1894,
       "max_tg": 1894,
       "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-23"
+      "last_tg": "2026-12-23",
+      "live": {
+        "match": 529671473,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Capibarita"
+      }
     },
     {
       "profile_id": 358501,
@@ -445,7 +446,12 @@
       "cur_tg": 1869,
       "max_tg": 1888,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-23"
+      "last_tg": "2026-12-23",
+      "live": {
+        "match": 529671473,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2291749,
