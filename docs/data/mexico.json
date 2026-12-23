@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T03:35:15Z",
+  "updated_at": "2026-12-23T03:40:14Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:19Z",
     "ranks": {
@@ -345,22 +345,6 @@
       "last_tg": "2026-12-21"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "MZTK",
-      "cur_1v1": 2076,
-      "max_1v1": 2210,
-      "cur_tg": 1739,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 529643964,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1261126,
       "tag": "Spirit",
       "clan": "SotC",
@@ -392,6 +376,22 @@
       "max_tg": 1919,
       "last_1v1": "2026-06-27",
       "last_tg": "2026-12-15"
+    },
+    {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "MZTK",
+      "cur_1v1": 2051,
+      "max_1v1": 2210,
+      "cur_tg": 1739,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-23",
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 529649036,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4764520,
@@ -564,7 +564,12 @@
       "cur_tg": 1686,
       "max_tg": 1798,
       "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 529648676,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 467847,
@@ -616,7 +621,7 @@
       "last_tg": "2026-11-03",
       "last_1v1": "2026-11-03",
       "live": {
-        "match": 529643198,
+        "match": 529648778,
         "game": "Unranked",
         "format": "4v4",
         "account": "[GDL]BetoxAOE"
