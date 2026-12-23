@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T17:40:34Z",
+  "updated_at": "2026-12-23T17:55:13Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -170,6 +170,17 @@
       "last_tg": "2026-10-14"
     },
     {
+      "profile_id": 312774,
+      "tag": "Keno_",
+      "clan": "hK",
+      "cur_1v1": 2369,
+      "max_1v1": 2469,
+      "cur_tg": 1802,
+      "max_tg": 2072,
+      "last_tg": "2026-12-23",
+      "last_1v1": "2026-12-23"
+    },
+    {
       "profile_id": 580573,
       "tag": "Puerco Black",
       "clan": "hK",
@@ -179,22 +190,6 @@
       "max_tg": 1974,
       "last_1v1": "2026-12-14",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 312774,
-      "tag": "Keno_",
-      "clan": "hK",
-      "cur_1v1": 2357,
-      "max_1v1": 2469,
-      "cur_tg": 1802,
-      "max_tg": 2072,
-      "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-23",
-      "live": {
-        "match": 529760165,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 9666666,
