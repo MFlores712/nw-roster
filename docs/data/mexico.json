@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T19:00:20Z",
+  "updated_at": "2026-12-23T19:05:35Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -241,15 +241,10 @@
       "clan": "VN",
       "cur_1v1": 2237,
       "max_1v1": 2301,
-      "cur_tg": 1961,
+      "cur_tg": 1966,
       "max_tg": 2050,
       "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-23",
-      "live": {
-        "match": 529771126,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-23"
     },
     {
       "profile_id": 3816609,
@@ -491,21 +486,6 @@
       "last_tg": "2026-12-23"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1952,
-      "max_1v1": 2058,
-      "cur_tg": 1650,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 529775068,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2986966,
       "tag": "JPGP",
       "clan": "VL",
@@ -517,20 +497,25 @@
       "last_1v1": "2026-10-13"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1939,
+      "max_1v1": 2058,
+      "cur_tg": 1650,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-23",
+      "last_tg": "2026-12-22"
+    },
+    {
       "profile_id": 1249720,
       "tag": "Lice_Slide",
       "clan": "VN",
       "cur_1v1": 1933,
       "max_1v1": 2121,
-      "cur_tg": 1959,
+      "cur_tg": 1964,
       "max_tg": 1997,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-23",
-      "live": {
-        "match": 529771126,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-23"
     },
     {
       "profile_id": 3285258,
