@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-23T01:30:25Z",
+  "updated_at": "2026-12-23T01:35:28Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:19Z",
     "ranks": {
@@ -110,7 +110,13 @@
       "cur_tg": 1850,
       "max_tg": 1893,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 529628462,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "NuMa | Susanoo no Mikoto"
+      }
     },
     {
       "profile_id": 5368998,
@@ -167,19 +173,24 @@
       "cur_tg": 1409,
       "max_tg": 1630,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 529628945,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2134856,
       "tag": "Jacko",
-      "cur_1v1": 1791,
+      "cur_1v1": 1805,
       "max_1v1": 1867,
       "cur_tg": 1119,
       "max_tg": 1119,
       "last_1v1": "2026-12-23",
       "last_tg": "2025-03-14",
       "live": {
-        "match": 529628406,
+        "match": 529629054,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -203,7 +214,12 @@
       "cur_tg": 1723,
       "max_tg": 1855,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-23"
+      "last_tg": "2026-12-23",
+      "live": {
+        "match": 529628462,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12930522,
