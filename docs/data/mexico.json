@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T23:20:14Z",
+  "updated_at": "2026-12-23T23:25:13Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -107,17 +107,12 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2589,
+      "cur_1v1": 2572,
       "max_1v1": 2703,
       "cur_tg": 2131,
       "max_tg": 2254,
       "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-23",
-      "live": {
-        "match": 529826442,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-23"
     },
     {
       "profile_id": 401359,
@@ -224,6 +219,22 @@
       }
     },
     {
+      "profile_id": 310739,
+      "tag": "Hostión",
+      "clan": "hK",
+      "cur_1v1": 2263,
+      "max_1v1": 2484,
+      "cur_tg": 1807,
+      "max_tg": 1959,
+      "last_1v1": "2026-12-23",
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 529829951,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 13138746,
       "tag": "FraKTal_Black",
       "clan": "hK",
@@ -244,22 +255,6 @@
       "max_tg": 2142,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 310739,
-      "tag": "Hostión",
-      "clan": "hK",
-      "cur_1v1": 2246,
-      "max_1v1": 2484,
-      "cur_tg": 1807,
-      "max_tg": 1959,
-      "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 529827198,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 757886,
@@ -561,21 +556,6 @@
       "last_1v1": "2026-10-16"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1897,
-      "max_1v1": 2058,
-      "cur_tg": 1650,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 529824638,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
       "cur_1v1": 1887,
@@ -584,6 +564,16 @@
       "max_tg": 1755,
       "last_1v1": "2026-12-22",
       "last_tg": "2026-12-13"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1884,
+      "max_1v1": 2058,
+      "cur_tg": 1650,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-23",
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 235877,
