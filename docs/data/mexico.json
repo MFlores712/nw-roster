@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T22:00:21Z",
+  "updated_at": "2026-12-23T22:05:15Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -112,7 +112,12 @@
       "cur_tg": 2131,
       "max_tg": 2254,
       "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-23"
+      "last_tg": "2026-12-23",
+      "live": {
+        "match": 529814059,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 401359,
@@ -209,6 +214,21 @@
       "last_seen": "2025-06-11"
     },
     {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2282,
+      "max_1v1": 2353,
+      "cur_tg": 1933,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-23",
+      "last_tg": "2026-12-19",
+      "live": {
+        "match": 529814793,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 13138746,
       "tag": "FraKTal_Black",
       "clan": "hK",
@@ -220,19 +240,15 @@
       "last_tg": "2026-12-23"
     },
     {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2261,
-      "max_1v1": 2353,
-      "cur_tg": 1933,
-      "max_tg": 1995,
+      "profile_id": 310739,
+      "tag": "Hostión",
+      "clan": "hK",
+      "cur_1v1": 2259,
+      "max_1v1": 2484,
+      "cur_tg": 1807,
+      "max_tg": 1959,
       "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529811910,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-11"
     },
     {
       "profile_id": 4412109,
@@ -244,22 +260,6 @@
       "max_tg": 2142,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 310739,
-      "tag": "Hostión",
-      "clan": "hK",
-      "cur_1v1": 2250,
-      "max_1v1": 2484,
-      "cur_tg": 1807,
-      "max_tg": 1959,
-      "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 529809811,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 757886,
@@ -356,13 +356,7 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 529809740,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1947348,
