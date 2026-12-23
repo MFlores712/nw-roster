@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T01:10:15Z",
+  "updated_at": "2026-12-23T01:15:31Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:19Z",
     "ranks": {
@@ -466,7 +466,12 @@
       "cur_tg": 1706,
       "max_tg": 1865,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 529625719,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 3254820,
@@ -514,7 +519,12 @@
       "cur_tg": 1750,
       "max_tg": 1824,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-10-13"
+      "last_1v1": "2026-10-13",
+      "live": {
+        "match": 529625719,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1249720,
@@ -539,22 +549,6 @@
       "last_tg": "2026-12-20"
     },
     {
-      "profile_id": 235877,
-      "tag": "AsMelodiant",
-      "clan": "VENÓN",
-      "cur_1v1": 1911,
-      "max_1v1": 2013,
-      "cur_tg": 1686,
-      "max_tg": 1798,
-      "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 529624587,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 324005,
       "tag": "Zko",
       "clan": "VN",
@@ -577,6 +571,17 @@
       "last_1v1": "2026-10-16"
     },
     {
+      "profile_id": 235877,
+      "tag": "AsMelodiant",
+      "clan": "VENÓN",
+      "cur_1v1": 1905,
+      "max_1v1": 2013,
+      "cur_tg": 1686,
+      "max_tg": 1798,
+      "last_1v1": "2026-12-23",
+      "last_tg": "2026-12-22"
+    },
+    {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
       "cur_1v1": 1887,
@@ -595,7 +600,12 @@
       "cur_tg": 1702,
       "max_tg": 1737,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529624212,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 233625,
