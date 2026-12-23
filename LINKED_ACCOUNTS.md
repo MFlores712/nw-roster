@@ -1,6 +1,6 @@
 # Linked accounts
 
-Generated 2026-12-22T14:00:19Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
+Generated 2026-12-23T14:00:36Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
 Used to show players LIVE when they play on any of their accounts. Ratings are RM 1v1.
 
 ## new Wave
@@ -55,7 +55,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | KH BooMBastic_ | hK / Charles Martel (1543) |
 | SotC PerezPodrido | — |
 | __Chino | — |
-| CL SynfonY | SynfonY (1949), The_Godfather (1648, 2 links away), Combi / Volker (1654, 2 links away), SynfonY__ (2100, 2 links away), SynfonY17 (1851, 2 links away) |
+| CL SynfonY | SynfonY (1949), The_Godfather (1648, 2 links away), Combi / Volker (1654, 2 links away), SynfonY__ (2100, 2 links away), SynfonY17 (1840, 2 links away) |
 | hK HGB | HelloGoodBye_ (1997) |
 | VENÓN PuNii | VENÓN / Aweonao Qliao (2009), ERICH VON MANSTEIN (1856, 2 links away), Parcero Erotico (2034, 2 links away), ReBeL_Roshi (—, 2 links away), [5oy] RockLee_ (—, 2 links away), GaiSensei (1341, 2 links away), PIKACHU95 (973, 2 links away), OmegaFC (1232, 2 links away), VENÓN / FRIDOTA (2041, 2 links away), VENÓN / seemylame (2031, 2 links away), ElMiauricho (2035, 2 links away) |
 | Mahmoud Ahmadinejad | emmanueldltq08 (1463) |
@@ -68,7 +68,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | Ux BlueUltra | — |
 | Ux Nova | — |
 | MooN | Annlost13 (1712), Luna (1644), MooN / Lunatico (1831), al03069175 (1478) |
-| SotC Spirit | Capibarita (1322) |
+| SotC Spirit | Capibarita (1388) |
 | VL Mibel | Simbolos (1912) |
 
 ## Colombia
@@ -77,7 +77,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 |---|---|
 | Ux Ozone | Marcus Fenix (—), O3 (2123), DS_Negan (—) |
 | Manuel | — |
-| NuMa AngelR | monroyjohan29 (—), [NuMa] MancoFarfan (1340), Xever Clan de Hpts (1427), NuMa / AngelR2 (2382), NuMa / Empire (1679, 2 links away), VoyMeta (1568, 3 links away) |
+| NuMa AngelR | monroyjohan29 (—), [NuMa] MancoFarfan (1340), Xever Clan de Hpts (1427), NuMa / AngelR2 (2382), NuMa / Empire (1712, 2 links away), VoyMeta (1568, 3 links away) |
 | VL Tou | Retember (2026), Seteada Remix (1503, 2 links away) |
 | JOLIAT | Alvaro_Uribest (1931), Man_at_Laptop (2049) |
 | NuMa OliverAtom | Voywall (1859) |
@@ -100,7 +100,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | VIT Hearttt | X (—) |
 | me mordió un deaker | Dimo (2447), Anubis (2152), _DonCagón (2370), santiago (2286) |
 | LE WilliamS | LE / WilliamS (2360) |
-| CTM Lelouch | CTM / Lelouch ELO bajito y sueñ (1851), CTM / Lelouch Jogo Bonito (2235), DK_Chris Evans (1769), IA (2134), CTM / Lelouch jugando borracho (2222), Combi / Controla tus palabras (1740) |
+| CTM Lelouch | CTM / Lelouch ELO bajito y zZzZ (1877), CTM / Lelouch Jogo Bonito (2235), DK_Chris Evans (1769), IA (2134), CTM / Lelouch jugando borracho (2222), Combi / Controla tus palabras (1740) |
 | CL Rey Enigmaaa | [CL] The Fabulous Merasmus (1731), Lord Of War con Tuberculosis (—, 2 links away), [CL] Tatán (1471, 2 links away), CL / PainFelipeJupyCastigador (2011, 2 links away) |
 | VL Lil Franco | Ferxxo (1998) |
 | LvSP Réyiman | Akira Toreyama (—) |
@@ -112,6 +112,6 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | _The_Oldergold | — |
 | LE Dia franptom | LE / Emaxcito2 (1964), LE/ valx1111 (—) |
 | KinG of QUILLA | — |
-| CTM VaccumDestroyer | EXILE / lopy32 (712), CTM / VaccumDestroyer (1683), alexandra1845 (—), levatoan96 (—) |
+| EXILE lopy32 | EXILE / lopy32 (746), CTM / VaccumDestroyer (1683), alexandra1845 (—), levatoan96 (—) |
 | HR RH | HR PUGRRITO (2124), Mini pug (1572, 2 links away), Panini (—, 2 links away), BACHIRA (1505, 2 links away), PN / FULL DEFEND (1800, 2 links away), Andreu pero sin manos (1823, 2 links away), Susy Diaz (1601, 2 links away), Ceviche de elite (1838, 2 links away), Pugrrito (2008, 2 links away), HR SHOKO (2076, 2 links away) |
 | LE La vacuna del dengue | julio123 (—) |
