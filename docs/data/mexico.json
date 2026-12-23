@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T21:45:14Z",
+  "updated_at": "2026-12-23T21:50:17Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -139,7 +139,12 @@
       "cur_tg": 1915,
       "max_tg": 1959,
       "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-23"
+      "last_1v1": "2026-12-23",
+      "live": {
+        "match": 529811405,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4221810,
@@ -214,14 +219,24 @@
       "clan": "hK",
       "cur_1v1": 2263,
       "max_1v1": 2273,
-      "cur_tg": 1888,
+      "cur_tg": 1895,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-23",
+      "last_tg": "2026-12-23"
+    },
+    {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2261,
+      "max_1v1": 2353,
+      "cur_tg": 1933,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-23",
+      "last_tg": "2026-12-19",
       "live": {
-        "match": 529805672,
-        "game": "Team Random Map",
-        "format": "3v3"
+        "match": 529811910,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
@@ -252,21 +267,6 @@
       }
     },
     {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2246,
-      "max_1v1": 2353,
-      "cur_tg": 1933,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529805283,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 757886,
       "tag": "DarK_KnighT_",
       "clan": "VN",
@@ -277,7 +277,7 @@
       "last_1v1": "2026-12-23",
       "last_tg": "2026-12-23",
       "live": {
-        "match": 529808995,
+        "match": 529811017,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
