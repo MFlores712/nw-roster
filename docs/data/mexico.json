@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T02:25:14Z",
+  "updated_at": "2026-12-23T02:30:18Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:19Z",
     "ranks": {
@@ -404,6 +404,17 @@
       "last_tg": "2026-12-15"
     },
     {
+      "profile_id": 4764520,
+      "tag": "BooMBastic_",
+      "clan": "KH",
+      "cur_1v1": 2047,
+      "max_1v1": 2060,
+      "cur_tg": 1730,
+      "max_tg": 1813,
+      "last_tg": "2026-12-22",
+      "last_1v1": "2026-12-23"
+    },
+    {
       "profile_id": 2876835,
       "tag": "Abejorro",
       "clan": "MZTK",
@@ -445,22 +456,6 @@
       "max_tg": 1888,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 4764520,
-      "tag": "BooMBastic_",
-      "clan": "KH",
-      "cur_1v1": 2030,
-      "max_1v1": 2060,
-      "cur_tg": 1730,
-      "max_tg": 1813,
-      "last_tg": "2026-12-22",
-      "last_1v1": "2026-12-22",
-      "live": {
-        "match": 529631795,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2291749,
