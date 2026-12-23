@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-23T18:10:16Z",
+  "updated_at": "2026-12-23T18:30:19Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -241,15 +241,10 @@
       "clan": "VN",
       "cur_1v1": 2237,
       "max_1v1": 2301,
-      "cur_tg": 1953,
+      "cur_tg": 1961,
       "max_tg": 2050,
       "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529764719,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-23"
     },
     {
       "profile_id": 3816609,
@@ -480,21 +475,6 @@
       "last_1v1": "2026-10-24"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1960,
-      "max_1v1": 2058,
-      "cur_tg": 1650,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 529766043,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13192381,
       "tag": "niiino",
       "clan": "VL",
@@ -504,6 +484,16 @@
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
       "last_tg": "2026-12-23"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1952,
+      "max_1v1": 2058,
+      "cur_tg": 1650,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-23",
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 2986966,
@@ -522,15 +512,10 @@
       "clan": "VN",
       "cur_1v1": 1933,
       "max_1v1": 2121,
-      "cur_tg": 1951,
+      "cur_tg": 1959,
       "max_tg": 1997,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529764719,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-23"
     },
     {
       "profile_id": 3285258,
