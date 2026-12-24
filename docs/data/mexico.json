@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-24T07:00:36Z",
+  "updated_at": "2026-12-24T07:25:28Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -211,17 +211,12 @@
     {
       "profile_id": 9031952,
       "tag": "ChossMx",
-      "cur_1v1": 2298,
+      "cur_1v1": 2301,
       "max_1v1": 2353,
       "cur_tg": 1933,
       "max_tg": 1995,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529896048,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-19"
     },
     {
       "profile_id": 310739,

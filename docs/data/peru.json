@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-24T07:00:36Z",
+  "updated_at": "2026-12-24T07:25:28Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -221,15 +221,10 @@
       "clan": "EXILE",
       "cur_1v1": 775,
       "max_1v1": 1143,
-      "cur_tg": 1229,
+      "cur_tg": 1221,
       "max_tg": 1314,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 529896495,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-24"
     }
   ],
   "show_top": 15
