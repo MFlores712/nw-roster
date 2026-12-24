@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-24T00:30:19Z",
+  "updated_at": "2026-12-24T00:35:12Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -189,7 +189,13 @@
       "cur_tg": 1802,
       "max_tg": 2072,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-24"
+      "last_1v1": "2026-12-24",
+      "live": {
+        "match": 529841433,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "hK | RanDoM"
+      }
     },
     {
       "profile_id": 9666666,
