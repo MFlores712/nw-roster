@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-24T21:20:15Z",
+  "updated_at": "2026-12-24T21:25:15Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:21Z",
     "ranks": {
@@ -51,17 +51,12 @@
       "profile_id": 6838238,
       "tag": "AngelR",
       "clan": "NuMa",
-      "cur_1v1": 2347,
+      "cur_1v1": 2328,
       "max_1v1": 2380,
       "cur_tg": 1787,
       "max_tg": 1836,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 530022151,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 2825261,
@@ -135,7 +130,13 @@
       "cur_tg": 1871,
       "max_tg": 1871,
       "last_tg": "2026-11-14",
-      "last_1v1": "2026-11-23"
+      "last_1v1": "2026-11-23",
+      "live": {
+        "match": 530026756,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Tintin"
+      }
     },
     {
       "profile_id": 1062980,
