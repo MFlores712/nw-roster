@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-24T23:30:17Z",
+  "updated_at": "2026-12-24T23:35:14Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:21Z",
     "ranks": {
@@ -109,15 +109,10 @@
       "clan": "Ux",
       "cur_1v1": 2572,
       "max_1v1": 2703,
-      "cur_tg": 2150,
+      "cur_tg": 2152,
       "max_tg": 2254,
       "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 530040255,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-24"
     },
     {
       "profile_id": 401359,
@@ -330,13 +325,7 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 530044667,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1947348,
@@ -496,15 +485,10 @@
       "clan": "VL",
       "cur_1v1": 1960,
       "max_1v1": 1960,
-      "cur_tg": 1747,
+      "cur_tg": 1755,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 530040255,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-24"
     },
     {
       "profile_id": 2986966,
@@ -551,21 +535,6 @@
       "last_1v1": "2026-10-16"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1889,
-      "max_1v1": 2058,
-      "cur_tg": 1650,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 530044667,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
       "cur_1v1": 1887,
@@ -584,6 +553,16 @@
       "cur_tg": 1686,
       "max_tg": 1798,
       "last_1v1": "2026-12-23",
+      "last_tg": "2026-12-22"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1873,
+      "max_1v1": 2058,
+      "cur_tg": 1650,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-24",
       "last_tg": "2026-12-22"
     },
     {
