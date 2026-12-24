@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-24T04:25:14Z",
+  "updated_at": "2026-12-24T04:30:16Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -189,13 +189,7 @@
       "cur_tg": 1802,
       "max_tg": 2072,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-24",
-      "live": {
-        "match": 529875491,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "hK | RanDoM"
-      }
+      "last_1v1": "2026-12-24"
     },
     {
       "profile_id": 9666666,
@@ -383,6 +377,17 @@
       "last_1v1": "2026-12-19"
     },
     {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "MZTK",
+      "cur_1v1": 2059,
+      "max_1v1": 2210,
+      "cur_tg": 1739,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-24",
+      "last_tg": "2026-12-22"
+    },
+    {
       "profile_id": 400111,
       "tag": "Mibel",
       "clan": "VL",
@@ -392,22 +397,6 @@
       "max_tg": 1919,
       "last_1v1": "2026-06-27",
       "last_tg": "2026-12-15"
-    },
-    {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "MZTK",
-      "cur_1v1": 2048,
-      "max_1v1": 2210,
-      "cur_tg": 1739,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 529874083,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4764520,
