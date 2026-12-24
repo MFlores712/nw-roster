@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-24T05:40:13Z",
+  "updated_at": "2026-12-24T06:05:13Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -219,18 +219,12 @@
       },
       "tag": "lopy32",
       "clan": "EXILE",
-      "cur_1v1": 759,
+      "cur_1v1": 775,
       "max_1v1": 1143,
       "cur_tg": 1196,
       "max_tg": 1314,
-      "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 529887023,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "EXILE | lopy32"
-      }
+      "last_1v1": "2026-12-24",
+      "last_tg": "2026-12-11"
     }
   ],
   "show_top": 15
