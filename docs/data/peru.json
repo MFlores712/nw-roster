@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-24T17:50:13Z",
+  "updated_at": "2026-12-24T18:15:15Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:21Z",
     "ranks": {
@@ -42,15 +42,10 @@
       "tag": "me mordió un deaker",
       "cur_1v1": 2620,
       "max_1v1": 2623,
-      "cur_tg": 1940,
+      "cur_tg": 1918,
       "max_tg": 1946,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 529987716,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-24"
     },
     {
       "profile_id": 9558892,
@@ -135,7 +130,12 @@
       "cur_tg": 1796,
       "max_tg": 1883,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-09-24"
+      "last_1v1": "2026-09-24",
+      "live": {
+        "match": 529992307,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13518993,
