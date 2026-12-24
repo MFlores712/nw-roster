@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2026-12-24T03:25:15Z",
+  "updated_at": "2026-12-24T03:45:15Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -80,7 +80,12 @@
       "cur_tg": 1739,
       "max_tg": 1747,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 529871815,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2876835,
