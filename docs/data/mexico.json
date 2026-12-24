@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-24T19:40:22Z",
+  "updated_at": "2026-12-24T19:45:14Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:21Z",
     "ranks": {
@@ -347,17 +347,12 @@
       "profile_id": 917863,
       "tag": "Romell13",
       "clan": "hK",
-      "cur_1v1": 2087,
+      "cur_1v1": 2075,
       "max_1v1": 2233,
       "cur_tg": 1815,
       "max_tg": 1838,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-11-05",
-      "live": {
-        "match": 530004795,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-05"
     },
     {
       "profile_id": 1261126,
@@ -368,7 +363,13 @@
       "cur_tg": 1922,
       "max_tg": 1922,
       "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-24"
+      "last_tg": "2026-12-24",
+      "live": {
+        "match": 530008027,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Capibarita"
+      }
     },
     {
       "profile_id": 358501,
