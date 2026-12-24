@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-24T20:25:13Z",
+  "updated_at": "2026-12-24T20:30:18Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:21Z",
     "ranks": {
@@ -129,7 +129,7 @@
       "profile_id": 12723994,
       "tag": "PuNii",
       "clan": "VENÓN",
-      "cur_1v1": 2473,
+      "cur_1v1": 2447,
       "max_1v1": 2492,
       "cur_tg": 1915,
       "max_tg": 1959,
@@ -150,7 +150,13 @@
       "cur_tg": 1916,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 530016613,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "The_Fury"
+      }
     },
     {
       "profile_id": 2598146,
@@ -314,13 +320,7 @@
       "cur_tg": 1663,
       "max_tg": 1820,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 530011229,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "Chimirindo"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 9770338,
@@ -364,13 +364,7 @@
       "cur_tg": 1922,
       "max_tg": 1922,
       "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 530013388,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Capibarita"
-      }
+      "last_tg": "2026-12-24"
     },
     {
       "profile_id": 358501,
