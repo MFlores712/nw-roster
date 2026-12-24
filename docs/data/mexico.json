@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-24T23:40:14Z",
+  "updated_at": "2026-12-24T23:55:24Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:21Z",
     "ranks": {
@@ -194,7 +194,23 @@
       "cur_tg": 1802,
       "max_tg": 2072,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-24"
+      "last_1v1": "2026-12-24",
+      "live": {
+        "match": 530049124,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
+      "profile_id": 310739,
+      "tag": "Hostión",
+      "clan": "hK",
+      "cur_1v1": 2302,
+      "max_1v1": 2484,
+      "cur_tg": 1807,
+      "max_tg": 1959,
+      "last_1v1": "2026-12-24",
+      "last_tg": "2026-12-11"
     },
     {
       "profile_id": 9666666,
@@ -207,22 +223,6 @@
       "last_tg": "2025-06-11",
       "inactive": true,
       "last_seen": "2025-06-11"
-    },
-    {
-      "profile_id": 310739,
-      "tag": "Hostión",
-      "clan": "hK",
-      "cur_1v1": 2289,
-      "max_1v1": 2484,
-      "cur_tg": 1807,
-      "max_tg": 1959,
-      "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 530046314,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13138746,
