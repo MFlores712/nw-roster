@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-24T05:35:13Z",
+  "updated_at": "2026-12-24T05:40:13Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -101,7 +101,13 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 529887266,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "[GDL] Chuchito"
+      }
     },
     {
       "profile_id": 2920057,
@@ -336,13 +342,7 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 529884308,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1947348,
@@ -364,7 +364,12 @@
       "cur_tg": 1917,
       "max_tg": 1917,
       "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-24"
+      "last_tg": "2026-12-24",
+      "live": {
+        "match": 529886902,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 358501,
@@ -541,6 +546,16 @@
       "last_1v1": "2026-10-16"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1893,
+      "max_1v1": 2058,
+      "cur_tg": 1650,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-24",
+      "last_tg": "2026-12-22"
+    },
+    {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
       "cur_1v1": 1887,
@@ -560,21 +575,6 @@
       "max_tg": 1798,
       "last_1v1": "2026-12-23",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1880,
-      "max_1v1": 2058,
-      "cur_tg": 1650,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 529885988,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13241217,
