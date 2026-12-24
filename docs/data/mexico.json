@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-24T22:55:14Z",
+  "updated_at": "2026-12-24T23:00:19Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:21Z",
     "ranks": {
@@ -217,7 +217,12 @@
       "cur_tg": 1807,
       "max_tg": 1959,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 530041869,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13138746,
@@ -231,6 +236,16 @@
       "last_tg": "2026-12-24"
     },
     {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2259,
+      "max_1v1": 2353,
+      "cur_tg": 1949,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-24",
+      "last_tg": "2026-12-24"
+    },
+    {
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
@@ -240,21 +255,6 @@
       "max_tg": 2142,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2255,
-      "max_1v1": 2353,
-      "cur_tg": 1949,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 530039043,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 757886,
