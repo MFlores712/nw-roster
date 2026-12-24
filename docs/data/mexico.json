@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-24T01:25:25Z",
+  "updated_at": "2026-12-24T01:30:16Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -172,7 +172,13 @@
       "cur_tg": 1845,
       "max_tg": 1907,
       "last_1v1": "2026-11-11",
-      "last_tg": "2026-10-14"
+      "last_tg": "2026-10-14",
+      "live": {
+        "match": 529849715,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "hk | Daniel el travieso boy"
+      }
     },
     {
       "profile_id": 580573,
@@ -194,7 +200,13 @@
       "cur_tg": 1802,
       "max_tg": 2072,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-24"
+      "last_1v1": "2026-12-24",
+      "live": {
+        "match": 529849715,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "hK | RanDoM"
+      }
     },
     {
       "profile_id": 9666666,
@@ -243,7 +255,12 @@
       "cur_tg": 1890,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-23"
+      "last_tg": "2026-12-23",
+      "live": {
+        "match": 529849715,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4412109,
@@ -322,6 +339,17 @@
       "last_tg": "2026-12-21"
     },
     {
+      "profile_id": 917863,
+      "tag": "Romell13",
+      "clan": "hK",
+      "cur_1v1": 2111,
+      "max_1v1": 2233,
+      "cur_tg": 1815,
+      "max_tg": 1838,
+      "last_1v1": "2026-12-24",
+      "last_tg": "2026-11-05"
+    },
+    {
       "profile_id": 9770338,
       "tag": "SynfonY",
       "clan": "CL",
@@ -331,22 +359,6 @@
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
       "last_tg": "2026-12-12"
-    },
-    {
-      "profile_id": 917863,
-      "tag": "Romell13",
-      "clan": "hK",
-      "cur_1v1": 2099,
-      "max_1v1": 2233,
-      "cur_tg": 1815,
-      "max_tg": 1838,
-      "last_1v1": "2026-12-23",
-      "last_tg": "2026-11-05",
-      "live": {
-        "match": 529844303,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1947348,
@@ -412,7 +424,13 @@
       "cur_tg": 1742,
       "max_tg": 1813,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-23"
+      "last_1v1": "2026-12-23",
+      "live": {
+        "match": 529849715,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "hK | Charles Martel"
+      }
     },
     {
       "profile_id": 2876835,
