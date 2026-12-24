@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-24T14:00:21Z",
+  "updated_at": "2026-12-24T14:20:15Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:21Z",
     "ranks": {
@@ -56,7 +56,13 @@
       "cur_tg": 1787,
       "max_tg": 1836,
       "last_1v1": "2026-12-17",
-      "last_tg": "2026-12-17"
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 529948292,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "NuMa | Empire"
+      }
     },
     {
       "profile_id": 2825261,
@@ -133,6 +139,21 @@
       "last_1v1": "2026-11-23"
     },
     {
+      "profile_id": 2134856,
+      "tag": "Jacko",
+      "cur_1v1": 1856,
+      "max_1v1": 1867,
+      "cur_tg": 1119,
+      "max_tg": 1119,
+      "last_1v1": "2026-12-24",
+      "last_tg": "2025-03-14",
+      "live": {
+        "match": 529948953,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 1062980,
       "tag": "DeaH",
       "clan": "VLC",
@@ -142,21 +163,6 @@
       "max_tg": 1764,
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-16"
-    },
-    {
-      "profile_id": 2134856,
-      "tag": "Jacko",
-      "cur_1v1": 1837,
-      "max_1v1": 1867,
-      "cur_tg": 1119,
-      "max_tg": 1119,
-      "last_1v1": "2026-12-23",
-      "last_tg": "2025-03-14",
-      "live": {
-        "match": 529945156,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2479622,
