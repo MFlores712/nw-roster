@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-24T02:40:14Z",
+  "updated_at": "2026-12-24T02:45:15Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:36Z",
     "ranks": {
@@ -42,15 +42,10 @@
       "clan": "MZTK",
       "cur_1v1": 2375,
       "max_1v1": 2495,
-      "cur_tg": 1845,
+      "cur_tg": 1858,
       "max_tg": 1945,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 529858058,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-24"
     },
     {
       "profile_id": 6838238,
@@ -188,7 +183,12 @@
       "cur_tg": 1407,
       "max_tg": 1630,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-23"
+      "last_tg": "2026-12-23",
+      "live": {
+        "match": 529861496,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 10733016,
