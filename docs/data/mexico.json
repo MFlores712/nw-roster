@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-24T20:10:18Z",
+  "updated_at": "2026-12-24T20:15:15Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:21Z",
     "ranks": {
@@ -150,7 +150,13 @@
       "cur_tg": 1916,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 530013349,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "The_Fury"
+      }
     },
     {
       "profile_id": 2598146,
@@ -364,7 +370,13 @@
       "cur_tg": 1922,
       "max_tg": 1922,
       "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-24"
+      "last_tg": "2026-12-24",
+      "live": {
+        "match": 530013388,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Capibarita"
+      }
     },
     {
       "profile_id": 358501,
@@ -543,17 +555,12 @@
     {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 1902,
+      "cur_1v1": 1889,
       "max_1v1": 2058,
       "cur_tg": 1650,
       "max_tg": 1689,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 530007449,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 467847,
