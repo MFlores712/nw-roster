@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-25T16:35:12Z",
+  "updated_at": "2026-12-25T16:45:29Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -145,7 +145,13 @@
       "cur_tg": 1916,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 530167815,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "The_Fury"
+      }
     },
     {
       "profile_id": 2598146,
@@ -218,17 +224,12 @@
       "profile_id": 1485562,
       "tag": "MrOsoVC8",
       "clan": "VENÓN",
-      "cur_1v1": 2279,
+      "cur_1v1": 2286,
       "max_1v1": 2394,
       "cur_tg": 1839,
       "max_tg": 2099,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 530166327,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 13138746,
