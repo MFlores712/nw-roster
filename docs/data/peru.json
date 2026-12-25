@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-25T18:05:12Z",
+  "updated_at": "2026-12-25T18:25:15Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -181,35 +181,25 @@
       "last_1v1": "2026-10-01"
     },
     {
-      "profile_id": 4229962,
-      "tag": "Réyiman",
-      "clan": "LvSP",
-      "cur_1v1": 1920,
-      "max_1v1": 2139,
-      "cur_tg": 1480,
-      "max_tg": 1719,
-      "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 530182352,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4234652,
       "tag": "_The_Oldergold",
-      "cur_1v1": 1912,
+      "cur_1v1": 1926,
       "max_1v1": 1995,
       "cur_tg": 1552,
       "max_tg": 1719,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 530181233,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-21"
+    },
+    {
+      "profile_id": 4229962,
+      "tag": "Réyiman",
+      "clan": "LvSP",
+      "cur_1v1": 1914,
+      "max_1v1": 2139,
+      "cur_tg": 1480,
+      "max_tg": 1719,
+      "last_1v1": "2026-12-25",
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 2366434,
@@ -224,13 +214,7 @@
       "cur_tg": 1855,
       "max_tg": 1871,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-12-25",
-      "live": {
-        "match": 530182294,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | Lelouch Noel Jogo Bonito"
-      }
+      "last_1v1": "2026-12-25"
     },
     {
       "profile_id": 1865687,

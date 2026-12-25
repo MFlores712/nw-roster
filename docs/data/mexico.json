@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-25T18:10:13Z",
+  "updated_at": "2026-12-25T18:25:15Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -255,7 +255,12 @@
       "cur_tg": 1949,
       "max_tg": 1995,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-24"
+      "last_tg": "2026-12-24",
+      "live": {
+        "match": 530186605,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 757886,
@@ -285,15 +290,10 @@
       "clan": "MZTK",
       "cur_1v1": 2223,
       "max_1v1": 2289,
-      "cur_tg": 1927,
+      "cur_tg": 1906,
       "max_tg": 2024,
       "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-25",
-      "live": {
-        "match": 530182294,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-25"
     },
     {
       "profile_id": 5803221,
@@ -558,7 +558,12 @@
       "cur_tg": 1650,
       "max_tg": 1689,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 530186789,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 235877,
