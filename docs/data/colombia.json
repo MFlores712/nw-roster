@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-25T20:30:18Z",
+  "updated_at": "2026-12-25T20:55:15Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -42,12 +42,12 @@
       "clan": "MZTK",
       "cur_1v1": 2378,
       "max_1v1": 2495,
-      "cur_tg": 1839,
+      "cur_tg": 1852,
       "max_tg": 1945,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-24",
+      "last_tg": "2026-12-25",
       "live": {
-        "match": 530212435,
+        "match": 530218997,
         "game": "Team Random Map",
         "format": "2v2"
       }
@@ -140,7 +140,13 @@
       "cur_tg": 1871,
       "max_tg": 1871,
       "last_tg": "2026-11-14",
-      "last_1v1": "2026-11-23"
+      "last_1v1": "2026-11-23",
+      "live": {
+        "match": 530218045,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Tintin"
+      }
     },
     {
       "profile_id": 1062980,
