@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-25T20:10:27Z",
+  "updated_at": "2026-12-25T20:15:14Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -112,7 +112,12 @@
       "cur_tg": 2099,
       "max_tg": 2190,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-24"
+      "last_tg": "2026-12-24",
+      "live": {
+        "match": 530210337,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2920057,
@@ -221,6 +226,16 @@
       "last_seen": "2025-06-11"
     },
     {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2276,
+      "max_1v1": 2353,
+      "cur_tg": 1949,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-25",
+      "last_tg": "2026-12-24"
+    },
+    {
       "profile_id": 1485562,
       "tag": "MrOsoVC8",
       "clan": "VENÓN",
@@ -241,21 +256,6 @@
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
       "last_tg": "2026-12-24"
-    },
-    {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2255,
-      "max_1v1": 2353,
-      "cur_tg": 1949,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 530205453,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4412109,
@@ -440,7 +440,12 @@
       "cur_tg": 1803,
       "max_tg": 1860,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 530210031,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2926018,
