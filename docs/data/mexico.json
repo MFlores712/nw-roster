@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-25T00:10:14Z",
+  "updated_at": "2026-12-25T00:25:14Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:21Z",
     "ranks": {
@@ -252,6 +252,22 @@
       "last_tg": "2026-12-22"
     },
     {
+      "profile_id": 1485562,
+      "tag": "MrOsoVC8",
+      "clan": "VENÓN",
+      "cur_1v1": 2239,
+      "max_1v1": 2394,
+      "cur_tg": 1839,
+      "max_tg": 2099,
+      "last_1v1": "2026-12-25",
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 530052574,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 757886,
       "tag": "DarK_KnighT_",
       "clan": "VN",
@@ -272,22 +288,6 @@
       "max_tg": 1933,
       "last_1v1": "2026-12-23",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 1485562,
-      "tag": "MrOsoVC8",
-      "clan": "VENÓN",
-      "cur_1v1": 2223,
-      "max_1v1": 2394,
-      "cur_tg": 1839,
-      "max_tg": 2099,
-      "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 530049842,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 914665,
@@ -547,7 +547,12 @@
       "cur_tg": 1650,
       "max_tg": 1689,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 530052213,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 467847,
