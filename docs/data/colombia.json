@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-25T22:55:12Z",
+  "updated_at": "2026-12-25T23:05:14Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -135,7 +135,13 @@
       "cur_tg": 1871,
       "max_tg": 1871,
       "last_tg": "2026-11-14",
-      "last_1v1": "2026-11-23"
+      "last_1v1": "2026-11-23",
+      "live": {
+        "match": 530245649,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Tintin"
+      }
     },
     {
       "profile_id": 1062980,
