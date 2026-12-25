@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-25T19:20:15Z",
+  "updated_at": "2026-12-25T19:25:13Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -493,7 +493,13 @@
       "cur_tg": 1772,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 530199654,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "jax_teller"
+      }
     },
     {
       "profile_id": 2986966,
@@ -529,6 +535,16 @@
       "last_tg": "2026-12-24"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1921,
+      "max_1v1": 2058,
+      "cur_tg": 1650,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-25",
+      "last_tg": "2026-12-22"
+    },
+    {
       "profile_id": 12472496,
       "tag": "Nova",
       "clan": "Ux",
@@ -538,21 +554,6 @@
       "max_tg": 1824,
       "last_tg": "2026-12-25",
       "last_1v1": "2026-10-16"
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1898,
-      "max_1v1": 2058,
-      "cur_tg": 1650,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 530192456,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 467847,
