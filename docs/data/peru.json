@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-25T17:30:16Z",
+  "updated_at": "2026-12-25T17:40:14Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -127,7 +127,7 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1815,
+      "cur_tg": 1821,
       "max_tg": 1883,
       "last_tg": "2026-12-25",
       "last_1v1": "2026-09-24",
@@ -181,27 +181,22 @@
       "last_1v1": "2026-10-01"
     },
     {
-      "profile_id": 4234652,
-      "tag": "_The_Oldergold",
-      "cur_1v1": 1921,
-      "max_1v1": 1995,
-      "cur_tg": 1552,
-      "max_tg": 1719,
-      "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 530172589,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4229962,
       "tag": "Réyiman",
       "clan": "LvSP",
       "cur_1v1": 1920,
       "max_1v1": 2139,
       "cur_tg": 1480,
+      "max_tg": 1719,
+      "last_1v1": "2026-12-25",
+      "last_tg": "2026-12-21"
+    },
+    {
+      "profile_id": 4234652,
+      "tag": "_The_Oldergold",
+      "cur_1v1": 1912,
+      "max_1v1": 1995,
+      "cur_tg": 1552,
       "max_tg": 1719,
       "last_1v1": "2026-12-25",
       "last_tg": "2026-12-21"
