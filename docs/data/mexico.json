@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-25T22:50:28Z",
+  "updated_at": "2026-12-25T22:55:12Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -112,7 +112,12 @@
       "cur_tg": 2110,
       "max_tg": 2190,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 530243635,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2920057,
@@ -207,17 +212,12 @@
       "profile_id": 310739,
       "tag": "Juanito Alcachofa",
       "clan": "hK",
-      "cur_1v1": 2277,
+      "cur_1v1": 2290,
       "max_1v1": 2484,
       "cur_tg": 1807,
       "max_tg": 1959,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 530235540,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-11"
     },
     {
       "profile_id": 9031952,
