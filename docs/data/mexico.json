@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-25T00:25:14Z",
+  "updated_at": "2026-12-25T00:35:14Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:21Z",
     "ranks": {
@@ -101,7 +101,13 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 530053750,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "VENÓN | Mauricio"
+      }
     },
     {
       "profile_id": 2920057,
@@ -156,7 +162,12 @@
       "cur_tg": 2242,
       "max_tg": 2242,
       "last_tg": "2026-12-13",
-      "last_1v1": "2026-10-31"
+      "last_1v1": "2026-10-31",
+      "live": {
+        "match": 530053750,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 580573,
@@ -184,7 +195,7 @@
       "profile_id": 312774,
       "tag": "Keno_",
       "clan": "hK",
-      "cur_1v1": 2315,
+      "cur_1v1": 2332,
       "max_1v1": 2469,
       "cur_tg": 1802,
       "max_tg": 2072,
