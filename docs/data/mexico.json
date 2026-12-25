@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-25T00:40:15Z",
+  "updated_at": "2026-12-25T00:45:12Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:21Z",
     "ranks": {
@@ -341,7 +341,13 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 530054793,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "SynfonY17"
+      }
     },
     {
       "profile_id": 1947348,
@@ -551,21 +557,6 @@
       "last_1v1": "2026-10-16"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1889,
-      "max_1v1": 2058,
-      "cur_tg": 1650,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 530052213,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
       "cur_1v1": 1887,
@@ -585,6 +576,21 @@
       "max_tg": 1798,
       "last_1v1": "2026-12-23",
       "last_tg": "2026-12-22"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1870,
+      "max_1v1": 2058,
+      "cur_tg": 1650,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-25",
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 530054703,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13241217,
