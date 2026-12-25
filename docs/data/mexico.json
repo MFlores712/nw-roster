@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-25T02:05:14Z",
+  "updated_at": "2026-12-25T02:15:13Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:21Z",
     "ranks": {
@@ -101,13 +101,7 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 530061443,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "VENÓN | Mauricio"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 2920057,
@@ -159,15 +153,10 @@
       "clan": "VENÓN",
       "cur_1v1": 2409,
       "max_1v1": 2409,
-      "cur_tg": 2244,
-      "max_tg": 2244,
+      "cur_tg": 2247,
+      "max_tg": 2247,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-31",
-      "live": {
-        "match": 530061443,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-10-31"
     },
     {
       "profile_id": 580573,
@@ -507,15 +496,10 @@
       "clan": "VL",
       "cur_1v1": 1952,
       "max_1v1": 1972,
-      "cur_tg": 1767,
+      "cur_tg": 1772,
       "max_tg": 1824,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 530061470,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-10-13"
     },
     {
       "profile_id": 1249720,
@@ -634,12 +618,7 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03",
-      "live": {
-        "match": 530061443,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-03"
     }
   ],
   "show_top": 45,
