@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-25T23:35:13Z",
+  "updated_at": "2026-12-25T23:40:13Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -109,15 +109,10 @@
       "clan": "VENÓN",
       "cur_1v1": 2537,
       "max_1v1": 2537,
-      "cur_tg": 2092,
+      "cur_tg": 2076,
       "max_tg": 2190,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-25",
-      "live": {
-        "match": 530248687,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-25"
     },
     {
       "profile_id": 2920057,
@@ -217,7 +212,12 @@
       "cur_tg": 1807,
       "max_tg": 1959,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 530252512,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9031952,
@@ -285,20 +285,9 @@
       "last_tg": "2026-12-22"
     },
     {
-      "profile_id": 914665,
-      "tag": "Caguamas",
-      "clan": "MZTK",
-      "cur_1v1": 2232,
-      "max_1v1": 2289,
-      "cur_tg": 1907,
-      "max_tg": 2024,
-      "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-25"
-    },
-    {
       "profile_id": 5803221,
       "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
-      "cur_1v1": 2218,
+      "cur_1v1": 2232,
       "max_1v1": 2296,
       "cur_tg": 1683,
       "max_tg": 1704,
@@ -309,6 +298,17 @@
         "game": "1v1 Random Map",
         "format": "1v1"
       }
+    },
+    {
+      "profile_id": 914665,
+      "tag": "Caguamas",
+      "clan": "MZTK",
+      "cur_1v1": 2232,
+      "max_1v1": 2289,
+      "cur_tg": 1907,
+      "max_tg": 2024,
+      "last_1v1": "2026-12-25",
+      "last_tg": "2026-12-25"
     },
     {
       "profile_id": 2850920,
@@ -330,13 +330,7 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 530248866,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 1947348,
@@ -634,13 +628,7 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03",
-      "live": {
-        "match": 530245359,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL]CemenTox"
-      }
+      "last_1v1": "2026-11-03"
     }
   ],
   "show_top": 45,
