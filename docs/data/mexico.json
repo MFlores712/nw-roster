@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-25T22:10:16Z",
+  "updated_at": "2026-12-25T22:20:15Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -112,7 +112,12 @@
       "cur_tg": 2099,
       "max_tg": 2190,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-24"
+      "last_tg": "2026-12-24",
+      "live": {
+        "match": 530237006,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2920057,
@@ -531,7 +536,12 @@
       "cur_tg": 1650,
       "max_tg": 1689,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 530236666,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12472496,
@@ -618,7 +628,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 530234763,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "James P. Solivan"
+      }
     }
   ],
   "show_top": 45,
