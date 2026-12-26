@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T04:40:20Z",
+  "updated_at": "2026-12-26T04:50:29Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -156,7 +156,13 @@
       "cur_tg": 2247,
       "max_tg": 2247,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-31"
+      "last_1v1": "2026-10-31",
+      "live": {
+        "match": 530302787,
+        "game": "Quick Play Team Random Map",
+        "format": "4v4",
+        "account": "NotAcuna_"
+      }
     },
     {
       "profile_id": 580573,
