@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-26T21:25:12Z",
+  "updated_at": "2026-12-26T21:30:14Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -53,15 +53,10 @@
       "clan": "LE",
       "cur_1v1": 2415,
       "max_1v1": 2522,
-      "cur_tg": 1839,
+      "cur_tg": 1861,
       "max_tg": 1945,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530479579,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-26"
     },
     {
       "profile_id": 4706179,
@@ -89,17 +84,12 @@
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "nW",
-      "cur_1v1": 2065,
+      "cur_1v1": 2082,
       "max_1v1": 2151,
       "cur_tg": 1590,
       "max_tg": 1670,
       "last_tg": "2026-12-20",
-      "last_1v1": "2026-12-26",
-      "live": {
-        "match": 530473984,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-26"
     },
     {
       "profile_id": 3244108,
@@ -225,7 +215,13 @@
       "cur_tg": 1855,
       "max_tg": 1871,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-12-26"
+      "last_1v1": "2026-12-26",
+      "live": {
+        "match": 530480715,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "CTM | Lelouch Noel Jogo Bonito"
+      }
     },
     {
       "profile_id": 1865687,
