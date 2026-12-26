@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T20:45:14Z",
+  "updated_at": "2026-12-26T20:50:29Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -156,13 +156,7 @@
       "cur_tg": 2247,
       "max_tg": 2247,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-31",
-      "live": {
-        "match": 530461280,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "VENÓN | SiNisTeR"
-      }
+      "last_1v1": "2026-10-31"
     },
     {
       "profile_id": 312774,
@@ -198,6 +192,17 @@
       "last_tg": "2026-10-14"
     },
     {
+      "profile_id": 310739,
+      "tag": "Juanito Alcachofa",
+      "clan": "hK",
+      "cur_1v1": 2312,
+      "max_1v1": 2484,
+      "cur_tg": 1807,
+      "max_tg": 1959,
+      "last_1v1": "2026-12-26",
+      "last_tg": "2026-12-11"
+    },
+    {
       "profile_id": 9666666,
       "tag": "Guki",
       "cur_1v1": 2302,
@@ -219,22 +224,6 @@
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
       "last_tg": "2026-12-26"
-    },
-    {
-      "profile_id": 310739,
-      "tag": "Juanito Alcachofa",
-      "clan": "hK",
-      "cur_1v1": 2297,
-      "max_1v1": 2484,
-      "cur_tg": 1807,
-      "max_tg": 1959,
-      "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 530463848,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 9031952,
@@ -287,12 +276,7 @@
       "cur_tg": 1683,
       "max_tg": 1704,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-26",
-      "live": {
-        "match": 530461616,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-26"
     },
     {
       "profile_id": 914665,
