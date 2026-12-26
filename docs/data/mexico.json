@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T00:55:14Z",
+  "updated_at": "2026-12-26T01:00:31Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -279,6 +279,16 @@
       "last_tg": "2026-12-23"
     },
     {
+      "profile_id": 5803221,
+      "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
+      "cur_1v1": 2236,
+      "max_1v1": 2296,
+      "cur_tg": 1683,
+      "max_tg": 1704,
+      "last_tg": "2026-12-24",
+      "last_1v1": "2026-12-26"
+    },
+    {
       "profile_id": 3816609,
       "tag": "iamkaito",
       "clan": "nW",
@@ -288,21 +298,6 @@
       "max_tg": 1933,
       "last_1v1": "2026-12-23",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 5803221,
-      "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
-      "cur_1v1": 2232,
-      "max_1v1": 2296,
-      "cur_tg": 1683,
-      "max_tg": 1704,
-      "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-25",
-      "live": {
-        "match": 530264825,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 914665,
@@ -498,7 +493,13 @@
       "cur_tg": 1772,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 530265841,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "jax_teller"
+      }
     },
     {
       "profile_id": 2986966,
