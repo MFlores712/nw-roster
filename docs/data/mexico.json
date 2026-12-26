@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T22:25:12Z",
+  "updated_at": "2026-12-26T22:30:17Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -200,7 +200,12 @@
       "cur_tg": 1807,
       "max_tg": 1959,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 530494263,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9666666,
@@ -298,17 +303,12 @@
     {
       "profile_id": 5803221,
       "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
-      "cur_1v1": 2227,
+      "cur_1v1": 2208,
       "max_1v1": 2296,
       "cur_tg": 1683,
       "max_tg": 1704,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-26",
-      "live": {
-        "match": 530489704,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-26"
     },
     {
       "profile_id": 2850920,
@@ -531,17 +531,12 @@
       "profile_id": 3285258,
       "tag": "Kiss",
       "clan": "MZTK",
-      "cur_1v1": 1927,
+      "cur_1v1": 1941,
       "max_1v1": 1993,
       "cur_tg": 1680,
       "max_tg": 1858,
-      "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530491527,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-26",
+      "last_tg": "2026-12-26"
     },
     {
       "profile_id": 12472496,
