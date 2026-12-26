@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T05:20:13Z",
+  "updated_at": "2026-12-26T05:30:16Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -87,7 +87,7 @@
       "clan": "Ux",
       "cur_1v1": 2652,
       "max_1v1": 2658,
-      "cur_tg": 1779,
+      "cur_tg": 1787,
       "max_tg": 1999,
       "last_1v1": "2026-12-18",
       "last_tg": "2026-12-26"
@@ -112,7 +112,12 @@
       "cur_tg": 2076,
       "max_tg": 2190,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 530308663,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2920057,
@@ -156,13 +161,7 @@
       "cur_tg": 2247,
       "max_tg": 2247,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-31",
-      "live": {
-        "match": 530306754,
-        "game": "Quick Play Team Random Map",
-        "format": "4v4",
-        "account": "NotAcuna_"
-      }
+      "last_1v1": "2026-10-31"
     },
     {
       "profile_id": 580573,
@@ -304,7 +303,12 @@
       "cur_tg": 1920,
       "max_tg": 2024,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-26"
+      "last_tg": "2026-12-26",
+      "live": {
+        "match": 530308663,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2850920,
@@ -328,7 +332,7 @@
       "last_1v1": "2026-11-17",
       "last_tg": "2026-12-12",
       "live": {
-        "match": 530304614,
+        "match": 530308663,
         "game": "Team Random Map",
         "format": "4v4",
         "account": "SynfonY__"
@@ -343,7 +347,12 @@
       "cur_tg": 1776,
       "max_tg": 2034,
       "last_1v1": "2026-07-08",
-      "last_tg": "2026-12-26"
+      "last_tg": "2026-12-26",
+      "live": {
+        "match": 530308663,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 917863,
