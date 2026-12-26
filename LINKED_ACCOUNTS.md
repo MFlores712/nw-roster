@@ -1,6 +1,6 @@
 # Linked accounts
 
-Generated 2026-12-25T14:00:37Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
+Generated 2026-12-26T14:00:19Z from aoe2companion's linked profiles (followed up to 4 links deep; each account belongs to the closest listed player).
 Used to show players LIVE when they play on any of their accounts. Ratings are RM 1v1.
 
 ## new Wave
@@ -26,9 +26,9 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | Ux Uzzi | Uzzi (2438), Metapod (—), Combi / Maruri (2364), 7Swords (—), Floki (—), Combi / 7Swords (2285), _Iridium_ (—), Maruri (—), El_Chompiras (—), Incadescence (1854), Reptar (1686, 2 links away) |
 | VENÓN Miauricio | xboxyyds8966 (—), [GDL] Chuchito (646), IranX (—), Mau AE1313 (—), DiscipuloDeSoldaditoDePlomo (1771), VENÓN / Mauricio (2541), Papa de Botzanga (—), Mauricioae13 (—), [GDL] Chuchito (—) |
 | VENÓN EnvyZ | S1mulated w (2213), KH / Murdock (2033) |
-| hK Hostión | Warlock_Ndk (2258) |
+| hK Juanito Alcachofa | Warlock_Ndk (2258) |
 | hK Keno_ | Ideas.Necias (2073), _Siesta (—), Stevenash_ (2429), hK / Siesta (2471), hK / RanDoM (2456) |
-| hK Imfury_ | _Imfury_ (2237), The_Fury (2425) |
+| hK Imfury_ | _Imfury_ (2237), The_Fury (2433) |
 | VENÓN MrOsoVC8 | Combi / Noob (1987), Discipulo de eL / Bicho (2134), FlagPlayer (705), Danyselacome (2140), FanDelPerrubis (1947), babababa (2056) |
 | VENÓN SiNisTeR | VENÓN / SiNisTeR (2327), SiNisTeR (2114), Taquería El Primo (2041), OrangeKato (—), DSLG / Acuna (1516, 2 links away), Pichulita Feli (—, 3 links away), DSLG / NotAcuna (1649, 3 links away), NotAcuna_ (1529, 3 links away) |
 | hK Puerco Black | THE_BLACK_PIG (—), PuercoBlackTG (—), BlukuUktan (—), blukuuktan (—), lechon_negro (—), BlackAbE (—), puerco_white (—), Rook4Ever (1968), mamadejuannn (1793), RandomPlayer (1639), SecretFace (2150), osirismichelle95 (2008) |
@@ -55,7 +55,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | KH BooMBastic_ | hK / Charles Martel (1543) |
 | SotC PerezPodrido | — |
 | __Chino | — |
-| CL SynfonY | SynfonY (1949), The_Godfather (1648, 2 links away), Combi / Volker (1654, 2 links away), SynfonY__ (2100, 2 links away), SynfonY17 (1912, 2 links away) |
+| CL SynfonY | SynfonY (1949), The_Godfather (1648, 2 links away), Combi / Volker (1654, 2 links away), SynfonY__ (2100, 2 links away), SynfonY17 (1932, 2 links away) |
 | hK HGB | HelloGoodBye_ (1997) |
 | VENÓN PuNii | VENÓN / Aweonao Qliao (2009), ERICH VON MANSTEIN (1856, 2 links away), Parcero Erotico (2034, 2 links away), ReBeL_Roshi (—, 2 links away), [5oy] RockLee_ (—, 2 links away), GaiSensei (1341, 2 links away), PIKACHU95 (973, 2 links away), OmegaFC (1232, 2 links away), VENÓN / FRIDOTA (2041, 2 links away), VENÓN / seemylame (2031, 2 links away), ElMiauricho (2035, 2 links away) |
 | Ben-Ja-MEAN-Netan-BOOMER-Hu | emmanueldltq08 (1463) |
@@ -64,7 +64,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | Biner | — |
 | VENÓN AsMelodiant | VENÓN / Meliodas (1905) |
 | MZTK Kiss | Kiss (1846), Horseman (1691, 2 links away) |
-| VL niiino | jax_teller (1925), Combi / elseñordeloshelados (1760, 2 links away), Combi / salario_minimo (—, 2 links away), Combi / crack (1679, 2 links away), Combi / niino (1726, 2 links away), VL Niino (1932, 2 links away), V (1832, 2 links away) |
+| VL niiino | jax_teller (1948), Combi / elseñordeloshelados (1760, 2 links away), Combi / salario_minimo (—, 2 links away), Combi / crack (1679, 2 links away), Combi / niino (1726, 2 links away), VL Niino (1932, 2 links away), V (1832, 2 links away) |
 | Ux BlueUltra | — |
 | Ux Nova | — |
 | MooN | Annlost13 (1712), Luna (1644), MooN / Lunatico (1831), al03069175 (1478) |
@@ -100,7 +100,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | VIT Hearttt | X (—) |
 | me mordió un deaker | Dimo (2447), Anubis (2152), _DonCagón (2370), santiago (2286) |
 | LE WilliamS | LE / WilliamS (2360) |
-| CTM Lelouch | CTM / Lelouch ELO bajito y zZzZ (1824), CTM / Lelouch Noel Jogo Bonito (2235), DK_Chris Evans (1769), IA (2134), CTM / Lelouch jugando borracho (2222), Combi / Controla tus palabras (1740) |
+| CTM Lelouch | CTM / Lelouch ELO bajito y zZzZ (1858), CTM / Lelouch Noel Jogo Bonito (2235), DK_Chris Evans (1769), IA (2134), CTM / Lelouch jugando borracho (2222), Combi / Controla tus palabras (1740) |
 | CL Rey Enigmaaa | [CL] The Fabulous Merasmus (1731), Lord Of War con Tuberculosis (—, 2 links away), [CL] Tatán (1471, 2 links away), CL / PainFelipeJupyCastigador (2011, 2 links away) |
 | VL Lil Franco | Ferxxo (1998) |
 | LvSP Réyiman | Akira Toreyama (—) |
