@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T01:50:13Z",
+  "updated_at": "2026-12-26T02:15:14Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -184,14 +184,14 @@
       "profile_id": 312774,
       "tag": "Keno_",
       "clan": "hK",
-      "cur_1v1": 2336,
+      "cur_1v1": 2351,
       "max_1v1": 2469,
       "cur_tg": 1802,
       "max_tg": 2072,
       "last_tg": "2026-12-23",
       "last_1v1": "2026-12-26",
       "live": {
-        "match": 530272985,
+        "match": 530278399,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -217,7 +217,12 @@
       "cur_tg": 1839,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 530278543,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 310739,
