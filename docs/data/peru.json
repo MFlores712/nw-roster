@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-26T03:35:14Z",
+  "updated_at": "2026-12-26T03:40:14Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -56,7 +56,12 @@
       "cur_tg": 1823,
       "max_tg": 1945,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 530292131,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4706179,
@@ -120,7 +125,12 @@
       "cur_tg": 1590,
       "max_tg": 1670,
       "last_tg": "2026-12-20",
-      "last_1v1": "2026-12-26"
+      "last_1v1": "2026-12-26",
+      "live": {
+        "match": 530290784,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 6090060,
@@ -162,7 +172,12 @@
       "cur_tg": 1537,
       "max_tg": 1657,
       "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-23"
+      "last_tg": "2026-12-23",
+      "live": {
+        "match": 530290784,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4210400,
@@ -194,12 +209,7 @@
       "cur_tg": 1552,
       "max_tg": 1719,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 530289599,
-        "game": "1v1 Empire Wars",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 2366434,
