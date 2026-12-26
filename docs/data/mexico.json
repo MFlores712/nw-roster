@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T07:30:15Z",
+  "updated_at": "2026-12-26T07:35:12Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -436,21 +436,6 @@
       "last_1v1": "2026-03-21"
     },
     {
-      "profile_id": 2291749,
-      "tag": "Biner",
-      "cur_1v1": 2039,
-      "max_1v1": 2039,
-      "cur_tg": 1705,
-      "max_tg": 1705,
-      "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530322078,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13215279,
       "tag": "GO1_mx",
       "clan": "MZTK",
@@ -471,6 +456,21 @@
       "max_tg": 1888,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-23"
+    },
+    {
+      "profile_id": 2291749,
+      "tag": "Biner",
+      "cur_1v1": 2027,
+      "max_1v1": 2039,
+      "cur_tg": 1705,
+      "max_tg": 1705,
+      "last_1v1": "2026-12-26",
+      "last_tg": "2026-12-26",
+      "live": {
+        "match": 530325526,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 278380,
@@ -536,7 +536,12 @@
       "cur_tg": 1714,
       "max_tg": 1858,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-26"
+      "last_tg": "2026-12-26",
+      "live": {
+        "match": 530325450,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 3254820,
