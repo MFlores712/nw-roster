@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T06:30:16Z",
+  "updated_at": "2026-12-26T06:35:12Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -87,15 +87,10 @@
       "clan": "Ux",
       "cur_1v1": 2652,
       "max_1v1": 2658,
-      "cur_tg": 1768,
+      "cur_tg": 1777,
       "max_tg": 1999,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530315198,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-26"
     },
     {
       "profile_id": 9449579,
@@ -114,12 +109,12 @@
       "clan": "VENÓN",
       "cur_1v1": 2537,
       "max_1v1": 2537,
-      "cur_tg": 2056,
+      "cur_tg": 2033,
       "max_tg": 2190,
       "last_1v1": "2026-12-25",
       "last_tg": "2026-12-26",
       "live": {
-        "match": 530312996,
+        "match": 530318048,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -230,12 +225,12 @@
       "clan": "VENÓN",
       "cur_1v1": 2300,
       "max_1v1": 2394,
-      "cur_tg": 1850,
+      "cur_tg": 1834,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
       "last_tg": "2026-12-26",
       "live": {
-        "match": 530312996,
+        "match": 530318048,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -335,7 +330,13 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 530317826,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "SynfonY__"
+      }
     },
     {
       "profile_id": 1947348,
@@ -343,12 +344,12 @@
       "clan": "MZTK",
       "cur_1v1": 2094,
       "max_1v1": 2211,
-      "cur_tg": 1766,
+      "cur_tg": 1753,
       "max_tg": 2034,
       "last_1v1": "2026-07-08",
       "last_tg": "2026-12-26",
       "live": {
-        "match": 530312996,
+        "match": 530318048,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -470,7 +471,12 @@
       "cur_tg": 1705,
       "max_tg": 1705,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-26"
+      "last_tg": "2026-12-26",
+      "live": {
+        "match": 530317609,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 278380,
@@ -538,7 +544,7 @@
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-24",
       "live": {
-        "match": 530315356,
+        "match": 530317837,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -638,7 +644,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 530317207,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]CemenTox"
+      }
     }
   ],
   "show_top": 45,
