@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T18:55:12Z",
+  "updated_at": "2026-12-26T19:00:19Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -156,7 +156,13 @@
       "cur_tg": 2247,
       "max_tg": 2247,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-31"
+      "last_1v1": "2026-10-31",
+      "live": {
+        "match": 530443633,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "VENÓN | SiNisTeR"
+      }
     },
     {
       "profile_id": 312774,
@@ -284,6 +290,17 @@
       "last_1v1": "2026-12-26"
     },
     {
+      "profile_id": 914665,
+      "tag": "Caguamas",
+      "clan": "MZTK",
+      "cur_1v1": 2241,
+      "max_1v1": 2289,
+      "cur_tg": 1933,
+      "max_tg": 2024,
+      "last_1v1": "2026-12-26",
+      "last_tg": "2026-12-26"
+    },
+    {
       "profile_id": 3816609,
       "tag": "iamkaito",
       "clan": "nW",
@@ -293,22 +310,6 @@
       "max_tg": 1933,
       "last_1v1": "2026-12-23",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 914665,
-      "tag": "Caguamas",
-      "clan": "MZTK",
-      "cur_1v1": 2232,
-      "max_1v1": 2289,
-      "cur_tg": 1933,
-      "max_tg": 2024,
-      "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530441686,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2850920,
@@ -431,6 +432,21 @@
       "last_1v1": "2026-03-21"
     },
     {
+      "profile_id": 2291749,
+      "tag": "Biner",
+      "cur_1v1": 2039,
+      "max_1v1": 2039,
+      "cur_tg": 1705,
+      "max_tg": 1705,
+      "last_1v1": "2026-12-26",
+      "last_tg": "2026-12-26",
+      "live": {
+        "match": 530441043,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 13215279,
       "tag": "GO1_mx",
       "clan": "MZTK",
@@ -451,21 +467,6 @@
       "max_tg": 1888,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-23"
-    },
-    {
-      "profile_id": 2291749,
-      "tag": "Biner",
-      "cur_1v1": 2029,
-      "max_1v1": 2039,
-      "cur_tg": 1705,
-      "max_tg": 1705,
-      "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530441043,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 278380,
@@ -530,7 +531,12 @@
       "cur_tg": 1650,
       "max_tg": 1689,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 530443692,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3285258,
