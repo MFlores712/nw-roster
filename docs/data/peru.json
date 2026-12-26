@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-26T21:10:14Z",
+  "updated_at": "2026-12-26T21:15:15Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -151,7 +151,13 @@
       "cur_tg": 1655,
       "max_tg": 1703,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 530476814,
+        "game": "Unranked",
+        "format": "1v1",
+        "account": "HR RATA PREÑADORA"
+      }
     },
     {
       "profile_id": 4167535,
