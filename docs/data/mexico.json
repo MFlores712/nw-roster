@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T05:45:15Z",
+  "updated_at": "2026-12-26T05:55:23Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -202,6 +202,17 @@
       "last_1v1": "2026-12-26"
     },
     {
+      "profile_id": 310739,
+      "tag": "Juanito Alcachofa",
+      "clan": "hK",
+      "cur_1v1": 2306,
+      "max_1v1": 2484,
+      "cur_tg": 1807,
+      "max_tg": 1959,
+      "last_1v1": "2026-12-26",
+      "last_tg": "2026-12-11"
+    },
+    {
       "profile_id": 9666666,
       "tag": "Guki",
       "cur_1v1": 2302,
@@ -223,22 +234,6 @@
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
       "last_tg": "2026-12-26"
-    },
-    {
-      "profile_id": 310739,
-      "tag": "Juanito Alcachofa",
-      "clan": "hK",
-      "cur_1v1": 2291,
-      "max_1v1": 2484,
-      "cur_tg": 1807,
-      "max_tg": 1959,
-      "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 530310389,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 9031952,
@@ -481,7 +476,12 @@
       "cur_tg": 1705,
       "max_tg": 1705,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-11-20"
+      "last_tg": "2026-11-20",
+      "live": {
+        "match": 530312081,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 278380,
