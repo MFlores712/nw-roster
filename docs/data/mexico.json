@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T06:10:15Z",
+  "updated_at": "2026-12-26T06:15:12Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -335,7 +335,13 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 530314227,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "SynfonY__"
+      }
     },
     {
       "profile_id": 1947348,
@@ -467,15 +473,10 @@
       "tag": "Biner",
       "cur_1v1": 2023,
       "max_1v1": 2035,
-      "cur_tg": 1705,
+      "cur_tg": 1686,
       "max_tg": 1705,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-11-20",
-      "live": {
-        "match": 530312081,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-26"
     },
     {
       "profile_id": 278380,
@@ -541,12 +542,7 @@
       "cur_tg": 1691,
       "max_tg": 1858,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 530310340,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-24"
     },
     {
       "profile_id": 3254820,
