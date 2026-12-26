@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-26T05:05:30Z",
+  "updated_at": "2026-12-26T05:10:13Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -53,7 +53,7 @@
       "clan": "LE",
       "cur_1v1": 2410,
       "max_1v1": 2522,
-      "cur_tg": 1817,
+      "cur_tg": 1828,
       "max_tg": 1945,
       "last_1v1": "2026-12-26",
       "last_tg": "2026-12-26"
@@ -121,17 +121,12 @@
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "nW",
-      "cur_1v1": 2035,
+      "cur_1v1": 2042,
       "max_1v1": 2151,
       "cur_tg": 1590,
       "max_tg": 1670,
       "last_tg": "2026-12-20",
-      "last_1v1": "2026-12-26",
-      "live": {
-        "match": 530302039,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-26"
     },
     {
       "profile_id": 6090060,
@@ -173,12 +168,7 @@
       "cur_tg": 1537,
       "max_tg": 1657,
       "last_1v1": "2026-12-23",
-      "last_tg": "2026-12-23",
-      "live": {
-        "match": 530301455,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-23"
     },
     {
       "profile_id": 4210400,
@@ -251,7 +241,12 @@
       "cur_tg": 1210,
       "max_tg": 1314,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-24"
+      "last_tg": "2026-12-24",
+      "live": {
+        "match": 530306183,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     }
   ],
   "show_top": 15
