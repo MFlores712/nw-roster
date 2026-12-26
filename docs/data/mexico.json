@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T01:15:28Z",
+  "updated_at": "2026-12-26T01:20:15Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -170,22 +170,6 @@
       "last_tg": "2026-12-22"
     },
     {
-      "profile_id": 312774,
-      "tag": "Keno_",
-      "clan": "hK",
-      "cur_1v1": 2373,
-      "max_1v1": 2469,
-      "cur_tg": 1802,
-      "max_tg": 2072,
-      "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-25",
-      "live": {
-        "match": 530264921,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2295504,
       "tag": "Eren",
       "clan": "hK",
@@ -195,6 +179,22 @@
       "max_tg": 1907,
       "last_1v1": "2026-11-11",
       "last_tg": "2026-10-14"
+    },
+    {
+      "profile_id": 312774,
+      "tag": "Keno_",
+      "clan": "hK",
+      "cur_1v1": 2358,
+      "max_1v1": 2469,
+      "cur_tg": 1802,
+      "max_tg": 2072,
+      "last_tg": "2026-12-23",
+      "last_1v1": "2026-12-26",
+      "live": {
+        "match": 530269218,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9666666,
@@ -217,7 +217,12 @@
       "cur_tg": 1839,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 530266552,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 310739,
@@ -274,21 +279,6 @@
       "last_tg": "2026-12-23"
     },
     {
-      "profile_id": 5803221,
-      "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
-      "cur_1v1": 2236,
-      "max_1v1": 2296,
-      "cur_tg": 1683,
-      "max_tg": 1704,
-      "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-26",
-      "live": {
-        "match": 530267079,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 3816609,
       "tag": "iamkaito",
       "clan": "nW",
@@ -309,6 +299,21 @@
       "max_tg": 2024,
       "last_1v1": "2026-12-25",
       "last_tg": "2026-12-25"
+    },
+    {
+      "profile_id": 5803221,
+      "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
+      "cur_1v1": 2220,
+      "max_1v1": 2296,
+      "cur_tg": 1683,
+      "max_tg": 1704,
+      "last_tg": "2026-12-24",
+      "last_1v1": "2026-12-26",
+      "live": {
+        "match": 530269218,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2850920,
@@ -493,7 +498,13 @@
       "cur_tg": 1772,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 530269060,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "jax_teller"
+      }
     },
     {
       "profile_id": 2986966,
