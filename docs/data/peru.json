@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-26T05:30:16Z",
+  "updated_at": "2026-12-26T05:35:13Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -86,21 +86,6 @@
       "last_1v1": "2026-10-27"
     },
     {
-      "profile_id": 633255,
-      "tag": "Tempo",
-      "cur_1v1": 2064,
-      "max_1v1": 2177,
-      "cur_tg": 1765,
-      "max_tg": 1843,
-      "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 530307216,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 3244108,
       "tag": "Legendario",
       "cur_1v1": 2061,
@@ -109,6 +94,21 @@
       "max_tg": 1834,
       "last_1v1": "2026-12-26",
       "last_tg": "2026-12-20"
+    },
+    {
+      "profile_id": 633255,
+      "tag": "Tempo",
+      "cur_1v1": 2052,
+      "max_1v1": 2177,
+      "cur_tg": 1765,
+      "max_tg": 1843,
+      "last_1v1": "2026-12-26",
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 530309541,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12167914,
@@ -199,12 +199,7 @@
       "cur_tg": 1552,
       "max_tg": 1719,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 530306563,
-        "game": "Team Empire Wars",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 4229962,
@@ -248,15 +243,10 @@
       "clan": "EXILE",
       "cur_1v1": 775,
       "max_1v1": 1143,
-      "cur_tg": 1210,
+      "cur_tg": 1230,
       "max_tg": 1314,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 530306183,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-26"
     }
   ],
   "show_top": 15
