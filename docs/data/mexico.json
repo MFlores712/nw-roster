@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T18:10:32Z",
+  "updated_at": "2026-12-26T18:15:13Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -513,21 +513,6 @@
       "last_tg": "2026-12-23"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1935,
-      "max_1v1": 2058,
-      "cur_tg": 1650,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 530422867,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 3285258,
       "tag": "Kiss",
       "clan": "MZTK",
@@ -542,6 +527,16 @@
         "game": "Team Random Map",
         "format": "3v3"
       }
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1911,
+      "max_1v1": 2058,
+      "cur_tg": 1650,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-26",
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 12472496,
