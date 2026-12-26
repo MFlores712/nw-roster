@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T03:20:25Z",
+  "updated_at": "2026-12-26T03:25:15Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -156,7 +156,13 @@
       "cur_tg": 2247,
       "max_tg": 2247,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-31"
+      "last_1v1": "2026-10-31",
+      "live": {
+        "match": 530289707,
+        "game": "Quick Play 1v1 Random Map",
+        "format": "1v1",
+        "account": "DSLG | NotAcuna"
+      }
     },
     {
       "profile_id": 312774,
