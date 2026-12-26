@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T03:45:24Z",
+  "updated_at": "2026-12-26T03:50:18Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:37Z",
     "ranks": {
@@ -244,7 +244,12 @@
       "cur_tg": 1936,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-26"
+      "last_tg": "2026-12-26",
+      "live": {
+        "match": 530293753,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4412109,
@@ -497,15 +502,10 @@
       "clan": "VL",
       "cur_1v1": 1952,
       "max_1v1": 1972,
-      "cur_tg": 1747,
+      "cur_tg": 1754,
       "max_tg": 1824,
-      "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 530290714,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-26",
+      "last_1v1": "2026-10-13"
     },
     {
       "profile_id": 1249720,
@@ -541,21 +541,6 @@
       "last_1v1": "2026-10-16"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1895,
-      "max_1v1": 2058,
-      "cur_tg": 1650,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 530291571,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
       "cur_1v1": 1887,
@@ -564,6 +549,16 @@
       "max_tg": 1755,
       "last_1v1": "2026-12-22",
       "last_tg": "2026-12-13"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1881,
+      "max_1v1": 2058,
+      "cur_tg": 1650,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-26",
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 235877,
