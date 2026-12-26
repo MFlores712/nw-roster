@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-26T14:40:13Z",
+  "updated_at": "2026-12-26T14:55:12Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -320,7 +320,13 @@
       "cur_tg": 2016,
       "max_tg": 2016,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 530390240,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "SynfonY__"
+      }
     },
     {
       "profile_id": 1947348,
