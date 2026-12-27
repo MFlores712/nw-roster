@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-27T18:30:20Z",
+  "updated_at": "2026-12-27T18:35:13Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -226,6 +226,17 @@
       "last_tg": "2026-12-26"
     },
     {
+      "profile_id": 757886,
+      "tag": "DarK_KnighT_",
+      "clan": "VN",
+      "cur_1v1": 2271,
+      "max_1v1": 2301,
+      "cur_tg": 1956,
+      "max_tg": 2050,
+      "last_1v1": "2026-12-27",
+      "last_tg": "2026-12-23"
+    },
+    {
       "profile_id": 13138746,
       "tag": "FraKTal",
       "clan": "hK",
@@ -244,20 +255,9 @@
       "cur_tg": 1949,
       "max_tg": 1995,
       "last_1v1": "2026-12-27",
-      "last_tg": "2026-12-24"
-    },
-    {
-      "profile_id": 757886,
-      "tag": "DarK_KnighT_",
-      "clan": "VN",
-      "cur_1v1": 2249,
-      "max_1v1": 2301,
-      "cur_tg": 1956,
-      "max_tg": 2050,
-      "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-23",
+      "last_tg": "2026-12-24",
       "live": {
-        "match": 530695341,
+        "match": 530702244,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -314,13 +314,7 @@
       "cur_tg": 1681,
       "max_tg": 1820,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 530697362,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "Chimirindo"
-      }
+      "last_tg": "2026-12-27"
     },
     {
       "profile_id": 917863,
