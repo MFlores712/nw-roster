@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-26T23:55:12Z",
+  "updated_at": "2026-12-27T00:00:17Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -215,7 +215,12 @@
       "cur_tg": 1749,
       "max_tg": 1893,
       "last_tg": "2026-12-22",
-      "last_1v1": "2026-12-25"
+      "last_1v1": "2026-12-25",
+      "live": {
+        "match": 530508434,
+        "game": "Unranked",
+        "format": "FFA"
+      }
     }
   ],
   "show_top": 15
