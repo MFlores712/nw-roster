@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-27T14:15:14Z",
+  "updated_at": "2026-12-27T14:20:15Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -99,7 +99,13 @@
       "cur_tg": 1632,
       "max_tg": 1710,
       "last_1v1": "2026-12-13",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 530645143,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "Alvaro_Uribest"
+      }
     },
     {
       "profile_id": 6431793,
