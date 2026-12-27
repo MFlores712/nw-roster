@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-27T00:20:19Z",
+  "updated_at": "2026-12-27T00:25:22Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -56,12 +56,7 @@
       "cur_tg": 1818,
       "max_tg": 1945,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530512975,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-26"
     },
     {
       "profile_id": 4706179,
@@ -125,7 +120,12 @@
       "cur_tg": 1765,
       "max_tg": 1843,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 530516391,
+        "game": "Team Death Match",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 6090060,
@@ -135,7 +135,12 @@
       "cur_tg": 1837,
       "max_tg": 1883,
       "last_tg": "2026-12-27",
-      "last_1v1": "2026-09-24"
+      "last_1v1": "2026-09-24",
+      "live": {
+        "match": 530516742,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13518993,
@@ -229,7 +234,12 @@
       "cur_tg": 1269,
       "max_tg": 1314,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-26"
+      "last_tg": "2026-12-26",
+      "live": {
+        "match": 530516742,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     }
   ],
   "show_top": 15
