@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-27T22:45:15Z",
+  "updated_at": "2026-12-27T22:50:16Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -145,13 +145,7 @@
       "cur_tg": 1916,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 530761278,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "The_Fury"
-      }
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 2598146,
@@ -343,17 +337,12 @@
       "profile_id": 917863,
       "tag": "Romell13",
       "clan": "hK",
-      "cur_1v1": 2090,
+      "cur_1v1": 2086,
       "max_1v1": 2233,
       "cur_tg": 1815,
       "max_tg": 1838,
       "last_1v1": "2026-12-27",
-      "last_tg": "2026-11-05",
-      "live": {
-        "match": 530761278,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-05"
     },
     {
       "profile_id": 1261126,
@@ -364,7 +353,13 @@
       "cur_tg": 1906,
       "max_tg": 1936,
       "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-27"
+      "last_tg": "2026-12-27",
+      "live": {
+        "match": 530766103,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Capibarita"
+      }
     },
     {
       "profile_id": 358501,
@@ -432,22 +427,6 @@
       "last_1v1": "2026-03-21"
     },
     {
-      "profile_id": 13215279,
-      "tag": "GO1_mx",
-      "clan": "MZTK",
-      "cur_1v1": 2044,
-      "max_1v1": 2093,
-      "cur_tg": 1786,
-      "max_tg": 1860,
-      "last_1v1": "2026-12-27",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 530762605,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2291749,
       "tag": "Biner",
       "cur_1v1": 2036,
@@ -455,12 +434,7 @@
       "cur_tg": 1705,
       "max_tg": 1705,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530759664,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-26"
     },
     {
       "profile_id": 2926018,
@@ -472,6 +446,22 @@
       "max_tg": 1888,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-12-23"
+    },
+    {
+      "profile_id": 13215279,
+      "tag": "GO1_mx",
+      "clan": "MZTK",
+      "cur_1v1": 2025,
+      "max_1v1": 2093,
+      "cur_tg": 1786,
+      "max_tg": 1860,
+      "last_1v1": "2026-12-27",
+      "last_tg": "2026-12-27",
+      "live": {
+        "match": 530766540,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 278380,
