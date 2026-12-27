@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-27T01:50:15Z",
+  "updated_at": "2026-12-27T01:55:11Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -53,10 +53,10 @@
       "clan": "LE",
       "cur_1v1": 2415,
       "max_1v1": 2522,
-      "cur_tg": 1818,
+      "cur_tg": 1826,
       "max_tg": 1945,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-26",
+      "last_tg": "2026-12-27",
       "live": {
         "match": 530527727,
         "game": "Team Random Map",
@@ -115,7 +115,13 @@
       "cur_tg": 2037,
       "max_tg": 2037,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-12-05"
+      "last_tg": "2026-12-05",
+      "live": {
+        "match": 530532581,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "CL_lorecs_diavlo"
+      }
     },
     {
       "profile_id": 633255,
@@ -214,7 +220,13 @@
       "cur_tg": 1855,
       "max_tg": 1871,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-12-26"
+      "last_1v1": "2026-12-26",
+      "live": {
+        "match": 530531984,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "CTM | Lelouch Noel Jogo Bonito"
+      }
     },
     {
       "profile_id": 1865687,
@@ -229,7 +241,13 @@
       "cur_tg": 1504,
       "max_tg": 1630,
       "last_1v1": "2026-12-27",
-      "last_tg": "2026-12-27"
+      "last_tg": "2026-12-27",
+      "live": {
+        "match": 530531984,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "CTM | VaccumDestroyer"
+      }
     }
   ],
   "show_top": 15
