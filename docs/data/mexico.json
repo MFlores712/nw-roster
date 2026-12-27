@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-27T22:00:28Z",
+  "updated_at": "2026-12-27T22:05:13Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -101,13 +101,7 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 530749214,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "VENÓN | Mauricio"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 2920057,
@@ -162,13 +156,7 @@
       "cur_tg": 2247,
       "max_tg": 2247,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-31",
-      "live": {
-        "match": 530749214,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "VENÓN | SiNisTeR"
-      }
+      "last_1v1": "2026-10-31"
     },
     {
       "profile_id": 312774,
@@ -235,12 +223,7 @@
       "cur_tg": 1851,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 530749214,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-27"
     },
     {
       "profile_id": 9031952,
@@ -375,7 +358,13 @@
       "cur_tg": 1906,
       "max_tg": 1936,
       "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-27"
+      "last_tg": "2026-12-27",
+      "live": {
+        "match": 530755826,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Capibarita"
+      }
     },
     {
       "profile_id": 358501,
