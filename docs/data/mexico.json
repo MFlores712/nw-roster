@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-27T19:35:14Z",
+  "updated_at": "2026-12-27T19:40:13Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -256,7 +256,12 @@
       "cur_tg": 1949,
       "max_tg": 1995,
       "last_1v1": "2026-12-27",
-      "last_tg": "2026-12-24"
+      "last_tg": "2026-12-24",
+      "live": {
+        "match": 530718143,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13138746,
@@ -281,6 +286,17 @@
       "last_tg": "2026-12-22"
     },
     {
+      "profile_id": 914665,
+      "tag": "Caguamas",
+      "clan": "MZTK",
+      "cur_1v1": 2245,
+      "max_1v1": 2289,
+      "cur_tg": 1886,
+      "max_tg": 2024,
+      "last_1v1": "2026-12-27",
+      "last_tg": "2026-12-27"
+    },
+    {
       "profile_id": 3816609,
       "tag": "iamkaito",
       "clan": "nW",
@@ -290,22 +306,6 @@
       "max_tg": 1933,
       "last_1v1": "2026-12-23",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 914665,
-      "tag": "Caguamas",
-      "clan": "MZTK",
-      "cur_1v1": 2232,
-      "max_1v1": 2289,
-      "cur_tg": 1886,
-      "max_tg": 2024,
-      "last_1v1": "2026-12-27",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 530711541,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 5803221,
@@ -535,15 +535,10 @@
       "tag": "__Chino",
       "cur_1v1": 1951,
       "max_1v1": 2058,
-      "cur_tg": 1650,
+      "cur_tg": 1667,
       "max_tg": 1689,
       "last_1v1": "2026-12-27",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 530712887,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-27"
     },
     {
       "profile_id": 1249720,
