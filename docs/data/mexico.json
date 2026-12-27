@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-27T22:25:14Z",
+  "updated_at": "2026-12-27T22:30:24Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -145,7 +145,13 @@
       "cur_tg": 1916,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 530761278,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "The_Fury"
+      }
     },
     {
       "profile_id": 2598146,
@@ -342,7 +348,12 @@
       "cur_tg": 1815,
       "max_tg": 1838,
       "last_1v1": "2026-12-27",
-      "last_tg": "2026-11-05"
+      "last_tg": "2026-11-05",
+      "live": {
+        "match": 530761278,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1261126,
@@ -430,17 +441,12 @@
       "profile_id": 13215279,
       "tag": "GO1_mx",
       "clan": "MZTK",
-      "cur_1v1": 2036,
+      "cur_1v1": 2044,
       "max_1v1": 2093,
       "cur_tg": 1786,
       "max_tg": 1860,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 530759107,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-27",
+      "last_tg": "2026-12-27"
     },
     {
       "profile_id": 2291749,
