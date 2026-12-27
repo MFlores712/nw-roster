@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-27T03:30:36Z",
+  "updated_at": "2026-12-27T03:35:14Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -303,14 +303,14 @@
     {
       "profile_id": 5803221,
       "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
-      "cur_1v1": 2157,
+      "cur_1v1": 2150,
       "max_1v1": 2296,
       "cur_tg": 1683,
       "max_tg": 1704,
       "last_tg": "2026-12-24",
       "last_1v1": "2026-12-27",
       "live": {
-        "match": 530548542,
+        "match": 530550002,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -520,7 +520,12 @@
       "cur_tg": 1697,
       "max_tg": 1858,
       "last_1v1": "2026-12-27",
-      "last_tg": "2026-12-27"
+      "last_tg": "2026-12-27",
+      "live": {
+        "match": 530549344,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2986966,
