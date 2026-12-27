@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-27T02:55:13Z",
+  "updated_at": "2026-12-27T03:00:28Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -53,15 +53,10 @@
       "clan": "LE",
       "cur_1v1": 2415,
       "max_1v1": 2522,
-      "cur_tg": 1841,
+      "cur_tg": 1823,
       "max_tg": 1945,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 530541491,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-27"
     },
     {
       "profile_id": 4706179,
@@ -120,13 +115,7 @@
       "cur_tg": 2037,
       "max_tg": 2037,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 530538800,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CL_lorecs_diavlo"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 633255,
@@ -136,12 +125,7 @@
       "cur_tg": 1765,
       "max_tg": 1843,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 530542645,
-        "game": "Team Death Match",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 6090060,
