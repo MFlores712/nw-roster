@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-27T23:20:14Z",
+  "updated_at": "2026-12-27T23:25:13Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -70,10 +70,21 @@
       "last_tg": "2026-09-28"
     },
     {
+      "profile_id": 5464646,
+      "tag": "Lil Franco",
+      "clan": "VL",
+      "cur_1v1": 2118,
+      "max_1v1": 2242,
+      "cur_tg": 1790,
+      "max_tg": 1932,
+      "last_tg": "2026-12-27",
+      "last_1v1": "2026-10-27"
+    },
+    {
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "MZTK",
-      "cur_1v1": 2135,
+      "cur_1v1": 2113,
       "max_1v1": 2151,
       "cur_tg": 1590,
       "max_tg": 1670,
@@ -84,17 +95,6 @@
         "game": "1v1 Random Map",
         "format": "1v1"
       }
-    },
-    {
-      "profile_id": 5464646,
-      "tag": "Lil Franco",
-      "clan": "VL",
-      "cur_1v1": 2118,
-      "max_1v1": 2242,
-      "cur_tg": 1790,
-      "max_tg": 1932,
-      "last_tg": "2026-12-27",
-      "last_1v1": "2026-10-27"
     },
     {
       "profile_id": 3244108,
@@ -132,15 +132,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1837,
+      "cur_tg": 1833,
       "max_tg": 1883,
       "last_tg": "2026-12-27",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 530772877,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 13518993,
