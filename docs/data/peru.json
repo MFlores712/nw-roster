@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-27T04:10:15Z",
+  "updated_at": "2026-12-27T04:15:12Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -99,11 +99,11 @@
     {
       "profile_id": 3244108,
       "tag": "Legendario",
-      "cur_1v1": 2061,
+      "cur_1v1": 2057,
       "max_1v1": 2174,
       "cur_tg": 1643,
       "max_tg": 1834,
-      "last_1v1": "2026-12-26",
+      "last_1v1": "2026-12-27",
       "last_tg": "2026-12-20",
       "live": {
         "match": 530554038,
@@ -120,13 +120,7 @@
       "cur_tg": 2037,
       "max_tg": 2037,
       "last_1v1": "2026-11-09",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 530555877,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CL_lorecs_diavlo"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 633255,
@@ -136,12 +130,7 @@
       "cur_tg": 1765,
       "max_tg": 1843,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 530554875,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 6090060,
