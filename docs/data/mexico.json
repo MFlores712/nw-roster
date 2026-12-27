@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-27T04:15:12Z",
+  "updated_at": "2026-12-27T04:20:14Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:19Z",
     "ranks": {
@@ -112,14 +112,14 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2543,
+      "cur_1v1": 2544,
       "max_1v1": 2703,
       "cur_tg": 2137,
       "max_tg": 2254,
       "last_1v1": "2026-12-27",
       "last_tg": "2026-12-25",
       "live": {
-        "match": 530553541,
+        "match": 530557662,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -205,14 +205,14 @@
       "profile_id": 310739,
       "tag": "Juanito Alcachofa",
       "clan": "hK",
-      "cur_1v1": 2343,
+      "cur_1v1": 2329,
       "max_1v1": 2484,
       "cur_tg": 1807,
       "max_tg": 1959,
       "last_1v1": "2026-12-27",
       "last_tg": "2026-12-11",
       "live": {
-        "match": 530551132,
+        "match": 530557662,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -514,7 +514,12 @@
       "cur_tg": 1697,
       "max_tg": 1858,
       "last_1v1": "2026-12-27",
-      "last_tg": "2026-12-27"
+      "last_tg": "2026-12-27",
+      "live": {
+        "match": 530556658,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2986966,
