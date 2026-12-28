@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T22:10:16Z",
+  "updated_at": "2026-12-28T22:15:27Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -213,21 +213,6 @@
       "last_tg": "2026-12-28"
     },
     {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2306,
-      "max_1v1": 2353,
-      "cur_tg": 1949,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-27",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 530997842,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 9666666,
       "tag": "Guki",
       "cur_1v1": 2302,
@@ -249,6 +234,21 @@
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
       "last_tg": "2026-12-27"
+    },
+    {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2295,
+      "max_1v1": 2353,
+      "cur_tg": 1949,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-28",
+      "last_tg": "2026-12-24",
+      "live": {
+        "match": 531000658,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 757886,
@@ -280,13 +280,7 @@
       "cur_tg": 1683,
       "max_tg": 1704,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-28",
-      "live": {
-        "match": 530999624,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "emmanueldltq08"
-      }
+      "last_1v1": "2026-12-28"
     },
     {
       "profile_id": 4412109,
@@ -425,22 +419,6 @@
       "last_tg": "2026-12-15"
     },
     {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "MZTK",
-      "cur_1v1": 2047,
-      "max_1v1": 2152,
-      "cur_tg": 1721,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 530994809,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4764520,
       "tag": "BooMBastic_",
       "clan": "KH",
@@ -460,6 +438,22 @@
       "max_tg": 1818,
       "last_tg": "2026-12-12",
       "last_1v1": "2026-03-21"
+    },
+    {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "MZTK",
+      "cur_1v1": 2035,
+      "max_1v1": 2152,
+      "cur_tg": 1721,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-28",
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 531000345,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2926018,
