@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T09:20:29Z",
+  "updated_at": "2026-12-28T09:45:13Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -564,17 +564,12 @@
     {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
-      "cur_1v1": 1832,
+      "cur_1v1": 1848,
       "max_1v1": 2078,
       "cur_tg": 1695,
       "max_tg": 1755,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 530854526,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 233625,
