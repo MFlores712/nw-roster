@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T00:55:13Z",
+  "updated_at": "2026-12-28T01:00:17Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -328,22 +328,6 @@
       "last_tg": "2026-12-12"
     },
     {
-      "profile_id": 917863,
-      "tag": "Romell13",
-      "clan": "hK",
-      "cur_1v1": 2101,
-      "max_1v1": 2233,
-      "cur_tg": 1815,
-      "max_tg": 1838,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-11-05",
-      "live": {
-        "match": 530786206,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1947348,
       "tag": "themariach1",
       "clan": "MZTK",
@@ -353,6 +337,17 @@
       "max_tg": 2034,
       "last_1v1": "2026-07-08",
       "last_tg": "2026-12-26"
+    },
+    {
+      "profile_id": 917863,
+      "tag": "Romell13",
+      "clan": "hK",
+      "cur_1v1": 2083,
+      "max_1v1": 2233,
+      "cur_tg": 1815,
+      "max_tg": 1838,
+      "last_1v1": "2026-12-28",
+      "last_tg": "2026-11-05"
     },
     {
       "profile_id": 1261126,
@@ -487,7 +482,12 @@
       "cur_tg": 1733,
       "max_tg": 1750,
       "last_tg": "2026-11-22",
-      "last_1v1": "2026-10-24"
+      "last_1v1": "2026-10-24",
+      "live": {
+        "match": 530791071,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3254820,
