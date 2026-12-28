@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T01:25:12Z",
+  "updated_at": "2026-12-28T01:30:16Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -527,6 +527,17 @@
       "last_1v1": "2026-10-13"
     },
     {
+      "profile_id": 3285258,
+      "tag": "Kiss",
+      "clan": "MZTK",
+      "cur_1v1": 1951,
+      "max_1v1": 1993,
+      "cur_tg": 1697,
+      "max_tg": 1858,
+      "last_1v1": "2026-12-28",
+      "last_tg": "2026-12-27"
+    },
+    {
       "profile_id": 1249720,
       "tag": "Lice_Slide",
       "clan": "VN",
@@ -536,22 +547,6 @@
       "max_tg": 1997,
       "last_1v1": "2026-12-24",
       "last_tg": "2026-12-23"
-    },
-    {
-      "profile_id": 3285258,
-      "tag": "Kiss",
-      "clan": "MZTK",
-      "cur_1v1": 1938,
-      "max_1v1": 1993,
-      "cur_tg": 1697,
-      "max_tg": 1858,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 530792056,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 12472496,
