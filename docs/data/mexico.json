@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T03:35:14Z",
+  "updated_at": "2026-12-28T03:40:19Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -274,6 +274,17 @@
       "last_tg": "2026-12-22"
     },
     {
+      "profile_id": 914665,
+      "tag": "Caguamas",
+      "clan": "MZTK",
+      "cur_1v1": 2234,
+      "max_1v1": 2289,
+      "cur_tg": 1871,
+      "max_tg": 2024,
+      "last_1v1": "2026-12-28",
+      "last_tg": "2026-12-28"
+    },
+    {
       "profile_id": 5803221,
       "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
       "cur_1v1": 2233,
@@ -293,22 +304,6 @@
       "max_tg": 1933,
       "last_1v1": "2026-12-23",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 914665,
-      "tag": "Caguamas",
-      "clan": "MZTK",
-      "cur_1v1": 2230,
-      "max_1v1": 2289,
-      "cur_tg": 1871,
-      "max_tg": 2024,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 530817357,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2850920,
@@ -355,21 +350,6 @@
       "last_tg": "2026-11-05"
     },
     {
-      "profile_id": 2291749,
-      "tag": "Biner",
-      "cur_1v1": 2080,
-      "max_1v1": 2080,
-      "cur_tg": 1705,
-      "max_tg": 1705,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530818934,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1261126,
       "tag": "Spirit",
       "clan": "SotC",
@@ -401,6 +381,16 @@
       "max_tg": 1747,
       "last_1v1": "2026-12-24",
       "last_tg": "2026-12-22"
+    },
+    {
+      "profile_id": 2291749,
+      "tag": "Biner",
+      "cur_1v1": 2056,
+      "max_1v1": 2080,
+      "cur_tg": 1705,
+      "max_tg": 1705,
+      "last_1v1": "2026-12-28",
+      "last_tg": "2026-12-26"
     },
     {
       "profile_id": 400111,
