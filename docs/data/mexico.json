@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T02:05:13Z",
+  "updated_at": "2026-12-28T02:10:15Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -350,6 +350,16 @@
       "last_tg": "2026-11-05"
     },
     {
+      "profile_id": 2291749,
+      "tag": "Biner",
+      "cur_1v1": 2067,
+      "max_1v1": 2067,
+      "cur_tg": 1705,
+      "max_tg": 1705,
+      "last_1v1": "2026-12-28",
+      "last_tg": "2026-12-26"
+    },
+    {
       "profile_id": 1261126,
       "tag": "Spirit",
       "clan": "SotC",
@@ -358,13 +368,7 @@
       "cur_tg": 1906,
       "max_tg": 1936,
       "last_1v1": "2026-12-22",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 530800739,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Capibarita"
-      }
+      "last_tg": "2026-12-27"
     },
     {
       "profile_id": 358501,
@@ -387,21 +391,6 @@
       "max_tg": 1747,
       "last_1v1": "2026-12-24",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 2291749,
-      "tag": "Biner",
-      "cur_1v1": 2057,
-      "max_1v1": 2057,
-      "cur_tg": 1705,
-      "max_tg": 1705,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530800526,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 400111,
@@ -629,7 +618,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 530802736,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]CemenTox"
+      }
     }
   ],
   "show_top": 45,
