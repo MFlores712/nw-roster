@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T04:05:13Z",
+  "updated_at": "2026-12-28T04:10:13Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -90,7 +90,12 @@
       "cur_tg": 1754,
       "max_tg": 1999,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-27"
+      "last_tg": "2026-12-27",
+      "live": {
+        "match": 530823879,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 9449579,
@@ -266,7 +271,12 @@
       "cur_tg": 1967,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-27"
+      "last_tg": "2026-12-27",
+      "live": {
+        "match": 530823879,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4412109,
@@ -280,6 +290,21 @@
       "last_tg": "2026-12-22"
     },
     {
+      "profile_id": 5803221,
+      "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
+      "cur_1v1": 2239,
+      "max_1v1": 2296,
+      "cur_tg": 1683,
+      "max_tg": 1704,
+      "last_tg": "2026-12-24",
+      "last_1v1": "2026-12-28",
+      "live": {
+        "match": 530824173,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 914665,
       "tag": "Caguamas",
       "clan": "MZTK",
@@ -289,21 +314,6 @@
       "max_tg": 2024,
       "last_1v1": "2026-12-28",
       "last_tg": "2026-12-28"
-    },
-    {
-      "profile_id": 5803221,
-      "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
-      "cur_1v1": 2233,
-      "max_1v1": 2296,
-      "cur_tg": 1683,
-      "max_tg": 1704,
-      "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-28",
-      "live": {
-        "match": 530821539,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 3816609,
@@ -325,7 +335,12 @@
       "cur_tg": 1663,
       "max_tg": 1820,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-28"
+      "last_tg": "2026-12-28",
+      "live": {
+        "match": 530823879,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 9770338,
