@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T21:00:22Z",
+  "updated_at": "2026-12-28T21:05:13Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -125,7 +125,7 @@
       "last_1v1": "2026-12-28",
       "last_tg": "2026-12-28",
       "live": {
-        "match": 530976906,
+        "match": 530983077,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -356,22 +356,6 @@
       "last_tg": "2026-12-26"
     },
     {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "MZTK",
-      "cur_1v1": 2085,
-      "max_1v1": 2152,
-      "cur_tg": 1721,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 530980170,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 917863,
       "tag": "Romell13",
       "clan": "hK",
@@ -381,6 +365,17 @@
       "max_tg": 1838,
       "last_1v1": "2026-12-28",
       "last_tg": "2026-11-05"
+    },
+    {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "MZTK",
+      "cur_1v1": 2071,
+      "max_1v1": 2152,
+      "cur_tg": 1721,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-28",
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 1261126,
