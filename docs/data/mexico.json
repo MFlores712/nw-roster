@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T02:40:13Z",
+  "updated_at": "2026-12-28T02:45:13Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -112,7 +112,12 @@
       "cur_tg": 2145,
       "max_tg": 2254,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-28"
+      "last_tg": "2026-12-28",
+      "live": {
+        "match": 530810286,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 401359,
@@ -274,15 +279,10 @@
       "clan": "MZTK",
       "cur_1v1": 2245,
       "max_1v1": 2289,
-      "cur_tg": 1886,
+      "cur_tg": 1871,
       "max_tg": 2024,
       "last_1v1": "2026-12-27",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 530808410,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-28"
     },
     {
       "profile_id": 3816609,
@@ -645,7 +645,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 530809272,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]CemenTox"
+      }
     }
   ],
   "show_top": 45,
