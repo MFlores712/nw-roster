@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T01:10:30Z",
+  "updated_at": "2026-12-28T01:15:15Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -422,6 +422,16 @@
       "last_tg": "2026-12-21"
     },
     {
+      "profile_id": 2291749,
+      "tag": "Biner",
+      "cur_1v1": 2046,
+      "max_1v1": 2056,
+      "cur_tg": 1705,
+      "max_tg": 1705,
+      "last_1v1": "2026-12-28",
+      "last_tg": "2026-12-26"
+    },
+    {
       "profile_id": 1708286,
       "tag": "IamAlextremo",
       "cur_1v1": 2044,
@@ -430,21 +440,6 @@
       "max_tg": 1818,
       "last_tg": "2026-12-12",
       "last_1v1": "2026-03-21"
-    },
-    {
-      "profile_id": 2291749,
-      "tag": "Biner",
-      "cur_1v1": 2036,
-      "max_1v1": 2056,
-      "cur_tg": 1705,
-      "max_tg": 1705,
-      "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530790371,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2926018,
