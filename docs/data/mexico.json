@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T03:25:11Z",
+  "updated_at": "2026-12-28T03:30:18Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -118,33 +118,23 @@
       "profile_id": 2920057,
       "tag": "Lobo",
       "clan": "Ux",
-      "cur_1v1": 2524,
+      "cur_1v1": 2533,
       "max_1v1": 2703,
       "cur_tg": 2145,
       "max_tg": 2254,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 530813406,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-28"
     },
     {
       "profile_id": 12723994,
       "tag": "PuNii",
       "clan": "VENÓN",
-      "cur_1v1": 2447,
+      "cur_1v1": 2450,
       "max_1v1": 2492,
       "cur_tg": 1915,
       "max_tg": 1959,
       "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-24",
-      "live": {
-        "match": 530814214,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-28"
     },
     {
       "profile_id": 4221810,
@@ -308,7 +298,12 @@
       "cur_tg": 1871,
       "max_tg": 2024,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-28"
+      "last_tg": "2026-12-28",
+      "live": {
+        "match": 530817357,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2850920,
@@ -357,17 +352,12 @@
     {
       "profile_id": 2291749,
       "tag": "Biner",
-      "cur_1v1": 2067,
-      "max_1v1": 2067,
+      "cur_1v1": 2080,
+      "max_1v1": 2080,
       "cur_tg": 1705,
       "max_tg": 1705,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530814456,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-26"
     },
     {
       "profile_id": 1261126,
@@ -457,21 +447,6 @@
       "last_tg": "2026-12-23"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 2012,
-      "max_1v1": 2058,
-      "cur_tg": 1649,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 530814456,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 278380,
       "tag": "Lemoine",
       "clan": "VL",
@@ -481,6 +456,21 @@
       "max_tg": 1865,
       "last_tg": "2026-12-24",
       "last_1v1": "2026-11-25"
+    },
+    {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1999,
+      "max_1v1": 2058,
+      "cur_tg": 1649,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-28",
+      "last_tg": "2026-12-27",
+      "live": {
+        "match": 530818031,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 13215279,
