@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T05:10:15Z",
+  "updated_at": "2026-12-28T05:15:14Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -386,7 +386,7 @@
       "last_1v1": "2026-12-22",
       "last_tg": "2026-12-27",
       "live": {
-        "match": 530831978,
+        "match": 530832205,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "Capibarita"
@@ -514,7 +514,7 @@
     {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 1988,
+      "cur_1v1": 1968,
       "max_1v1": 2058,
       "cur_tg": 1631,
       "max_tg": 1689,
@@ -625,7 +625,12 @@
       "cur_tg": 1777,
       "max_tg": 1871,
       "last_tg": "2026-09-28",
-      "last_1v1": "2026-10-12"
+      "last_1v1": "2026-10-12",
+      "live": {
+        "match": 530832295,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 324005,
