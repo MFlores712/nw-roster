@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T18:00:20Z",
+  "updated_at": "2026-12-28T18:20:17Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -496,6 +496,17 @@
       "last_tg": "2026-12-25"
     },
     {
+      "profile_id": 3285258,
+      "tag": "Kiss",
+      "clan": "MZTK",
+      "cur_1v1": 1958,
+      "max_1v1": 1993,
+      "cur_tg": 1697,
+      "max_tg": 1858,
+      "last_1v1": "2026-12-28",
+      "last_tg": "2026-12-27"
+    },
+    {
       "profile_id": 2986966,
       "tag": "JPGP",
       "clan": "VL",
@@ -516,22 +527,6 @@
       "max_tg": 1997,
       "last_1v1": "2026-12-24",
       "last_tg": "2026-12-23"
-    },
-    {
-      "profile_id": 3285258,
-      "tag": "Kiss",
-      "clan": "MZTK",
-      "cur_1v1": 1940,
-      "max_1v1": 1993,
-      "cur_tg": 1697,
-      "max_tg": 1858,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 530938409,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 12472496,
