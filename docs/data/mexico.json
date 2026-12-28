@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T23:35:13Z",
+  "updated_at": "2026-12-28T23:40:16Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -134,7 +134,12 @@
       "cur_tg": 1915,
       "max_tg": 1959,
       "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-28"
+      "last_1v1": "2026-12-28",
+      "live": {
+        "match": 531018317,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4221810,
@@ -164,15 +169,10 @@
       "clan": "hK",
       "cur_1v1": 2381,
       "max_1v1": 2409,
-      "cur_tg": 1813,
+      "cur_tg": 1793,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 531012267,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-28"
     },
     {
       "profile_id": 312774,
@@ -238,7 +238,12 @@
       "cur_tg": 1949,
       "max_tg": 1995,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-24"
+      "last_tg": "2026-12-24",
+      "live": {
+        "match": 531018317,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 757886,
@@ -410,6 +415,17 @@
       "last_tg": "2026-12-15"
     },
     {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "MZTK",
+      "cur_1v1": 2053,
+      "max_1v1": 2152,
+      "cur_tg": 1721,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-28",
+      "last_tg": "2026-12-21"
+    },
+    {
       "profile_id": 4764520,
       "tag": "BooMBastic_",
       "clan": "KH",
@@ -429,22 +445,6 @@
       "max_tg": 1818,
       "last_tg": "2026-12-12",
       "last_1v1": "2026-03-21"
-    },
-    {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "MZTK",
-      "cur_1v1": 2041,
-      "max_1v1": 2152,
-      "cur_tg": 1721,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 531014759,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2926018,
@@ -514,7 +514,13 @@
       "cur_tg": 1772,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 531017866,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "VL Niino"
+      }
     },
     {
       "profile_id": 2986966,
