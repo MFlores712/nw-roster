@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-28T01:15:15Z",
+  "updated_at": "2026-12-28T01:20:13Z",
   "baseline": {
     "taken_at": "2026-12-27T14:00:33Z",
     "ranks": {
@@ -104,22 +104,6 @@
       "last_tg": "2026-12-13"
     },
     {
-      "profile_id": 2920057,
-      "tag": "Lobo",
-      "clan": "Ux",
-      "cur_1v1": 2540,
-      "max_1v1": 2703,
-      "cur_tg": 2145,
-      "max_tg": 2254,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 530790094,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 401359,
       "tag": "EnvyZ",
       "clan": "VENÓN",
@@ -129,6 +113,17 @@
       "max_tg": 2190,
       "last_1v1": "2026-12-25",
       "last_tg": "2026-12-27"
+    },
+    {
+      "profile_id": 2920057,
+      "tag": "Lobo",
+      "clan": "Ux",
+      "cur_1v1": 2535,
+      "max_1v1": 2703,
+      "cur_tg": 2145,
+      "max_tg": 2254,
+      "last_1v1": "2026-12-28",
+      "last_tg": "2026-12-28"
     },
     {
       "profile_id": 12723994,
@@ -303,7 +298,12 @@
       "cur_tg": 1683,
       "max_tg": 1704,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-28"
+      "last_1v1": "2026-12-28",
+      "live": {
+        "match": 530795198,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2850920,
@@ -429,7 +429,12 @@
       "cur_tg": 1705,
       "max_tg": 1705,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-26"
+      "last_tg": "2026-12-26",
+      "live": {
+        "match": 530794909,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1708286,
@@ -485,7 +490,7 @@
       "last_tg": "2026-11-22",
       "last_1v1": "2026-10-24",
       "live": {
-        "match": 530791071,
+        "match": 530794857,
         "game": "Unranked",
         "format": "1v1"
       }
