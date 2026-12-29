@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-29T17:10:16Z",
+  "updated_at": "2026-12-29T17:20:30Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -80,15 +80,10 @@
       "clan": "VL",
       "cur_1v1": 2118,
       "max_1v1": 2242,
-      "cur_tg": 1790,
+      "cur_tg": 1805,
       "max_tg": 1932,
-      "last_tg": "2026-12-27",
-      "last_1v1": "2026-10-27",
-      "live": {
-        "match": 531173161,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-29",
+      "last_1v1": "2026-10-27"
     },
     {
       "profile_id": 1359694,
