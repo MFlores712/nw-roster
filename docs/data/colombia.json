@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-29T21:55:13Z",
+  "updated_at": "2026-12-29T22:05:25Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -75,22 +75,6 @@
       "last_tg": "2026-12-29"
     },
     {
-      "profile_id": 1743420,
-      "tag": "OliverAtom",
-      "clan": "NuMa",
-      "cur_1v1": 2018,
-      "max_1v1": 2193,
-      "cur_tg": 1656,
-      "max_tg": 1772,
-      "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 531234649,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2955846,
       "tag": "KauTrEnS",
       "clan": "FMG",
@@ -110,6 +94,22 @@
       "max_tg": 1710,
       "last_1v1": "2026-12-13",
       "last_tg": "2026-12-25"
+    },
+    {
+      "profile_id": 1743420,
+      "tag": "OliverAtom",
+      "clan": "NuMa",
+      "cur_1v1": 1990,
+      "max_1v1": 2193,
+      "cur_tg": 1656,
+      "max_tg": 1772,
+      "last_1v1": "2026-12-29",
+      "last_tg": "2026-12-28",
+      "live": {
+        "match": 531241144,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 6431793,
