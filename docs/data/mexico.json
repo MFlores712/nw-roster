@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T00:35:12Z",
+  "updated_at": "2026-12-29T00:40:16Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -142,6 +142,22 @@
       "last_tg": "2026-12-22"
     },
     {
+      "profile_id": 12723994,
+      "tag": "PuNii",
+      "clan": "VENÓN",
+      "cur_1v1": 2411,
+      "max_1v1": 2492,
+      "cur_tg": 1915,
+      "max_tg": 1959,
+      "last_tg": "2026-12-01",
+      "last_1v1": "2026-12-29",
+      "live": {
+        "match": 531028979,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 2598146,
       "tag": "SiNisTeR",
       "clan": "VENÓN",
@@ -153,36 +169,15 @@
       "last_1v1": "2026-10-31"
     },
     {
-      "profile_id": 12723994,
-      "tag": "PuNii",
-      "clan": "VENÓN",
-      "cur_1v1": 2402,
-      "max_1v1": 2492,
-      "cur_tg": 1915,
-      "max_tg": 1959,
-      "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531024896,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 580573,
       "tag": "Puerco Black",
       "clan": "hK",
       "cur_1v1": 2381,
       "max_1v1": 2409,
-      "cur_tg": 1803,
+      "cur_tg": 1812,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531024565,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-29"
     },
     {
       "profile_id": 312774,
