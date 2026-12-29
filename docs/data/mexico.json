@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T02:50:30Z",
+  "updated_at": "2026-12-29T03:00:18Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -178,7 +178,12 @@
       "cur_tg": 1802,
       "max_tg": 2072,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-28"
+      "last_1v1": "2026-12-28",
+      "live": {
+        "match": 531053616,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2295504,
@@ -398,6 +403,17 @@
       "last_1v1": "2026-12-19"
     },
     {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "MZTK",
+      "cur_1v1": 2060,
+      "max_1v1": 2210,
+      "cur_tg": 1739,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-29",
+      "last_tg": "2026-12-22"
+    },
+    {
       "profile_id": 400111,
       "tag": "Mibel",
       "clan": "VL",
@@ -409,20 +425,15 @@
       "last_tg": "2026-12-15"
     },
     {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "MZTK",
-      "cur_1v1": 2044,
-      "max_1v1": 2210,
-      "cur_tg": 1739,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 531050241,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "profile_id": 4764520,
+      "tag": "BooMBastic_",
+      "clan": "KH",
+      "cur_1v1": 2052,
+      "max_1v1": 2060,
+      "cur_tg": 1742,
+      "max_tg": 1813,
+      "last_tg": "2026-12-23",
+      "last_1v1": "2026-12-29"
     },
     {
       "profile_id": 1708286,
@@ -433,22 +444,6 @@
       "max_tg": 1818,
       "last_tg": "2026-12-12",
       "last_1v1": "2026-03-21"
-    },
-    {
-      "profile_id": 4764520,
-      "tag": "BooMBastic_",
-      "clan": "KH",
-      "cur_1v1": 2036,
-      "max_1v1": 2060,
-      "cur_tg": 1742,
-      "max_tg": 1813,
-      "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531051647,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 278380,
@@ -635,7 +630,7 @@
       "last_tg": "2026-11-03",
       "last_1v1": "2026-11-03",
       "live": {
-        "match": 531046008,
+        "match": 531049943,
         "game": "Unranked",
         "format": "4v4",
         "account": "[GDL]BetoxAOE"
