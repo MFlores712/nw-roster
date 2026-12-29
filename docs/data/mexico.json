@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T01:20:13Z",
+  "updated_at": "2026-12-29T01:25:14Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -235,15 +235,10 @@
       "clan": "VENÓN",
       "cur_1v1": 2300,
       "max_1v1": 2394,
-      "cur_tg": 1881,
+      "cur_tg": 1889,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531031557,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-29"
     },
     {
       "profile_id": 757886,
@@ -375,6 +370,22 @@
       "last_tg": "2026-11-05"
     },
     {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "MZTK",
+      "cur_1v1": 2068,
+      "max_1v1": 2152,
+      "cur_tg": 1721,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-29",
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 531036352,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 1261126,
       "tag": "Spirit",
       "clan": "SotC",
@@ -406,22 +417,6 @@
       "max_tg": 1747,
       "last_1v1": "2026-12-24",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "MZTK",
-      "cur_1v1": 2057,
-      "max_1v1": 2152,
-      "cur_tg": 1721,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 531036352,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 400111,
@@ -509,7 +504,7 @@
       "last_1v1": "2026-12-29",
       "last_tg": "2026-12-28",
       "live": {
-        "match": 531033858,
+        "match": 531036569,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
