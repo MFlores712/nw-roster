@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T02:40:14Z",
+  "updated_at": "2026-12-29T02:45:30Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -339,6 +339,17 @@
       "last_tg": "2026-12-26"
     },
     {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "MZTK",
+      "cur_1v1": 2087,
+      "max_1v1": 2152,
+      "cur_tg": 1721,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-29",
+      "last_tg": "2026-12-21"
+    },
+    {
       "profile_id": 2291749,
       "tag": "Biner",
       "cur_1v1": 2085,
@@ -346,7 +357,12 @@
       "cur_tg": 1716,
       "max_tg": 1716,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-29"
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531051500,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 917863,
@@ -358,22 +374,6 @@
       "max_tg": 1838,
       "last_1v1": "2026-12-28",
       "last_tg": "2026-11-05"
-    },
-    {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "MZTK",
-      "cur_1v1": 2075,
-      "max_1v1": 2152,
-      "cur_tg": 1721,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 531048969,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1261126,
@@ -396,22 +396,6 @@
       "max_tg": 1820,
       "last_tg": "2026-12-15",
       "last_1v1": "2026-12-19"
-    },
-    {
-      "profile_id": 4764520,
-      "tag": "BooMBastic_",
-      "clan": "KH",
-      "cur_1v1": 2057,
-      "max_1v1": 2060,
-      "cur_tg": 1742,
-      "max_tg": 1813,
-      "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531048528,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 400111,
@@ -449,6 +433,22 @@
       "max_tg": 1818,
       "last_tg": "2026-12-12",
       "last_1v1": "2026-03-21"
+    },
+    {
+      "profile_id": 4764520,
+      "tag": "BooMBastic_",
+      "clan": "KH",
+      "cur_1v1": 2036,
+      "max_1v1": 2060,
+      "cur_tg": 1742,
+      "max_tg": 1813,
+      "last_tg": "2026-12-23",
+      "last_1v1": "2026-12-29",
+      "live": {
+        "match": 531051647,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2926018,
