@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T00:55:11Z",
+  "updated_at": "2026-12-29T01:00:29Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -126,6 +126,17 @@
       "last_tg": "2026-12-27"
     },
     {
+      "profile_id": 12723994,
+      "tag": "PuNii",
+      "clan": "VENÓN",
+      "cur_1v1": 2419,
+      "max_1v1": 2492,
+      "cur_tg": 1915,
+      "max_tg": 1959,
+      "last_tg": "2026-12-01",
+      "last_1v1": "2026-12-29"
+    },
+    {
       "profile_id": 4221810,
       "tag": "Imfury_",
       "clan": "hK",
@@ -134,22 +145,12 @@
       "cur_tg": 1916,
       "max_tg": 2159,
       "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 12723994,
-      "tag": "PuNii",
-      "clan": "VENÓN",
-      "cur_1v1": 2411,
-      "max_1v1": 2492,
-      "cur_tg": 1915,
-      "max_tg": 1959,
-      "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-29",
+      "last_tg": "2026-12-22",
       "live": {
-        "match": 531028979,
+        "match": 531031986,
         "game": "1v1 Random Map",
-        "format": "1v1"
+        "format": "1v1",
+        "account": "The_Fury"
       }
     },
     {
@@ -400,7 +401,12 @@
       "cur_tg": 1721,
       "max_tg": 1844,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 531031986,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2934597,
@@ -628,13 +634,7 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03",
-      "live": {
-        "match": 531022672,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL]BetoxAOE"
-      }
+      "last_1v1": "2026-11-03"
     }
   ],
   "show_top": 45,
