@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T15:20:15Z",
+  "updated_at": "2026-12-29T15:50:15Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -180,7 +180,7 @@
       "last_1v1": "2026-11-11",
       "last_tg": "2026-10-14",
       "live": {
-        "match": 531150999,
+        "match": 531156959,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "hk | Daniel el travieso boy"
@@ -315,7 +315,12 @@
       "cur_tg": 1793,
       "max_tg": 1844,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-29"
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531157547,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9770338,
