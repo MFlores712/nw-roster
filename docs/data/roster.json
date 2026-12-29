@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2026-12-29T05:25:14Z",
+  "updated_at": "2026-12-29T05:30:16Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -71,15 +71,10 @@
       "country": "Peru",
       "cur_1v1": 2094,
       "max_1v1": 2151,
-      "cur_tg": 1604,
+      "cur_tg": 1581,
       "max_tg": 1670,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-28",
-      "live": {
-        "match": 531071361,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_1v1": "2026-12-28"
     },
     {
       "profile_id": 2876835,
