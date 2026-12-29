@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T21:00:19Z",
+  "updated_at": "2026-12-29T21:05:24Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -170,6 +170,17 @@
       "last_tg": "2026-12-29"
     },
     {
+      "profile_id": 312774,
+      "tag": "Keno_",
+      "clan": "hK",
+      "cur_1v1": 2378,
+      "max_1v1": 2469,
+      "cur_tg": 1828,
+      "max_tg": 2072,
+      "last_tg": "2026-12-29",
+      "last_1v1": "2026-12-29"
+    },
+    {
       "profile_id": 2295504,
       "tag": "Eren",
       "clan": "hK",
@@ -179,22 +190,6 @@
       "max_tg": 1907,
       "last_1v1": "2026-11-11",
       "last_tg": "2026-10-14"
-    },
-    {
-      "profile_id": 312774,
-      "tag": "Keno_",
-      "clan": "hK",
-      "cur_1v1": 2362,
-      "max_1v1": 2469,
-      "cur_tg": 1828,
-      "max_tg": 2072,
-      "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531223761,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 310739,
@@ -513,7 +508,13 @@
       "cur_tg": 1772,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 531226827,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "manigoldo"
+      }
     },
     {
       "profile_id": 2986966,
