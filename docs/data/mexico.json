@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T04:00:38Z",
+  "updated_at": "2026-12-29T04:05:13Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -169,15 +169,10 @@
       "clan": "hK",
       "cur_1v1": 2381,
       "max_1v1": 2409,
-      "cur_tg": 1822,
+      "cur_tg": 1835,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531060848,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-29"
     },
     {
       "profile_id": 2295504,
@@ -196,15 +191,10 @@
       "clan": "hK",
       "cur_1v1": 2363,
       "max_1v1": 2469,
-      "cur_tg": 1802,
+      "cur_tg": 1816,
       "max_tg": 2072,
-      "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531060848,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-29",
+      "last_1v1": "2026-12-29"
     },
     {
       "profile_id": 310739,
@@ -291,7 +281,12 @@
       "cur_tg": 1683,
       "max_tg": 1704,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-28"
+      "last_1v1": "2026-12-28",
+      "live": {
+        "match": 531064612,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 914665,
@@ -435,15 +430,10 @@
       "clan": "KH",
       "cur_1v1": 2052,
       "max_1v1": 2060,
-      "cur_tg": 1752,
+      "cur_tg": 1767,
       "max_tg": 1813,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531060848,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-29"
     },
     {
       "profile_id": 1708286,
@@ -516,15 +506,10 @@
       "clan": "VL",
       "cur_1v1": 1952,
       "max_1v1": 1972,
-      "cur_tg": 1730,
+      "cur_tg": 1739,
       "max_tg": 1824,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 531062083,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-10-13"
     },
     {
       "profile_id": 1249720,
