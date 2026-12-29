@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T16:30:21Z",
+  "updated_at": "2026-12-29T16:40:16Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -129,7 +129,7 @@
       "profile_id": 4221810,
       "tag": "Imfury_",
       "clan": "hK",
-      "cur_1v1": 2422,
+      "cur_1v1": 2429,
       "max_1v1": 2439,
       "cur_tg": 1916,
       "max_tg": 2159,
@@ -185,7 +185,7 @@
       "last_1v1": "2026-11-11",
       "last_tg": "2026-10-14",
       "live": {
-        "match": 531156959,
+        "match": 531167806,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "hk | Daniel el travieso boy"
@@ -336,7 +336,13 @@
       "cur_tg": 2021,
       "max_tg": 2021,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-28"
+      "last_tg": "2026-12-28",
+      "live": {
+        "match": 531167903,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "SynfonY17"
+      }
     },
     {
       "profile_id": 2850920,
