@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T16:45:31Z",
+  "updated_at": "2026-12-29T17:05:18Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -183,13 +183,7 @@
       "cur_tg": 1845,
       "max_tg": 1907,
       "last_1v1": "2026-11-11",
-      "last_tg": "2026-10-14",
-      "live": {
-        "match": 531167806,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "hk | Daniel el travieso boy"
-      }
+      "last_tg": "2026-10-14"
     },
     {
       "profile_id": 312774,
@@ -312,22 +306,6 @@
       "last_tg": "2026-12-22"
     },
     {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "MZTK",
-      "cur_1v1": 2110,
-      "max_1v1": 2152,
-      "cur_tg": 1793,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531168686,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 9770338,
       "tag": "SynfonY",
       "clan": "CL",
@@ -336,13 +314,7 @@
       "cur_tg": 2021,
       "max_tg": 2021,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 531167903,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-28"
     },
     {
       "profile_id": 2850920,
@@ -365,6 +337,22 @@
       "max_tg": 2034,
       "last_1v1": "2026-07-08",
       "last_tg": "2026-12-26"
+    },
+    {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "MZTK",
+      "cur_1v1": 2089,
+      "max_1v1": 2152,
+      "cur_tg": 1793,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-29",
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531172515,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2291749,
