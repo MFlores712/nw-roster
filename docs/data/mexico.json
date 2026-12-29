@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T23:30:17Z",
+  "updated_at": "2026-12-29T23:35:11Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -173,7 +173,12 @@
       "cur_tg": 1860,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-29"
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531259987,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 312774,
@@ -216,7 +221,12 @@
       "cur_tg": 1940,
       "max_tg": 1995,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-29"
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531259987,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 9666666,
@@ -306,10 +316,9 @@
       "last_tg": "2026-12-24",
       "last_1v1": "2026-12-29",
       "live": {
-        "match": 531255463,
+        "match": 531260017,
         "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "emmanueldltq08"
+        "format": "1v1"
       }
     },
     {
@@ -367,22 +376,6 @@
       "last_tg": "2026-11-05"
     },
     {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "MZTK",
-      "cur_1v1": 2072,
-      "max_1v1": 2152,
-      "cur_tg": 1793,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531254720,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1261126,
       "tag": "Spirit",
       "clan": "SotC",
@@ -436,6 +429,22 @@
       "max_tg": 1813,
       "last_tg": "2026-12-29",
       "last_1v1": "2026-12-29"
+    },
+    {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "MZTK",
+      "cur_1v1": 2048,
+      "max_1v1": 2152,
+      "cur_tg": 1793,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-29",
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531260122,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1708286,
@@ -510,7 +519,12 @@
       "cur_tg": 1631,
       "max_tg": 1689,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-28"
+      "last_tg": "2026-12-28",
+      "live": {
+        "match": 531259330,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2986966,
