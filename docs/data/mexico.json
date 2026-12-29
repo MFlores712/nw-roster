@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T00:10:14Z",
+  "updated_at": "2026-12-29T00:15:16Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -126,22 +126,6 @@
       "last_tg": "2026-12-27"
     },
     {
-      "profile_id": 12723994,
-      "tag": "PuNii",
-      "clan": "VENÓN",
-      "cur_1v1": 2427,
-      "max_1v1": 2492,
-      "cur_tg": 1915,
-      "max_tg": 1959,
-      "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531022866,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4221810,
       "tag": "Imfury_",
       "clan": "hK",
@@ -164,17 +148,28 @@
       "last_1v1": "2026-10-31"
     },
     {
+      "profile_id": 12723994,
+      "tag": "PuNii",
+      "clan": "VENÓN",
+      "cur_1v1": 2402,
+      "max_1v1": 2492,
+      "cur_tg": 1915,
+      "max_tg": 1959,
+      "last_tg": "2026-12-01",
+      "last_1v1": "2026-12-29"
+    },
+    {
       "profile_id": 580573,
       "tag": "Puerco Black",
       "clan": "hK",
       "cur_1v1": 2381,
       "max_1v1": 2409,
-      "cur_tg": 1793,
+      "cur_tg": 1803,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-28",
+      "last_tg": "2026-12-29",
       "live": {
-        "match": 531018976,
+        "match": 531024565,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -240,15 +235,10 @@
       "clan": "VENÓN",
       "cur_1v1": 2300,
       "max_1v1": 2394,
-      "cur_tg": 1851,
+      "cur_tg": 1871,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 531019532,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-29"
     },
     {
       "profile_id": 757886,
@@ -639,7 +629,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 531022672,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]BetoxAOE"
+      }
     }
   ],
   "show_top": 45,
