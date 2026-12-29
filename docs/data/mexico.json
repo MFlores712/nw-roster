@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T22:55:14Z",
+  "updated_at": "2026-12-29T23:00:29Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -137,22 +137,6 @@
       "last_tg": "2026-12-22"
     },
     {
-      "profile_id": 12723994,
-      "tag": "PuNii",
-      "clan": "VENÓN",
-      "cur_1v1": 2424,
-      "max_1v1": 2492,
-      "cur_tg": 1915,
-      "max_tg": 1959,
-      "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531252102,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2598146,
       "tag": "SiNisTeR",
       "clan": "VENÓN",
@@ -164,6 +148,22 @@
       "last_1v1": "2026-10-31"
     },
     {
+      "profile_id": 12723994,
+      "tag": "PuNii",
+      "clan": "VENÓN",
+      "cur_1v1": 2403,
+      "max_1v1": 2492,
+      "cur_tg": 1915,
+      "max_tg": 1959,
+      "last_tg": "2026-12-01",
+      "last_1v1": "2026-12-29",
+      "live": {
+        "match": 531252821,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 580573,
       "tag": "Puerco Black",
       "clan": "hK",
@@ -172,7 +172,12 @@
       "cur_tg": 1849,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-29"
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531252922,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 312774,
@@ -215,7 +220,12 @@
       "cur_tg": 1931,
       "max_tg": 1995,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-29"
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531252922,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 9666666,
@@ -429,7 +439,13 @@
       "cur_tg": 1780,
       "max_tg": 1813,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-29"
+      "last_1v1": "2026-12-29",
+      "live": {
+        "match": 531252841,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "hK | Charles Martel"
+      }
     },
     {
       "profile_id": 1708286,
@@ -567,21 +583,6 @@
       "last_tg": "2026-12-29"
     },
     {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1860,
-      "max_1v1": 2078,
-      "cur_tg": 1695,
-      "max_tg": 1755,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 531246187,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13241217,
       "tag": "BlueUltra",
       "clan": "Ux",
@@ -591,6 +592,21 @@
       "max_tg": 1737,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-20"
+    },
+    {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1848,
+      "max_1v1": 2078,
+      "cur_tg": 1695,
+      "max_tg": 1755,
+      "last_1v1": "2026-12-29",
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 531253281,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 233625,
