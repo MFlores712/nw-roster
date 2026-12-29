@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-29T21:40:16Z",
+  "updated_at": "2026-12-29T21:50:15Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -40,11 +40,11 @@
       "profile_id": 13267917,
       "tag": "Manu",
       "clan": "MZTK",
-      "cur_1v1": 2349,
+      "cur_1v1": 2334,
       "max_1v1": 2495,
       "cur_tg": 1901,
       "max_tg": 1945,
-      "last_1v1": "2026-12-28",
+      "last_1v1": "2026-12-29",
       "last_tg": "2026-12-29",
       "live": {
         "match": 531232703,
@@ -172,7 +172,12 @@
       "cur_tg": 1434,
       "max_tg": 1630,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-26"
+      "last_tg": "2026-12-26",
+      "live": {
+        "match": 531237613,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2479622,
