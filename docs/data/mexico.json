@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T17:10:16Z",
+  "updated_at": "2026-12-29T17:30:31Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -185,7 +185,7 @@
       "last_1v1": "2026-11-11",
       "last_tg": "2026-10-14",
       "live": {
-        "match": 531173391,
+        "match": 531177787,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "hk | Daniel el travieso boy"
@@ -345,22 +345,6 @@
       "last_tg": "2026-12-26"
     },
     {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "MZTK",
-      "cur_1v1": 2089,
-      "max_1v1": 2152,
-      "cur_tg": 1793,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531172515,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2291749,
       "tag": "Biner",
       "cur_1v1": 2085,
@@ -380,6 +364,22 @@
       "max_tg": 1838,
       "last_1v1": "2026-12-28",
       "last_tg": "2026-11-05"
+    },
+    {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "MZTK",
+      "cur_1v1": 2069,
+      "max_1v1": 2152,
+      "cur_tg": 1793,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-29",
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531157547,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1261126,
