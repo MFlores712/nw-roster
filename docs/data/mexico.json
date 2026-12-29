@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T20:05:13Z",
+  "updated_at": "2026-12-29T20:10:16Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -134,7 +134,12 @@
       "cur_tg": 1915,
       "max_tg": 1959,
       "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-29"
+      "last_1v1": "2026-12-29",
+      "live": {
+        "match": 531213172,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4221810,
@@ -167,7 +172,12 @@
       "cur_tg": 1831,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-29"
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531213643,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 2295504,
@@ -421,22 +431,6 @@
       "last_1v1": "2026-12-29"
     },
     {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "MZTK",
-      "cur_1v1": 2046,
-      "max_1v1": 2152,
-      "cur_tg": 1793,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531208153,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1708286,
       "tag": "IamAlextremo",
       "cur_1v1": 2044,
@@ -445,6 +439,22 @@
       "max_tg": 1818,
       "last_tg": "2026-12-12",
       "last_1v1": "2026-03-21"
+    },
+    {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "MZTK",
+      "cur_1v1": 2028,
+      "max_1v1": 2152,
+      "cur_tg": 1793,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-29",
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531213756,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 278380,
