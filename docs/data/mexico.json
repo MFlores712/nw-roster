@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T22:05:25Z",
+  "updated_at": "2026-12-29T22:15:13Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -266,32 +266,12 @@
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
-      "cur_1v1": 2262,
+      "cur_1v1": 2258,
       "max_1v1": 2365,
       "cur_tg": 1914,
       "max_tg": 2142,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 531236332,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
-      "profile_id": 5803221,
-      "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
-      "cur_1v1": 2249,
-      "max_1v1": 2296,
-      "cur_tg": 1683,
-      "max_tg": 1704,
-      "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531235526,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 914665,
@@ -314,6 +294,16 @@
       "max_tg": 1933,
       "last_1v1": "2026-12-23",
       "last_tg": "2026-12-22"
+    },
+    {
+      "profile_id": 5803221,
+      "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
+      "cur_1v1": 2228,
+      "max_1v1": 2296,
+      "cur_tg": 1683,
+      "max_tg": 1704,
+      "last_tg": "2026-12-24",
+      "last_1v1": "2026-12-29"
     },
     {
       "profile_id": 9770338,
@@ -392,22 +382,6 @@
       "last_1v1": "2026-12-19"
     },
     {
-      "profile_id": 2876835,
-      "tag": "Abejorro",
-      "clan": "MZTK",
-      "cur_1v1": 2060,
-      "max_1v1": 2152,
-      "cur_tg": 1793,
-      "max_tg": 1844,
-      "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531239279,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2934597,
       "tag": "Sgt.Pepper",
       "clan": "MZTK",
@@ -439,6 +413,22 @@
       "max_tg": 1813,
       "last_tg": "2026-12-29",
       "last_1v1": "2026-12-29"
+    },
+    {
+      "profile_id": 2876835,
+      "tag": "Abejorro",
+      "clan": "MZTK",
+      "cur_1v1": 2044,
+      "max_1v1": 2152,
+      "cur_tg": 1793,
+      "max_tg": 1844,
+      "last_1v1": "2026-12-29",
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531243201,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1708286,
