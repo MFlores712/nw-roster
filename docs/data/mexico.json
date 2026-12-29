@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T03:35:15Z",
+  "updated_at": "2026-12-29T03:40:15Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -120,14 +120,14 @@
       "clan": "VENÓN",
       "cur_1v1": 2537,
       "max_1v1": 2537,
-      "cur_tg": 2053,
+      "cur_tg": 2030,
       "max_tg": 2190,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-27",
+      "last_tg": "2026-12-29",
       "live": {
-        "match": 531054607,
+        "match": 531061027,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -172,7 +172,12 @@
       "cur_tg": 1822,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-29"
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531060848,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2295504,
@@ -194,7 +199,12 @@
       "cur_tg": 1802,
       "max_tg": 2072,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-29"
+      "last_1v1": "2026-12-29",
+      "live": {
+        "match": 531060848,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 310739,
@@ -433,7 +443,12 @@
       "cur_tg": 1752,
       "max_tg": 1813,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-29"
+      "last_1v1": "2026-12-29",
+      "live": {
+        "match": 531060848,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1708286,
@@ -506,15 +521,10 @@
       "clan": "VL",
       "cur_1v1": 1952,
       "max_1v1": 1972,
-      "cur_tg": 1746,
+      "cur_tg": 1730,
       "max_tg": 1824,
-      "last_tg": "2026-12-26",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 531055330,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-29",
+      "last_1v1": "2026-10-13"
     },
     {
       "profile_id": 1249720,
