@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T02:35:16Z",
+  "updated_at": "2026-12-29T02:40:14Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -343,15 +343,10 @@
       "tag": "Biner",
       "cur_1v1": 2085,
       "max_1v1": 2085,
-      "cur_tg": 1700,
-      "max_tg": 1705,
+      "cur_tg": 1716,
+      "max_tg": 1716,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531047542,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-29"
     },
     {
       "profile_id": 917863,
@@ -438,7 +433,12 @@
       "cur_tg": 1739,
       "max_tg": 1747,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 531050241,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1708286,
