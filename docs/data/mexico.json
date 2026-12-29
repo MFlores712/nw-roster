@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T20:40:13Z",
+  "updated_at": "2026-12-29T20:45:23Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -167,7 +167,12 @@
       "cur_tg": 1843,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-29"
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531221553,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2295504,
@@ -439,14 +444,14 @@
       "profile_id": 2876835,
       "tag": "Abejorro",
       "clan": "MZTK",
-      "cur_1v1": 2028,
+      "cur_1v1": 2039,
       "max_1v1": 2152,
       "cur_tg": 1793,
       "max_tg": 1844,
       "last_1v1": "2026-12-29",
       "last_tg": "2026-12-29",
       "live": {
-        "match": 531213756,
+        "match": 531222240,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
