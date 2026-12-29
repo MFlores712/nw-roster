@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T02:20:15Z",
+  "updated_at": "2026-12-29T02:25:13Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -346,7 +346,12 @@
       "cur_tg": 1700,
       "max_tg": 1705,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-29"
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531047542,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 917863,
@@ -414,6 +419,17 @@
       }
     },
     {
+      "profile_id": 4764520,
+      "tag": "BooMBastic_",
+      "clan": "KH",
+      "cur_1v1": 2057,
+      "max_1v1": 2060,
+      "cur_tg": 1742,
+      "max_tg": 1813,
+      "last_tg": "2026-12-23",
+      "last_1v1": "2026-12-29"
+    },
+    {
       "profile_id": 400111,
       "tag": "Mibel",
       "clan": "VL",
@@ -423,22 +439,6 @@
       "max_tg": 1919,
       "last_1v1": "2026-06-27",
       "last_tg": "2026-12-15"
-    },
-    {
-      "profile_id": 4764520,
-      "tag": "BooMBastic_",
-      "clan": "KH",
-      "cur_1v1": 2047,
-      "max_1v1": 2060,
-      "cur_tg": 1742,
-      "max_tg": 1813,
-      "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-23",
-      "live": {
-        "match": 531043196,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1708286,
@@ -633,7 +633,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 531046008,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]BetoxAOE"
+      }
     }
   ],
   "show_top": 45,
