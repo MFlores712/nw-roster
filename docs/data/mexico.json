@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T19:20:18Z",
+  "updated_at": "2026-12-29T19:25:15Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -140,7 +140,7 @@
       "profile_id": 12723994,
       "tag": "PuNii",
       "clan": "VENÓN",
-      "cur_1v1": 2417,
+      "cur_1v1": 2427,
       "max_1v1": 2492,
       "cur_tg": 1915,
       "max_tg": 1959,
@@ -524,7 +524,12 @@
       "cur_tg": 1631,
       "max_tg": 1689,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-28"
+      "last_tg": "2026-12-28",
+      "live": {
+        "match": 531202459,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1249720,
