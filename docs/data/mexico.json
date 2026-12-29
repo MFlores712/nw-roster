@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T00:00:19Z",
+  "updated_at": "2026-12-29T00:05:19Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -129,14 +129,14 @@
       "profile_id": 12723994,
       "tag": "PuNii",
       "clan": "VENÓN",
-      "cur_1v1": 2450,
+      "cur_1v1": 2427,
       "max_1v1": 2492,
       "cur_tg": 1915,
       "max_tg": 1959,
       "last_tg": "2026-12-01",
-      "last_1v1": "2026-12-28",
+      "last_1v1": "2026-12-29",
       "live": {
-        "match": 531018317,
+        "match": 531022866,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -213,6 +213,16 @@
       "last_tg": "2026-12-28"
     },
     {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2319,
+      "max_1v1": 2353,
+      "cur_tg": 1949,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-29",
+      "last_tg": "2026-12-24"
+    },
+    {
       "profile_id": 9666666,
       "tag": "Guki",
       "cur_1v1": 2302,
@@ -238,21 +248,6 @@
         "match": 531019532,
         "game": "Team Random Map",
         "format": "4v4"
-      }
-    },
-    {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2296,
-      "max_1v1": 2353,
-      "cur_tg": 1949,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 531018317,
-        "game": "1v1 Random Map",
-        "format": "1v1"
       }
     },
     {
@@ -287,7 +282,7 @@
       "last_tg": "2026-12-24",
       "last_1v1": "2026-12-28",
       "live": {
-        "match": 531017191,
+        "match": 531022920,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "emmanueldltq08"
@@ -346,13 +341,7 @@
       "cur_tg": 2021,
       "max_tg": 2021,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 531020638,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-28"
     },
     {
       "profile_id": 1947348,
