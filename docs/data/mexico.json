@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T20:15:14Z",
+  "updated_at": "2026-12-29T20:25:16Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -169,15 +169,10 @@
       "clan": "hK",
       "cur_1v1": 2381,
       "max_1v1": 2409,
-      "cur_tg": 1831,
+      "cur_tg": 1843,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531213643,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-29"
     },
     {
       "profile_id": 2295504,
@@ -191,22 +186,6 @@
       "last_tg": "2026-10-14"
     },
     {
-      "profile_id": 312774,
-      "tag": "Keno_",
-      "clan": "hK",
-      "cur_1v1": 2367,
-      "max_1v1": 2469,
-      "cur_tg": 1828,
-      "max_tg": 2072,
-      "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531211440,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 310739,
       "tag": "SoyLaHostia",
       "clan": "hK",
@@ -216,6 +195,22 @@
       "max_tg": 1959,
       "last_1v1": "2026-12-28",
       "last_tg": "2026-12-28"
+    },
+    {
+      "profile_id": 312774,
+      "tag": "Keno_",
+      "clan": "hK",
+      "cur_1v1": 2351,
+      "max_1v1": 2469,
+      "cur_tg": 1828,
+      "max_tg": 2072,
+      "last_tg": "2026-12-29",
+      "last_1v1": "2026-12-29",
+      "live": {
+        "match": 531216937,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9666666,
@@ -503,17 +498,12 @@
     {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 1961,
+      "cur_1v1": 1973,
       "max_1v1": 2058,
       "cur_tg": 1631,
       "max_tg": 1689,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 531207811,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-28"
     },
     {
       "profile_id": 13192381,
