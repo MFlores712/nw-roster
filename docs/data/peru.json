@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-29T04:40:15Z",
+  "updated_at": "2026-12-29T04:45:13Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:22Z",
     "ranks": {
@@ -56,12 +56,7 @@
       "cur_tg": 1781,
       "max_tg": 1945,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531065618,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-29"
     },
     {
       "profile_id": 4706179,
@@ -91,15 +86,10 @@
       "clan": "MZTK",
       "cur_1v1": 2094,
       "max_1v1": 2151,
-      "cur_tg": 1590,
+      "cur_tg": 1604,
       "max_tg": 1670,
-      "last_tg": "2026-12-20",
-      "last_1v1": "2026-12-28",
-      "live": {
-        "match": 531066804,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-29",
+      "last_1v1": "2026-12-28"
     },
     {
       "profile_id": 12167914,
@@ -137,15 +127,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1795,
+      "cur_tg": 1774,
       "max_tg": 1883,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 531068022,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 13518993,
@@ -214,13 +199,7 @@
       "cur_tg": 1725,
       "max_tg": 1871,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-28",
-      "live": {
-        "match": 531068022,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | Lelouch Jogo Bonito"
-      }
+      "last_1v1": "2026-12-28"
     },
     {
       "profile_id": 4234652,
@@ -242,16 +221,10 @@
       "clan": "CTM",
       "cur_1v1": 1700,
       "max_1v1": 1817,
-      "cur_tg": 1520,
+      "cur_tg": 1508,
       "max_tg": 1630,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531068022,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | VaccumDestroyer"
-      }
+      "last_tg": "2026-12-29"
     }
   ],
   "show_top": 15
