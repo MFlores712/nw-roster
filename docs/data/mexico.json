@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T03:10:15Z",
+  "updated_at": "2026-12-30T03:15:13Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -386,6 +386,22 @@
       }
     },
     {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "MZTK",
+      "cur_1v1": 2067,
+      "max_1v1": 2210,
+      "cur_tg": 1739,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-30",
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 531295669,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 1261126,
       "tag": "Spirit",
       "clan": "SotC",
@@ -406,22 +422,6 @@
       "max_tg": 1820,
       "last_tg": "2026-12-29",
       "last_1v1": "2026-12-19"
-    },
-    {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "MZTK",
-      "cur_1v1": 2056,
-      "max_1v1": 2210,
-      "cur_tg": 1739,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 531295669,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 400111,
@@ -630,14 +630,14 @@
     {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
-      "cur_1v1": 1809,
+      "cur_1v1": 1821,
       "max_1v1": 2078,
       "cur_tg": 1695,
       "max_tg": 1755,
       "last_1v1": "2026-12-30",
       "last_tg": "2026-12-13",
       "live": {
-        "match": 531293387,
+        "match": 531298402,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
