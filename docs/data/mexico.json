@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T21:50:13Z",
+  "updated_at": "2026-12-30T21:55:15Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -63,17 +63,12 @@
       "profile_id": 2776293,
       "tag": "Kingstone",
       "clan": "Oni",
-      "cur_1v1": 2878,
-      "max_1v1": 2878,
+      "cur_1v1": 2902,
+      "max_1v1": 2902,
       "cur_tg": 2152,
       "max_tg": 2169,
       "last_tg": "2026-10-08",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 531473033,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-30"
     },
     {
       "profile_id": 5984120,
@@ -214,7 +209,12 @@
       "cur_tg": 1964,
       "max_tg": 1995,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-30"
+      "last_tg": "2026-12-30",
+      "live": {
+        "match": 531483582,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 310739,
