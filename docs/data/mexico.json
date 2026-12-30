@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T04:25:33Z",
+  "updated_at": "2026-12-30T04:30:18Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -210,7 +210,12 @@
       "cur_tg": 1932,
       "max_tg": 1995,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-30"
+      "last_tg": "2026-12-30",
+      "live": {
+        "match": 531310251,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 9666666,
@@ -533,15 +538,10 @@
       "tag": "__Chino",
       "cur_1v1": 1923,
       "max_1v1": 2058,
-      "cur_tg": 1646,
+      "cur_tg": 1633,
       "max_tg": 1689,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531306661,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-30"
     },
     {
       "profile_id": 12472496,
@@ -638,13 +638,7 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03",
-      "live": {
-        "match": 531304007,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL]CemenTox"
-      }
+      "last_1v1": "2026-11-03"
     }
   ],
   "show_top": 45,
