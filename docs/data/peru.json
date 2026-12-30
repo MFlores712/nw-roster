@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-30T18:55:15Z",
+  "updated_at": "2026-12-30T19:20:13Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -40,14 +40,14 @@
     {
       "profile_id": 3216208,
       "tag": "me mordió un deaker",
-      "cur_1v1": 2545,
+      "cur_1v1": 2565,
       "max_1v1": 2630,
       "cur_tg": 1904,
       "max_tg": 1946,
       "last_1v1": "2026-12-30",
       "last_tg": "2026-12-30",
       "live": {
-        "match": 531440069,
+        "match": 531446784,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -132,15 +132,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1768,
+      "cur_tg": 1784,
       "max_tg": 1883,
       "last_tg": "2026-12-30",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 531439368,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 13518993,
