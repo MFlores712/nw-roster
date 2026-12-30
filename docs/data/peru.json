@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-30T02:40:27Z",
+  "updated_at": "2026-12-30T02:45:13Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -45,7 +45,12 @@
       "cur_tg": 1907,
       "max_tg": 1946,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-30"
+      "last_tg": "2026-12-30",
+      "live": {
+        "match": 531293377,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9558892,
@@ -127,15 +132,10 @@
       "tag": "noru",
       "cur_1v1": 2031,
       "max_1v1": 2031,
-      "cur_tg": 1761,
+      "cur_tg": 1770,
       "max_tg": 1883,
       "last_tg": "2026-12-30",
-      "last_1v1": "2026-09-24",
-      "live": {
-        "match": 531288170,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-09-24"
     },
     {
       "profile_id": 13518993,
@@ -224,18 +224,12 @@
       },
       "tag": "VaccumDestroyer",
       "clan": "CTM",
-      "cur_1v1": 1693,
+      "cur_1v1": 1706,
       "max_1v1": 1817,
       "cur_tg": 1506,
       "max_tg": 1630,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531291268,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | VaccumDestroyer"
-      }
+      "last_tg": "2026-12-29"
     }
   ],
   "show_top": 15
