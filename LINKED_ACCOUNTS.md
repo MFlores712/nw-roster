@@ -8,6 +8,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | Player | Linked accounts |
 |---|---|
 | Manuel | — |
+| MrOsoVC8 | Combi / Noob (1987), Discipulo de eL / Bicho (2134), FlagPlayer (705), Danyselacome (2140), FanDelPerrubis (1947), babababa (2056) |
 | iamkaito | nW / iamkaito (2085) |
 | Caguamas | Fontana Bella (2076), Jose Ali (1660), CTM / Santo Enmascarado (2232) |
 | Sgt.Pepper | Hozmi (2160) |
@@ -29,7 +30,7 @@ Used to show players LIVE when they play on any of their accounts. Ratings are R
 | hK SoyLaHostia | Warlock_Ndk (2266) |
 | hK Keno_ | Ideas.Necias (2073), _Siesta (—), Stevenash_ (2420), hK / Siesta (2471), hK / RanDoM (2456) |
 | hK Imfury_ | _Imfury_ (2237), The_Fury (2480) |
-| VENÓN MrOsoVC8 | Combi / Noob (1987), Discipulo de eL / Bicho (2134), FlagPlayer (705), Danyselacome (2140), FanDelPerrubis (1947), babababa (2056) |
+| MZTK MrOsoVC8 | Combi / Noob (1987), Discipulo de eL / Bicho (2134), FlagPlayer (705), Danyselacome (2140), FanDelPerrubis (1947), babababa (2056) |
 | VENÓN SiNisTeR | VENÓN / SiNisTeR (2327), SiNisTeR (2114), Taquería El Primo (2041), OrangeKato (—), DSLG / Acuna (1516, 2 links away), Pichulita Feli (—, 3 links away), DSLG / NotAcuna (1649, 3 links away), NotAcuna_ (1529, 3 links away) |
 | hK Puerco Black | THE_BLACK_PIG (—), PuercoBlackTG (—), BlukuUktan (—), blukuuktan (—), lechon_negro (—), BlackAbE (—), puerco_white (—), Rook4Ever (1968), mamadejuannn (1793), RandomPlayer (1639), SecretFace (2150), osirismichelle95 (2008) |
 | hK Eren | Volg (2225), Rhaegar (1879), hK / Andobienmachinsobrelaidea (1888), Mexican Pyscho (1777), twitch.tv/sunshine_aoe (1843), Tryw (—), LE / Dimoking (1661, 2 links away), larryRy cañonga! (—, 2 links away), hk / Daniel el travieso boy (1927, 2 links away), [GDL] Daniboy tattva´s version (1667, 3 links away), Barón Taddeus (—, 3 links away) |
