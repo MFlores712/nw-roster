@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-30T01:00:35Z",
+  "updated_at": "2026-12-30T01:30:26Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -195,15 +195,10 @@
       "clan": "CLB",
       "cur_1v1": 1751,
       "max_1v1": 1889,
-      "cur_tg": 1652,
+      "cur_tg": 1670,
       "max_tg": 1855,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531275068,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-30"
     },
     {
       "profile_id": 12930522,
