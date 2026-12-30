@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T00:10:16Z",
+  "updated_at": "2026-12-30T00:15:14Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -297,7 +297,13 @@
       "cur_tg": 1683,
       "max_tg": 1704,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-30"
+      "last_1v1": "2026-12-30",
+      "live": {
+        "match": 531267109,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "emmanueldltq08"
+      }
     },
     {
       "profile_id": 914665,
@@ -547,14 +553,14 @@
     {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 1941,
+      "cur_1v1": 1928,
       "max_1v1": 2058,
       "cur_tg": 1631,
       "max_tg": 1689,
-      "last_1v1": "2026-12-29",
+      "last_1v1": "2026-12-30",
       "last_tg": "2026-12-28",
       "live": {
-        "match": 531263469,
+        "match": 531266869,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -609,17 +615,12 @@
     {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
-      "cur_1v1": 1827,
+      "cur_1v1": 1809,
       "max_1v1": 2078,
       "cur_tg": 1695,
       "max_tg": 1755,
-      "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 531264228,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-30",
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 324005,
