@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T23:55:31Z",
+  "updated_at": "2026-12-30T00:00:19Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -173,28 +173,7 @@
       "cur_tg": 1872,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531259987,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
-    },
-    {
-      "profile_id": 312774,
-      "tag": "Keno_",
-      "clan": "hK",
-      "cur_1v1": 2378,
-      "max_1v1": 2469,
-      "cur_tg": 1828,
-      "max_tg": 2072,
-      "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531261372,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-29"
     },
     {
       "profile_id": 2295504,
@@ -206,6 +185,22 @@
       "max_tg": 1907,
       "last_1v1": "2026-11-11",
       "last_tg": "2026-10-14"
+    },
+    {
+      "profile_id": 312774,
+      "tag": "Keno_",
+      "clan": "hK",
+      "cur_1v1": 2356,
+      "max_1v1": 2469,
+      "cur_tg": 1828,
+      "max_tg": 2072,
+      "last_tg": "2026-12-29",
+      "last_1v1": "2026-12-29",
+      "live": {
+        "match": 531264412,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 310739,
@@ -226,12 +221,7 @@
       "cur_tg": 1950,
       "max_tg": 1995,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531259987,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-29"
     },
     {
       "profile_id": 9666666,
@@ -389,7 +379,12 @@
       "cur_tg": 1793,
       "max_tg": 1844,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-29"
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531264318,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1261126,
@@ -609,14 +604,14 @@
     {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
-      "cur_1v1": 1828,
+      "cur_1v1": 1827,
       "max_1v1": 2078,
       "cur_tg": 1695,
       "max_tg": 1755,
       "last_1v1": "2026-12-29",
       "last_tg": "2026-12-13",
       "live": {
-        "match": 531260989,
+        "match": 531264228,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
