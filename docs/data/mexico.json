@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T03:25:30Z",
+  "updated_at": "2026-12-30T03:30:34Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -378,7 +378,12 @@
       "cur_tg": 1727,
       "max_tg": 1727,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-29"
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531300327,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2934597,
@@ -440,22 +445,6 @@
       "last_1v1": "2026-03-21"
     },
     {
-      "profile_id": 4764520,
-      "tag": "BooMBastic_",
-      "clan": "KH",
-      "cur_1v1": 2016,
-      "max_1v1": 2060,
-      "cur_tg": 1768,
-      "max_tg": 1813,
-      "last_tg": "2026-12-30",
-      "last_1v1": "2026-12-30",
-      "live": {
-        "match": 531296938,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 278380,
       "tag": "Lemoine",
       "clan": "VL",
@@ -476,6 +465,17 @@
       "max_tg": 1888,
       "last_1v1": "2026-12-29",
       "last_tg": "2026-12-23"
+    },
+    {
+      "profile_id": 4764520,
+      "tag": "BooMBastic_",
+      "clan": "KH",
+      "cur_1v1": 1997,
+      "max_1v1": 2060,
+      "cur_tg": 1768,
+      "max_tg": 1813,
+      "last_tg": "2026-12-30",
+      "last_1v1": "2026-12-30"
     },
     {
       "profile_id": 13215279,
@@ -508,13 +508,7 @@
       "cur_tg": 1772,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-25",
-      "live": {
-        "match": 531296572,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "manigoldo"
-      }
+      "last_tg": "2026-12-25"
     },
     {
       "profile_id": 2986966,
