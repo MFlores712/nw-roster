@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T00:20:14Z",
+  "updated_at": "2026-12-30T00:30:18Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -164,15 +164,10 @@
       "clan": "hK",
       "cur_1v1": 2381,
       "max_1v1": 2409,
-      "cur_tg": 1872,
+      "cur_tg": 1851,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531265192,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-30"
     },
     {
       "profile_id": 2295504,
@@ -186,22 +181,6 @@
       "last_tg": "2026-10-14"
     },
     {
-      "profile_id": 312774,
-      "tag": "Keno_",
-      "clan": "hK",
-      "cur_1v1": 2356,
-      "max_1v1": 2469,
-      "cur_tg": 1828,
-      "max_tg": 2072,
-      "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531264412,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 310739,
       "tag": "SoyLaHostia",
       "clan": "hK",
@@ -213,19 +192,25 @@
       "last_tg": "2026-12-28"
     },
     {
+      "profile_id": 312774,
+      "tag": "Keno_",
+      "clan": "hK",
+      "cur_1v1": 2351,
+      "max_1v1": 2469,
+      "cur_tg": 1828,
+      "max_tg": 2072,
+      "last_tg": "2026-12-29",
+      "last_1v1": "2026-12-30"
+    },
+    {
       "profile_id": 9031952,
       "tag": "ChossMx",
       "cur_1v1": 2335,
       "max_1v1": 2353,
-      "cur_tg": 1950,
+      "cur_tg": 1926,
       "max_tg": 1995,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531265192,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-30"
     },
     {
       "profile_id": 9666666,
@@ -379,14 +364,14 @@
       "profile_id": 2876835,
       "tag": "Abejorro",
       "clan": "MZTK",
-      "cur_1v1": 2066,
+      "cur_1v1": 2078,
       "max_1v1": 2152,
       "cur_tg": 1793,
       "max_tg": 1844,
-      "last_1v1": "2026-12-29",
+      "last_1v1": "2026-12-30",
       "last_tg": "2026-12-29",
       "live": {
-        "match": 531264318,
+        "match": 531270032,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -547,17 +532,12 @@
     {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 1928,
+      "cur_1v1": 1938,
       "max_1v1": 2058,
       "cur_tg": 1631,
       "max_tg": 1689,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 531266869,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-28"
     },
     {
       "profile_id": 12472496,
