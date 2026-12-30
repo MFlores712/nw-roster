@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T05:55:15Z",
+  "updated_at": "2026-12-30T06:00:21Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -192,22 +192,6 @@
       "last_1v1": "2026-12-30"
     },
     {
-      "profile_id": 310739,
-      "tag": "SoyLaHostia",
-      "clan": "hK",
-      "cur_1v1": 2351,
-      "max_1v1": 2484,
-      "cur_tg": 1813,
-      "max_tg": 1959,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 531319294,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 9031952,
       "tag": "ChossMx",
       "cur_1v1": 2335,
@@ -216,6 +200,17 @@
       "max_tg": 1995,
       "last_1v1": "2026-12-29",
       "last_tg": "2026-12-30"
+    },
+    {
+      "profile_id": 310739,
+      "tag": "SoyLaHostia",
+      "clan": "hK",
+      "cur_1v1": 2329,
+      "max_1v1": 2484,
+      "cur_tg": 1813,
+      "max_tg": 1959,
+      "last_1v1": "2026-12-30",
+      "last_tg": "2026-12-28"
     },
     {
       "profile_id": 9666666,
@@ -603,7 +598,12 @@
       "cur_tg": 1695,
       "max_tg": 1755,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 531321175,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2969449,
