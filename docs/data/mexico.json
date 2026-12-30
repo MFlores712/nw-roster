@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T19:45:13Z",
+  "updated_at": "2026-12-30T19:50:16Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -175,22 +175,6 @@
       }
     },
     {
-      "profile_id": 312774,
-      "tag": "Keno_",
-      "clan": "hK",
-      "cur_1v1": 2374,
-      "max_1v1": 2469,
-      "cur_tg": 1820,
-      "max_tg": 2072,
-      "last_tg": "2026-12-30",
-      "last_1v1": "2026-12-30",
-      "live": {
-        "match": 531450181,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2295504,
       "tag": "Eren",
       "clan": "hK",
@@ -200,6 +184,17 @@
       "max_tg": 1907,
       "last_1v1": "2026-11-11",
       "last_tg": "2026-10-14"
+    },
+    {
+      "profile_id": 312774,
+      "tag": "Keno_",
+      "clan": "hK",
+      "cur_1v1": 2360,
+      "max_1v1": 2469,
+      "cur_tg": 1820,
+      "max_tg": 2072,
+      "last_tg": "2026-12-30",
+      "last_1v1": "2026-12-30"
     },
     {
       "profile_id": 9031952,
@@ -544,14 +539,14 @@
     {
       "profile_id": 3254820,
       "tag": "__Chino",
-      "cur_1v1": 1907,
+      "cur_1v1": 1890,
       "max_1v1": 2058,
       "cur_tg": 1633,
       "max_tg": 1689,
       "last_1v1": "2026-12-30",
       "last_tg": "2026-12-30",
       "live": {
-        "match": 531448322,
+        "match": 531453802,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
