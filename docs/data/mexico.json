@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T18:15:14Z",
+  "updated_at": "2026-12-30T18:25:16Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -167,7 +167,12 @@
       "cur_tg": 1853,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-30"
+      "last_tg": "2026-12-30",
+      "live": {
+        "match": 531433340,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2295504,
@@ -536,22 +541,6 @@
       "last_1v1": "2026-10-16"
     },
     {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1880,
-      "max_1v1": 1997,
-      "cur_tg": 1702,
-      "max_tg": 1737,
-      "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 531429690,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -561,6 +550,17 @@
       "max_tg": 1798,
       "last_1v1": "2026-12-29",
       "last_tg": "2026-12-29"
+    },
+    {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1872,
+      "max_1v1": 1997,
+      "cur_tg": 1702,
+      "max_tg": 1737,
+      "last_1v1": "2026-12-30",
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 233625,
