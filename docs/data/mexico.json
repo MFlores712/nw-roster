@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T02:45:13Z",
+  "updated_at": "2026-12-30T02:50:13Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -498,7 +498,13 @@
       "cur_tg": 1772,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 531294392,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "manigoldo"
+      }
     },
     {
       "profile_id": 2986966,
@@ -509,13 +515,7 @@
       "cur_tg": 1723,
       "max_tg": 1824,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-10-13",
-      "live": {
-        "match": 531291300,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "eFotboll"
-      }
+      "last_1v1": "2026-10-13"
     },
     {
       "profile_id": 1249720,
