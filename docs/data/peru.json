@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-30T05:50:15Z",
+  "updated_at": "2026-12-30T05:55:15Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -84,17 +84,12 @@
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "MZTK",
-      "cur_1v1": 2076,
+      "cur_1v1": 2073,
       "max_1v1": 2151,
       "cur_tg": 1581,
       "max_tg": 1670,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-30",
-      "live": {
-        "match": 531317997,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-30"
     },
     {
       "profile_id": 12167914,
@@ -204,13 +199,7 @@
       "cur_tg": 1691,
       "max_tg": 1871,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531320485,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | Lelouch Jogo Bonito"
-      }
+      "last_1v1": "2026-12-29"
     },
     {
       "profile_id": 4234652,
@@ -220,7 +209,12 @@
       "cur_tg": 1541,
       "max_tg": 1719,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-30"
+      "last_tg": "2026-12-30",
+      "live": {
+        "match": 531320612,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 1865687,
@@ -232,16 +226,10 @@
       "clan": "CTM",
       "cur_1v1": 1706,
       "max_1v1": 1817,
-      "cur_tg": 1529,
+      "cur_tg": 1517,
       "max_tg": 1630,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531320485,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | VaccumDestroyer"
-      }
+      "last_tg": "2026-12-30"
     }
   ],
   "show_top": 15
