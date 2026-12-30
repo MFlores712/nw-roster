@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T05:25:14Z",
+  "updated_at": "2026-12-30T05:30:18Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -140,7 +140,13 @@
       "cur_tg": 1916,
       "max_tg": 2159,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 531317997,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "The_Fury"
+      }
     },
     {
       "profile_id": 2598146,
@@ -609,14 +615,14 @@
     {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
-      "cur_1v1": 1776,
+      "cur_1v1": 1773,
       "max_1v1": 2078,
       "cur_tg": 1695,
       "max_tg": 1755,
       "last_1v1": "2026-12-30",
       "last_tg": "2026-12-13",
       "live": {
-        "match": 531312615,
+        "match": 531318081,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
