@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T02:50:13Z",
+  "updated_at": "2026-12-30T02:55:12Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -515,7 +515,13 @@
       "cur_tg": 1723,
       "max_tg": 1824,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-10-13"
+      "last_1v1": "2026-10-13",
+      "live": {
+        "match": 531295007,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "eFotboll"
+      }
     },
     {
       "profile_id": 1249720,
@@ -529,21 +535,6 @@
       "last_tg": "2026-12-23"
     },
     {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1944,
-      "max_1v1": 2058,
-      "cur_tg": 1631,
-      "max_tg": 1689,
-      "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 531289038,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 3285258,
       "tag": "Kiss",
       "clan": "MZTK",
@@ -555,20 +546,30 @@
       "last_tg": "2026-12-27"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1932,
+      "max_1v1": 2058,
+      "cur_tg": 1631,
+      "max_tg": 1689,
+      "last_1v1": "2026-12-30",
+      "last_tg": "2026-12-28",
+      "live": {
+        "match": 531295113,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 12472496,
       "tag": "Nova",
       "clan": "Ux",
       "cur_1v1": 1909,
       "max_1v1": 1909,
-      "cur_tg": 1828,
-      "max_tg": 1828,
+      "cur_tg": 1840,
+      "max_tg": 1840,
       "last_tg": "2026-12-30",
-      "last_1v1": "2026-10-16",
-      "live": {
-        "match": 531289859,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-10-16"
     },
     {
       "profile_id": 235877,
@@ -649,13 +650,7 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03",
-      "live": {
-        "match": 531289729,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL]CemenTox"
-      }
+      "last_1v1": "2026-11-03"
     }
   ],
   "show_top": 45,
