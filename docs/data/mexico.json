@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T02:30:15Z",
+  "updated_at": "2026-12-30T02:35:15Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -217,15 +217,10 @@
       "tag": "ChossMx",
       "cur_1v1": 2335,
       "max_1v1": 2353,
-      "cur_tg": 1926,
+      "cur_tg": 1933,
       "max_tg": 1995,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531287535,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-30"
     },
     {
       "profile_id": 9666666,
@@ -378,12 +373,7 @@
       "cur_tg": 1727,
       "max_tg": 1727,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531285794,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-29"
     },
     {
       "profile_id": 1261126,
@@ -519,7 +509,13 @@
       "cur_tg": 1723,
       "max_tg": 1824,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-10-13"
+      "last_1v1": "2026-10-13",
+      "live": {
+        "match": 531291300,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "eFotboll"
+      }
     },
     {
       "profile_id": 1249720,
