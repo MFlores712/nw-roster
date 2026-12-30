@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-30T05:30:18Z",
+  "updated_at": "2026-12-30T05:40:16Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -204,13 +204,7 @@
       "cur_tg": 1691,
       "max_tg": 1871,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-29",
-      "live": {
-        "match": 531316185,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | Lelouch Jogo Bonito"
-      }
+      "last_1v1": "2026-12-29"
     },
     {
       "profile_id": 4234652,
@@ -237,16 +231,10 @@
       "clan": "CTM",
       "cur_1v1": 1706,
       "max_1v1": 1817,
-      "cur_tg": 1491,
+      "cur_tg": 1508,
       "max_tg": 1630,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531316185,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | VaccumDestroyer"
-      }
+      "last_tg": "2026-12-30"
     }
   ],
   "show_top": 15
