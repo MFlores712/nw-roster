@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-30T03:20:36Z",
+  "updated_at": "2026-12-30T03:25:30Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -219,7 +219,13 @@
       "cur_tg": 1733,
       "max_tg": 1893,
       "last_tg": "2026-12-27",
-      "last_1v1": "2026-12-25"
+      "last_1v1": "2026-12-25",
+      "live": {
+        "match": 531299114,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "GDL Kevin"
+      }
     }
   ],
   "show_top": 15
