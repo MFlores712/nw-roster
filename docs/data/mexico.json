@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T04:55:12Z",
+  "updated_at": "2026-12-30T05:05:13Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:22Z",
     "ranks": {
@@ -101,7 +101,13 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 531315015,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "VENÓN | Mauricio"
+      }
     },
     {
       "profile_id": 2920057,
@@ -167,7 +173,12 @@
       "cur_tg": 1827,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-30"
+      "last_tg": "2026-12-30",
+      "live": {
+        "match": 531315015,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2295504,
@@ -207,12 +218,12 @@
       "tag": "ChossMx",
       "cur_1v1": 2335,
       "max_1v1": 2353,
-      "cur_tg": 1932,
+      "cur_tg": 1943,
       "max_tg": 1995,
       "last_1v1": "2026-12-29",
       "last_tg": "2026-12-30",
       "live": {
-        "match": 531310251,
+        "match": 531315015,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -633,13 +644,7 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03",
-      "live": {
-        "match": 531308900,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL]CemenTox"
-      }
+      "last_1v1": "2026-11-03"
     }
   ],
   "show_top": 45,
