@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-31T20:20:12Z",
+  "updated_at": "2026-12-31T20:25:11Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:16Z",
     "ranks": {
@@ -74,17 +74,12 @@
       "profile_id": 5984120,
       "tag": "Smithy Weber Jeger Man Jensen",
       "clan": "Ux",
-      "cur_1v1": 2776,
+      "cur_1v1": 2779,
       "max_1v1": 2836,
       "cur_tg": 1838,
       "max_tg": 1885,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 531703878,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 13099159,
@@ -92,10 +87,10 @@
       "clan": "Ux",
       "cur_1v1": 2652,
       "max_1v1": 2658,
-      "cur_tg": 1744,
+      "cur_tg": 1757,
       "max_tg": 1999,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-28"
+      "last_tg": "2026-12-31"
     },
     {
       "profile_id": 9449579,
@@ -106,7 +101,13 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 531705026,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "VENÓN | Mauricio"
+      }
     },
     {
       "profile_id": 401359,
@@ -161,7 +162,13 @@
       "cur_tg": 2247,
       "max_tg": 2247,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-31"
+      "last_1v1": "2026-10-31",
+      "live": {
+        "match": 531705026,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "VENÓN | SiNisTeR"
+      }
     },
     {
       "profile_id": 312774,
@@ -175,22 +182,6 @@
       "last_1v1": "2026-12-31"
     },
     {
-      "profile_id": 580573,
-      "tag": "Puerco Black",
-      "clan": "hK",
-      "cur_1v1": 2370,
-      "max_1v1": 2409,
-      "cur_tg": 1791,
-      "max_tg": 1974,
-      "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-31",
-      "live": {
-        "match": 531703878,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2295504,
       "tag": "Eren",
       "clan": "hK",
@@ -200,6 +191,17 @@
       "max_tg": 1907,
       "last_1v1": "2026-11-11",
       "last_tg": "2026-10-14"
+    },
+    {
+      "profile_id": 580573,
+      "tag": "Puerco Black",
+      "clan": "hK",
+      "cur_1v1": 2367,
+      "max_1v1": 2409,
+      "cur_tg": 1791,
+      "max_tg": 1974,
+      "last_1v1": "2026-12-31",
+      "last_tg": "2026-12-31"
     },
     {
       "profile_id": 9031952,
@@ -240,7 +242,7 @@
       "clan": "VENÓN",
       "cur_1v1": 2300,
       "max_1v1": 2394,
-      "cur_tg": 1917,
+      "cur_tg": 1925,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
       "last_tg": "2026-12-31"
