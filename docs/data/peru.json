@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-31T21:55:11Z",
+  "updated_at": "2026-12-31T22:00:19Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:16Z",
     "ranks": {
@@ -53,15 +53,10 @@
       "clan": "LE",
       "cur_1v1": 2480,
       "max_1v1": 2522,
-      "cur_tg": 1797,
+      "cur_tg": 1783,
       "max_tg": 1945,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531718243,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-31"
     },
     {
       "profile_id": 4706179,
@@ -151,13 +146,7 @@
       "cur_tg": 1655,
       "max_tg": 1703,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 531718243,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "HR RATA PREÑADORA"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 4167535,
@@ -240,7 +229,13 @@
       "cur_tg": 1556,
       "max_tg": 1630,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-31"
+      "last_tg": "2026-12-31",
+      "live": {
+        "match": 531721581,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "CTM | VaccumDestroyer"
+      }
     }
   ],
   "show_top": 15
