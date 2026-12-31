@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-31T03:40:14Z",
+  "updated_at": "2026-12-31T03:45:15Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -183,7 +183,13 @@
       "cur_tg": 1845,
       "max_tg": 1907,
       "last_1v1": "2026-11-11",
-      "last_tg": "2026-10-14"
+      "last_tg": "2026-10-14",
+      "live": {
+        "match": 531550807,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "hk | Daniel el travieso boy"
+      }
     },
     {
       "profile_id": 312774,
@@ -194,7 +200,12 @@
       "cur_tg": 1820,
       "max_tg": 2072,
       "last_tg": "2026-12-30",
-      "last_1v1": "2026-12-31"
+      "last_1v1": "2026-12-31",
+      "live": {
+        "match": 531550438,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 310739,
@@ -474,10 +485,9 @@
       "last_tg": "2026-12-31",
       "last_1v1": "2026-12-31",
       "live": {
-        "match": 531547780,
+        "match": 531550807,
         "game": "Team Random Map",
-        "format": "4v4",
-        "account": "hK | Charles Martel"
+        "format": "4v4"
       }
     },
     {
@@ -538,7 +548,12 @@
       "cur_tg": 1633,
       "max_tg": 1689,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-30"
+      "last_tg": "2026-12-30",
+      "live": {
+        "match": 531551038,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12472496,
