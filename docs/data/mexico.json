@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-31T06:20:17Z",
+  "updated_at": "2026-12-31T06:25:14Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -286,7 +286,12 @@
       "cur_tg": 1914,
       "max_tg": 2142,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-22"
+      "last_tg": "2026-12-22",
+      "live": {
+        "match": 531573129,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 914665,
@@ -412,17 +417,12 @@
       "profile_id": 358501,
       "tag": "El Claut_One",
       "clan": "VENÓN",
-      "cur_1v1": 2040,
+      "cur_1v1": 2021,
       "max_1v1": 2115,
       "cur_tg": 1773,
       "max_tg": 1820,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-31",
-      "live": {
-        "match": 531570413,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-31"
     },
     {
       "profile_id": 278380,
@@ -588,17 +588,12 @@
     {
       "profile_id": 467847,
       "tag": "DoN.Vergas",
-      "cur_1v1": 1797,
+      "cur_1v1": 1810,
       "max_1v1": 2078,
       "cur_tg": 1695,
       "max_tg": 1755,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 531570874,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 324005,
