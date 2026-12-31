@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2026-12-31T01:20:15Z",
+  "updated_at": "2026-12-31T01:50:13Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -34,15 +34,10 @@
       "country": "Mexico",
       "cur_1v1": 2300,
       "max_1v1": 2394,
-      "cur_tg": 1901,
+      "cur_tg": 1917,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-31",
-      "live": {
-        "match": 531524553,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-31"
     },
     {
       "profile_id": 914665,
