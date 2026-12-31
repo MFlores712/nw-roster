@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-31T06:35:11Z",
+  "updated_at": "2026-12-31T06:40:14Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -192,6 +192,16 @@
       "last_tg": "2026-10-14"
     },
     {
+      "profile_id": 9031952,
+      "tag": "ChossMx",
+      "cur_1v1": 2330,
+      "max_1v1": 2353,
+      "cur_tg": 1964,
+      "max_tg": 1995,
+      "last_1v1": "2026-12-31",
+      "last_tg": "2026-12-30"
+    },
+    {
       "profile_id": 310739,
       "tag": "SoyLaHostia",
       "clan": "hK",
@@ -201,21 +211,6 @@
       "max_tg": 1959,
       "last_1v1": "2026-12-30",
       "last_tg": "2026-12-30"
-    },
-    {
-      "profile_id": 9031952,
-      "tag": "ChossMx",
-      "cur_1v1": 2329,
-      "max_1v1": 2353,
-      "cur_tg": 1964,
-      "max_tg": 1995,
-      "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531571358,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 9666666,
@@ -407,17 +402,12 @@
       "profile_id": 358501,
       "tag": "El Claut_One",
       "clan": "VENÓN",
-      "cur_1v1": 2030,
+      "cur_1v1": 2027,
       "max_1v1": 2115,
       "cur_tg": 1773,
       "max_tg": 1820,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-31",
-      "live": {
-        "match": 531574547,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-31"
     },
     {
       "profile_id": 278380,
