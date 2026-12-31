@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-31T00:55:25Z",
+  "updated_at": "2026-12-31T01:00:18Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -243,7 +243,12 @@
       "cur_tg": 1883,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-31"
+      "last_tg": "2026-12-31",
+      "live": {
+        "match": 531520701,
+        "game": "Team Random Map",
+        "format": "2v2"
+      }
     },
     {
       "profile_id": 757886,
@@ -419,7 +424,7 @@
       "last_tg": "2026-12-29",
       "last_1v1": "2026-12-31",
       "live": {
-        "match": 531517728,
+        "match": 531520809,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -623,7 +628,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 531518203,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]BetoxAOE"
+      }
     },
     {
       "profile_id": 1708286,
