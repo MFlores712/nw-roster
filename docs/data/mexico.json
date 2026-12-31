@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-31T03:05:15Z",
+  "updated_at": "2026-12-31T03:10:16Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -273,6 +273,17 @@
       "last_tg": "2026-12-29"
     },
     {
+      "profile_id": 4412109,
+      "tag": "HGB",
+      "clan": "hK",
+      "cur_1v1": 2242,
+      "max_1v1": 2365,
+      "cur_tg": 1914,
+      "max_tg": 2142,
+      "last_1v1": "2026-12-31",
+      "last_tg": "2026-12-22"
+    },
+    {
       "profile_id": 914665,
       "tag": "Caguamas",
       "clan": "MZTK",
@@ -293,22 +304,6 @@
       "max_tg": 1933,
       "last_1v1": "2026-12-23",
       "last_tg": "2026-12-22"
-    },
-    {
-      "profile_id": 4412109,
-      "tag": "HGB",
-      "clan": "hK",
-      "cur_1v1": 2228,
-      "max_1v1": 2365,
-      "cur_tg": 1914,
-      "max_tg": 2142,
-      "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 531541773,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2876835,
@@ -453,22 +448,6 @@
       "last_tg": "2026-12-23"
     },
     {
-      "profile_id": 4764520,
-      "tag": "BooMBastic_",
-      "clan": "KH",
-      "cur_1v1": 1996,
-      "max_1v1": 2060,
-      "cur_tg": 1778,
-      "max_tg": 1813,
-      "last_tg": "2026-12-31",
-      "last_1v1": "2026-12-31",
-      "live": {
-        "match": 531542205,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13215279,
       "tag": "GO1_mx",
       "clan": "MZTK",
@@ -489,6 +468,23 @@
       "max_tg": 1750,
       "last_tg": "2026-11-22",
       "last_1v1": "2026-10-24"
+    },
+    {
+      "profile_id": 4764520,
+      "tag": "BooMBastic_",
+      "clan": "KH",
+      "cur_1v1": 1981,
+      "max_1v1": 2060,
+      "cur_tg": 1778,
+      "max_tg": 1813,
+      "last_tg": "2026-12-31",
+      "last_1v1": "2026-12-31",
+      "live": {
+        "match": 531541799,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "hK | Charles Martel"
+      }
     },
     {
       "profile_id": 13192381,
