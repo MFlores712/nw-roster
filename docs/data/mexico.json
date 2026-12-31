@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-31T22:55:13Z",
+  "updated_at": "2026-12-31T23:05:10Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:16Z",
     "ranks": {
@@ -238,13 +238,7 @@
       "cur_tg": 1956,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-31",
-      "live": {
-        "match": 531721399,
-        "game": "Unranked",
-        "format": "2v2v2v2",
-        "account": "FlagPlayer"
-      }
+      "last_tg": "2026-12-31"
     },
     {
       "profile_id": 5803221,
@@ -614,7 +608,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 531732154,
+        "game": "Quick Play 1v1 Random Map",
+        "format": "1v1",
+        "account": "James P. Solivan"
+      }
     },
     {
       "profile_id": 1708286,
