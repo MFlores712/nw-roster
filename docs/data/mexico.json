@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-31T07:30:17Z",
+  "updated_at": "2026-12-31T07:35:12Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -199,7 +199,12 @@
       "cur_tg": 1970,
       "max_tg": 1995,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-31"
+      "last_tg": "2026-12-31",
+      "live": {
+        "match": 531579767,
+        "game": "Unranked",
+        "format": "2v3"
+      }
     },
     {
       "profile_id": 310739,
@@ -265,7 +270,12 @@
       "cur_tg": 2006,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-12-31"
+      "last_tg": "2026-12-31",
+      "live": {
+        "match": 531579767,
+        "game": "Unranked",
+        "format": "2v3"
+      }
     },
     {
       "profile_id": 4412109,
@@ -462,7 +472,13 @@
       "cur_tg": 1774,
       "max_tg": 1813,
       "last_tg": "2026-12-31",
-      "last_1v1": "2026-12-31"
+      "last_1v1": "2026-12-31",
+      "live": {
+        "match": 531579767,
+        "game": "Unranked",
+        "format": "2v3",
+        "account": "hK | Charles Martel"
+      }
     },
     {
       "profile_id": 13192381,
