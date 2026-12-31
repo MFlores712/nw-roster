@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-31T23:25:10Z",
+  "updated_at": "2026-12-31T23:30:14Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:16Z",
     "ranks": {
@@ -53,15 +53,10 @@
       "clan": "LE",
       "cur_1v1": 2480,
       "max_1v1": 2522,
-      "cur_tg": 1777,
+      "cur_tg": 1789,
       "max_tg": 1945,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-31",
-      "live": {
-        "match": 531732502,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-31"
     },
     {
       "profile_id": 4706179,
@@ -146,13 +141,7 @@
       "cur_tg": 1655,
       "max_tg": 1703,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 531732502,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "HR RATA PREÑADORA"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 4167535,
@@ -187,22 +176,6 @@
       "last_1v1": "2026-10-01"
     },
     {
-      "profile_id": 4229962,
-      "tag": "Réyiman",
-      "clan": "LvSP",
-      "cur_1v1": 1888,
-      "max_1v1": 2139,
-      "cur_tg": 1504,
-      "max_tg": 1719,
-      "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 531732815,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4234652,
       "tag": "_The_Oldergold",
       "cur_1v1": 1885,
@@ -216,6 +189,17 @@
         "game": "Team Random Map",
         "format": "4v4"
       }
+    },
+    {
+      "profile_id": 4229962,
+      "tag": "Réyiman",
+      "clan": "LvSP",
+      "cur_1v1": 1870,
+      "max_1v1": 2139,
+      "cur_tg": 1504,
+      "max_tg": 1719,
+      "last_1v1": "2026-12-31",
+      "last_tg": "2026-12-28"
     },
     {
       "profile_id": 2366434,
