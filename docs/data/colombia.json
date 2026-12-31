@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-31T04:35:14Z",
+  "updated_at": "2026-12-31T04:50:23Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -107,14 +107,14 @@
       "clan": "NuMa",
       "cur_1v1": 1989,
       "max_1v1": 2193,
-      "cur_tg": 1625,
+      "cur_tg": 1641,
       "max_tg": 1772,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-30",
+      "last_tg": "2026-12-31",
       "live": {
-        "match": 531559151,
-        "game": "Team Random Map",
-        "format": "4v4"
+        "match": 531560957,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
@@ -135,13 +135,7 @@
       "cur_tg": 1871,
       "max_tg": 1871,
       "last_tg": "2026-11-14",
-      "last_1v1": "2026-11-23",
-      "live": {
-        "match": 531554829,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Tintin"
-      }
+      "last_1v1": "2026-11-23"
     },
     {
       "profile_id": 1062980,
