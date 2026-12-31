@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-31T04:05:15Z",
+  "updated_at": "2026-12-31T04:10:14Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -40,14 +40,14 @@
     {
       "profile_id": 3216208,
       "tag": "me mordió un deaker",
-      "cur_1v1": 2531,
+      "cur_1v1": 2532,
       "max_1v1": 2630,
       "cur_tg": 1861,
       "max_tg": 1946,
       "last_1v1": "2026-12-31",
       "last_tg": "2026-12-30",
       "live": {
-        "match": 531551234,
+        "match": 531554922,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -102,6 +102,16 @@
       "last_1v1": "2026-12-30"
     },
     {
+      "profile_id": 633255,
+      "tag": "Tempo",
+      "cur_1v1": 2045,
+      "max_1v1": 2177,
+      "cur_tg": 1765,
+      "max_tg": 1843,
+      "last_1v1": "2026-12-31",
+      "last_tg": "2026-12-22"
+    },
+    {
       "profile_id": 12167914,
       "tag": "lorecs",
       "clan": "CL",
@@ -121,21 +131,6 @@
       "max_tg": 1834,
       "last_1v1": "2026-12-28",
       "last_tg": "2026-12-20"
-    },
-    {
-      "profile_id": 633255,
-      "tag": "Tempo",
-      "cur_1v1": 2039,
-      "max_1v1": 2177,
-      "cur_tg": 1765,
-      "max_tg": 1843,
-      "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 531551488,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 6090060,
