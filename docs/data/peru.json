@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-31T23:50:09Z",
+  "updated_at": "2026-12-31T23:55:12Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:16Z",
     "ranks": {
@@ -176,6 +176,17 @@
       "last_1v1": "2026-10-01"
     },
     {
+      "profile_id": 4229962,
+      "tag": "Réyiman",
+      "clan": "LvSP",
+      "cur_1v1": 1885,
+      "max_1v1": 2139,
+      "cur_tg": 1504,
+      "max_tg": 1719,
+      "last_1v1": "2026-12-31",
+      "last_tg": "2026-12-28"
+    },
+    {
       "profile_id": 4234652,
       "tag": "_The_Oldergold",
       "cur_1v1": 1885,
@@ -184,22 +195,6 @@
       "max_tg": 1719,
       "last_1v1": "2026-12-31",
       "last_tg": "2026-12-31"
-    },
-    {
-      "profile_id": 4229962,
-      "tag": "Réyiman",
-      "clan": "LvSP",
-      "cur_1v1": 1870,
-      "max_1v1": 2139,
-      "cur_tg": 1504,
-      "max_tg": 1719,
-      "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 531736203,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2366434,
@@ -224,18 +219,12 @@
       },
       "tag": "VaccumDestroyer",
       "clan": "CTM",
-      "cur_1v1": 1693,
+      "cur_1v1": 1707,
       "max_1v1": 1817,
       "cur_tg": 1566,
       "max_tg": 1630,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-31",
-      "live": {
-        "match": 531737528,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "CTM | VaccumDestroyer"
-      }
+      "last_tg": "2026-12-31"
     }
   ],
   "show_top": 15
