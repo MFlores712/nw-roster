@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-31T21:35:10Z",
+  "updated_at": "2026-12-31T21:40:23Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:16Z",
     "ranks": {
@@ -56,7 +56,12 @@
       "cur_tg": 1797,
       "max_tg": 1945,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-30"
+      "last_tg": "2026-12-30",
+      "live": {
+        "match": 531718243,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 4706179,
@@ -151,7 +156,13 @@
       "cur_tg": 1655,
       "max_tg": 1703,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "live": {
+        "match": 531718243,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "HR RATA PREÑADORA"
+      }
     },
     {
       "profile_id": 4167535,
