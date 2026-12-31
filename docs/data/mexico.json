@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-31T03:35:19Z",
+  "updated_at": "2026-12-31T03:40:14Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -276,17 +276,12 @@
       "profile_id": 4412109,
       "tag": "HGB",
       "clan": "hK",
-      "cur_1v1": 2242,
+      "cur_1v1": 2262,
       "max_1v1": 2365,
       "cur_tg": 1914,
       "max_tg": 2142,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 531545480,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 914665,
@@ -330,13 +325,7 @@
       "cur_tg": 2021,
       "max_tg": 2021,
       "last_1v1": "2026-11-17",
-      "last_tg": "2026-12-28",
-      "live": {
-        "match": 531546370,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "SynfonY17"
-      }
+      "last_tg": "2026-12-28"
     },
     {
       "profile_id": 2850920,
