@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-31T20:55:12Z",
+  "updated_at": "2026-12-31T21:00:17Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:16Z",
     "ranks": {
@@ -74,17 +74,12 @@
       "profile_id": 5984120,
       "tag": "Smithy Weber Jeger Man Jensen",
       "clan": "Ux",
-      "cur_1v1": 2779,
+      "cur_1v1": 2782,
       "max_1v1": 2836,
       "cur_tg": 1838,
       "max_tg": 1885,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 531707994,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 13099159,
@@ -95,7 +90,12 @@
       "cur_tg": 1769,
       "max_tg": 1999,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-31"
+      "last_tg": "2026-12-31",
+      "live": {
+        "match": 531711152,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 9449579,
@@ -248,7 +248,12 @@
       "cur_tg": 1932,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-31"
+      "last_tg": "2026-12-31",
+      "live": {
+        "match": 531711152,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 5803221,
