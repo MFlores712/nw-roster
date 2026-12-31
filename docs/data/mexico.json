@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-31T03:55:23Z",
+  "updated_at": "2026-12-31T04:00:19Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:21Z",
     "ranks": {
@@ -164,15 +164,10 @@
       "clan": "hK",
       "cur_1v1": 2381,
       "max_1v1": 2409,
-      "cur_tg": 1798,
+      "cur_tg": 1779,
       "max_tg": 1974,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-31",
-      "live": {
-        "match": 531547780,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-31"
     },
     {
       "profile_id": 2295504,
@@ -372,6 +367,17 @@
       "last_tg": "2026-11-05"
     },
     {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "MZTK",
+      "cur_1v1": 2083,
+      "max_1v1": 2210,
+      "cur_tg": 1739,
+      "max_tg": 1747,
+      "last_1v1": "2026-12-31",
+      "last_tg": "2026-12-22"
+    },
+    {
       "profile_id": 2291749,
       "tag": "Biner",
       "cur_1v1": 2072,
@@ -380,22 +386,6 @@
       "max_tg": 1727,
       "last_1v1": "2026-12-30",
       "last_tg": "2026-12-29"
-    },
-    {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "MZTK",
-      "cur_1v1": 2069,
-      "max_1v1": 2210,
-      "cur_tg": 1739,
-      "max_tg": 1747,
-      "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 531546500,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1261126,
