@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2027-01-01T02:45:10Z",
+  "updated_at": "2027-01-01T02:50:10Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:16Z",
     "ranks": {
@@ -130,7 +130,13 @@
       "cur_tg": 1871,
       "max_tg": 1871,
       "last_tg": "2026-11-14",
-      "last_1v1": "2026-11-23"
+      "last_1v1": "2026-11-23",
+      "live": {
+        "match": 531759537,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "orquideas"
+      }
     },
     {
       "profile_id": 1062980,
