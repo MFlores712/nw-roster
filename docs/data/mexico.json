@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T20:45:30Z",
+  "updated_at": "2027-01-01T20:50:11Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -184,12 +184,7 @@
       "cur_tg": 1820,
       "max_tg": 2072,
       "last_tg": "2026-12-30",
-      "last_1v1": "2026-12-31",
-      "live": {
-        "match": 531933661,
-        "game": "Unranked",
-        "format": "FFA"
-      }
+      "last_1v1": "2026-12-31"
     },
     {
       "profile_id": 2295504,
@@ -567,22 +562,6 @@
       "last_1v1": "2026-10-16"
     },
     {
-      "profile_id": 13241217,
-      "tag": "BlueUltra",
-      "clan": "Ux",
-      "cur_1v1": 1874,
-      "max_1v1": 1997,
-      "cur_tg": 1702,
-      "max_tg": 1737,
-      "last_1v1": "2027-01-01",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 531936973,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 235877,
       "tag": "AsMelodiant",
       "clan": "VENÓN",
@@ -602,6 +581,22 @@
       "max_tg": 1755,
       "last_1v1": "2027-01-01",
       "last_tg": "2026-12-13"
+    },
+    {
+      "profile_id": 13241217,
+      "tag": "BlueUltra",
+      "clan": "Ux",
+      "cur_1v1": 1860,
+      "max_1v1": 1997,
+      "cur_tg": 1702,
+      "max_tg": 1737,
+      "last_1v1": "2027-01-01",
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 531938743,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 233625,
@@ -645,7 +640,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 531935619,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "[GDL]BetoxAOE"
+      }
     },
     {
       "profile_id": 1708286,
