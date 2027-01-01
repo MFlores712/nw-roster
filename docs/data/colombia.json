@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2027-01-01T02:50:10Z",
+  "updated_at": "2027-01-01T03:20:10Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:16Z",
     "ranks": {
@@ -188,17 +188,12 @@
       "profile_id": 5981761,
       "tag": "Alexander the conqueror",
       "clan": "AiM",
-      "cur_1v1": 1783,
+      "cur_1v1": 1768,
       "max_1v1": 1903,
       "cur_tg": 1457,
       "max_tg": 1630,
       "last_1v1": "2027-01-01",
-      "last_tg": "2026-12-31",
-      "live": {
-        "match": 531759022,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-31"
     },
     {
       "profile_id": 12722189,
