@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T23:20:10Z",
+  "updated_at": "2027-01-01T23:25:09Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -260,7 +260,12 @@
       "cur_tg": 1683,
       "max_tg": 1704,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-31"
+      "last_1v1": "2026-12-31",
+      "live": {
+        "match": 531977308,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 757886,
@@ -490,7 +495,13 @@
       "cur_tg": 1772,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 531977084,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "VL nino"
+      }
     },
     {
       "profile_id": 2986966,
