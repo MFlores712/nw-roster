@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T08:25:12Z",
+  "updated_at": "2027-01-01T09:00:18Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:16Z",
     "ranks": {
@@ -552,6 +552,16 @@
       "last_tg": "2026-12-20"
     },
     {
+      "profile_id": 467847,
+      "tag": "DoN.Vergas",
+      "cur_1v1": 1835,
+      "max_1v1": 2078,
+      "cur_tg": 1695,
+      "max_tg": 1755,
+      "last_1v1": "2027-01-01",
+      "last_tg": "2026-12-13"
+    },
+    {
       "profile_id": 233625,
       "via": {
         "id": 21631461,
@@ -564,21 +574,6 @@
       "max_tg": 1871,
       "last_tg": "2026-09-28",
       "last_1v1": "2026-10-12"
-    },
-    {
-      "profile_id": 467847,
-      "tag": "DoN.Vergas",
-      "cur_1v1": 1824,
-      "max_1v1": 2078,
-      "cur_tg": 1695,
-      "max_tg": 1755,
-      "last_1v1": "2027-01-01",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 531794415,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 324005,
