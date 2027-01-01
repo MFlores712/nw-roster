@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T21:20:10Z",
+  "updated_at": "2027-01-01T21:25:09Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -120,15 +120,10 @@
       "clan": "Ux",
       "cur_1v1": 2529,
       "max_1v1": 2703,
-      "cur_tg": 2165,
+      "cur_tg": 2169,
       "max_tg": 2254,
       "last_1v1": "2027-01-01",
-      "last_tg": "2027-01-01",
-      "live": {
-        "match": 531944094,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2027-01-01"
     },
     {
       "profile_id": 4221810,
@@ -161,20 +156,26 @@
       "cur_tg": 2247,
       "max_tg": 2247,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-31"
+      "last_1v1": "2026-10-31",
+      "live": {
+        "match": 531948450,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "VENÓN | SiNisTeR"
+      }
     },
     {
       "profile_id": 312774,
       "tag": "Keno_",
       "clan": "hK",
-      "cur_1v1": 2397,
+      "cur_1v1": 2380,
       "max_1v1": 2469,
       "cur_tg": 1820,
       "max_tg": 2072,
       "last_tg": "2026-12-30",
-      "last_1v1": "2026-12-31",
+      "last_1v1": "2027-01-01",
       "live": {
-        "match": 531939887,
+        "match": 531949080,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
