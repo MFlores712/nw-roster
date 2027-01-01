@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2027-01-01T23:50:28Z",
+  "updated_at": "2027-01-01T23:55:09Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -215,8 +215,8 @@
       "last_1v1": "2027-01-01",
       "last_tg": "2027-01-01",
       "live": {
-        "match": 531979279,
-        "game": "Team Empire Wars",
+        "match": 531983239,
+        "game": "Team Random Map",
         "format": "2v2"
       }
     },
@@ -241,16 +241,10 @@
       "clan": "CTM",
       "cur_1v1": 1724,
       "max_1v1": 1817,
-      "cur_tg": 1566,
+      "cur_tg": 1579,
       "max_tg": 1630,
       "last_1v1": "2027-01-01",
-      "last_tg": "2026-12-31",
-      "live": {
-        "match": 531982175,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "CTM | VaccumDestroyer"
-      }
+      "last_tg": "2027-01-01"
     }
   ],
   "show_top": 15
