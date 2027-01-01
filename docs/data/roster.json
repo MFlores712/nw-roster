@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2027-01-01T20:15:25Z",
+  "updated_at": "2027-01-01T20:25:08Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -48,7 +48,12 @@
       "cur_tg": 1864,
       "max_tg": 2024,
       "last_1v1": "2027-01-01",
-      "last_tg": "2027-01-01"
+      "last_tg": "2027-01-01",
+      "live": {
+        "match": 531931912,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 3816609,
@@ -98,14 +103,14 @@
       "profile_id": 1359694,
       "tag": "AtilA",
       "country": "Peru",
-      "cur_1v1": 2062,
+      "cur_1v1": 2041,
       "max_1v1": 2151,
       "cur_tg": 1581,
       "max_tg": 1670,
       "last_tg": "2026-12-29",
       "last_1v1": "2027-01-01",
       "live": {
-        "match": 531924494,
+        "match": 531932127,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -114,17 +119,12 @@
       "profile_id": 6501299,
       "tag": "ShutAzarquay",
       "country": "Mexico",
-      "cur_1v1": 1947,
+      "cur_1v1": 1968,
       "max_1v1": 2011,
       "cur_tg": 1733,
       "max_tg": 1750,
       "last_tg": "2026-11-22",
-      "last_1v1": "2027-01-01",
-      "live": {
-        "match": 531924494,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2027-01-01"
     }
   ]
 }

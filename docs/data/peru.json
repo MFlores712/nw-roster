@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2027-01-01T20:05:08Z",
+  "updated_at": "2027-01-01T20:25:08Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -81,22 +81,6 @@
       "last_1v1": "2026-10-27"
     },
     {
-      "profile_id": 1359694,
-      "tag": "AtilA",
-      "clan": "MZTK",
-      "cur_1v1": 2062,
-      "max_1v1": 2151,
-      "cur_tg": 1581,
-      "max_tg": 1670,
-      "last_tg": "2026-12-29",
-      "last_1v1": "2027-01-01",
-      "live": {
-        "match": 531924494,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 633255,
       "tag": "Tempo",
       "cur_1v1": 2045,
@@ -126,6 +110,22 @@
       "max_tg": 1834,
       "last_1v1": "2026-12-28",
       "last_tg": "2026-12-20"
+    },
+    {
+      "profile_id": 1359694,
+      "tag": "AtilA",
+      "clan": "MZTK",
+      "cur_1v1": 2041,
+      "max_1v1": 2151,
+      "cur_tg": 1581,
+      "max_tg": 1670,
+      "last_tg": "2026-12-29",
+      "last_1v1": "2027-01-01",
+      "live": {
+        "match": 531932127,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 6090060,
