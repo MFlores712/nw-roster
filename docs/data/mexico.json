@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T22:20:10Z",
+  "updated_at": "2027-01-01T22:30:11Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -154,6 +154,17 @@
       "last_1v1": "2026-12-30"
     },
     {
+      "profile_id": 312774,
+      "tag": "Keno_",
+      "clan": "hK",
+      "cur_1v1": 2414,
+      "max_1v1": 2469,
+      "cur_tg": 1820,
+      "max_tg": 2072,
+      "last_tg": "2026-12-30",
+      "last_1v1": "2027-01-01"
+    },
+    {
       "profile_id": 2598146,
       "tag": "SiNisTeR",
       "clan": "VENÓN",
@@ -163,22 +174,6 @@
       "max_tg": 2247,
       "last_tg": "2026-12-25",
       "last_1v1": "2026-10-31"
-    },
-    {
-      "profile_id": 312774,
-      "tag": "Keno_",
-      "clan": "hK",
-      "cur_1v1": 2396,
-      "max_1v1": 2469,
-      "cur_tg": 1820,
-      "max_tg": 2072,
-      "last_tg": "2026-12-30",
-      "last_1v1": "2027-01-01",
-      "live": {
-        "match": 531955826,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2295504,
