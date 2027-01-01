@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T23:05:10Z",
+  "updated_at": "2027-01-01T23:15:32Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -123,13 +123,7 @@
       "cur_tg": 2175,
       "max_tg": 2254,
       "last_1v1": "2027-01-01",
-      "last_tg": "2027-01-01",
-      "live": {
-        "match": 531970860,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Winter"
-      }
+      "last_tg": "2027-01-01"
     },
     {
       "profile_id": 4221810,
@@ -173,7 +167,13 @@
       "cur_tg": 2247,
       "max_tg": 2247,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-31"
+      "last_1v1": "2026-10-31",
+      "live": {
+        "match": 531974864,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "VENÓN | SiNisTeR"
+      }
     },
     {
       "profile_id": 2295504,
@@ -239,7 +239,12 @@
       "cur_tg": 1956,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-31"
+      "last_tg": "2026-12-31",
+      "live": {
+        "match": 531970823,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 5803221,
