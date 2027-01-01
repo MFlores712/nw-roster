@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2027-01-01T15:10:10Z",
+  "updated_at": "2027-01-01T15:25:08Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -183,7 +183,12 @@
       "cur_tg": 1573,
       "max_tg": 1719,
       "last_1v1": "2027-01-01",
-      "last_tg": "2027-01-01"
+      "last_tg": "2027-01-01",
+      "live": {
+        "match": 531858693,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2366434,
