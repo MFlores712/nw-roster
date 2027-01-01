@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T20:55:09Z",
+  "updated_at": "2027-01-01T21:00:15Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -101,13 +101,7 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 531938069,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "VENÓN | Mauricio"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 401359,
@@ -126,15 +120,10 @@
       "clan": "Ux",
       "cur_1v1": 2529,
       "max_1v1": 2703,
-      "cur_tg": 2163,
+      "cur_tg": 2165,
       "max_tg": 2254,
       "last_1v1": "2027-01-01",
-      "last_tg": "2027-01-01",
-      "live": {
-        "match": 531936261,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2027-01-01"
     },
     {
       "profile_id": 4221810,
@@ -167,13 +156,7 @@
       "cur_tg": 2247,
       "max_tg": 2247,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-31",
-      "live": {
-        "match": 531938069,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "VENÓN | SiNisTeR"
-      }
+      "last_1v1": "2026-10-31"
     },
     {
       "profile_id": 312774,
@@ -300,15 +283,10 @@
       "clan": "MZTK",
       "cur_1v1": 2246,
       "max_1v1": 2289,
-      "cur_tg": 1872,
+      "cur_tg": 1875,
       "max_tg": 2024,
       "last_1v1": "2027-01-01",
-      "last_tg": "2027-01-01",
-      "live": {
-        "match": 531938069,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2027-01-01"
     },
     {
       "profile_id": 4412109,
@@ -505,7 +483,13 @@
       "cur_tg": 1772,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 531942457,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "manigoldo"
+      }
     },
     {
       "profile_id": 2986966,
@@ -591,12 +575,7 @@
       "cur_tg": 1702,
       "max_tg": 1737,
       "last_1v1": "2027-01-01",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 531941005,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 233625,
