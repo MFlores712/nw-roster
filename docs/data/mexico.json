@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T20:00:14Z",
+  "updated_at": "2027-01-01T20:05:08Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -301,7 +301,7 @@
       "clan": "MZTK",
       "cur_1v1": 2234,
       "max_1v1": 2289,
-      "cur_tg": 1882,
+      "cur_tg": 1864,
       "max_tg": 2024,
       "last_1v1": "2026-12-28",
       "last_tg": "2027-01-01",
@@ -483,7 +483,12 @@
       "cur_tg": 1633,
       "max_tg": 1689,
       "last_1v1": "2027-01-01",
-      "last_tg": "2026-12-30"
+      "last_tg": "2026-12-30",
+      "live": {
+        "match": 531926478,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13192381,
@@ -635,7 +640,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 531926600,
+        "game": "Unranked",
+        "format": "1v1",
+        "account": "[GDL]BetoxAOE"
+      }
     },
     {
       "profile_id": 1708286,
