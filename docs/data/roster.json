@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2027-01-01T00:05:10Z",
+  "updated_at": "2027-01-01T00:22:13Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:16Z",
     "ranks": {
@@ -98,17 +98,12 @@
       "profile_id": 2934597,
       "tag": "Sgt.Pepper",
       "country": "Mexico",
-      "cur_1v1": 2083,
+      "cur_1v1": 2079,
       "max_1v1": 2210,
       "cur_tg": 1739,
       "max_tg": 1747,
-      "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 531738926,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2027-01-01",
+      "last_tg": "2026-12-22"
     },
     {
       "profile_id": 1359694,
