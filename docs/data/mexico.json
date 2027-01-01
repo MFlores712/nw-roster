@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T18:25:09Z",
+  "updated_at": "2027-01-01T18:35:08Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -265,7 +265,12 @@
       "cur_tg": 1958,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2027-01-01"
+      "last_tg": "2027-01-01",
+      "live": {
+        "match": 531902412,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 4412109,
@@ -459,22 +464,6 @@
       "last_1v1": "2026-12-31"
     },
     {
-      "profile_id": 6501299,
-      "tag": "ShutAzarquay",
-      "clan": "MZTK",
-      "cur_1v1": 1979,
-      "max_1v1": 2011,
-      "cur_tg": 1733,
-      "max_tg": 1750,
-      "last_tg": "2026-11-22",
-      "last_1v1": "2027-01-01",
-      "live": {
-        "match": 531895297,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13192381,
       "tag": "niiino",
       "clan": "VL",
@@ -484,6 +473,22 @@
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
       "last_tg": "2026-12-25"
+    },
+    {
+      "profile_id": 6501299,
+      "tag": "ShutAzarquay",
+      "clan": "MZTK",
+      "cur_1v1": 1957,
+      "max_1v1": 2011,
+      "cur_tg": 1733,
+      "max_tg": 1750,
+      "last_tg": "2026-11-22",
+      "last_1v1": "2027-01-01",
+      "live": {
+        "match": 531902829,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2986966,
