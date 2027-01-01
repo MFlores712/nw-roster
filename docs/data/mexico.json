@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T00:05:10Z",
+  "updated_at": "2027-01-01T00:10:10Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:16Z",
     "ranks": {
@@ -120,15 +120,10 @@
       "clan": "Ux",
       "cur_1v1": 2517,
       "max_1v1": 2703,
-      "cur_tg": 2150,
+      "cur_tg": 2152,
       "max_tg": 2254,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-31",
-      "live": {
-        "match": 531738328,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2027-01-01"
     },
     {
       "profile_id": 4221810,
@@ -215,7 +210,12 @@
       "cur_tg": 1828,
       "max_tg": 1959,
       "last_1v1": "2026-12-30",
-      "last_tg": "2026-12-30"
+      "last_tg": "2026-12-30",
+      "live": {
+        "match": 531741299,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 9666666,
@@ -434,7 +434,13 @@
       "cur_tg": 1651,
       "max_tg": 1865,
       "last_tg": "2026-12-31",
-      "last_1v1": "2026-11-25"
+      "last_1v1": "2026-11-25",
+      "live": {
+        "match": 531740992,
+        "game": "Team Random Map",
+        "format": "3v3",
+        "account": "VL Formolin"
+      }
     },
     {
       "profile_id": 2926018,
@@ -489,13 +495,7 @@
       "cur_tg": 1772,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-25",
-      "live": {
-        "match": 531736782,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "VL nino"
-      }
+      "last_tg": "2026-12-25"
     },
     {
       "profile_id": 2986966,
