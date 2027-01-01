@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T22:55:11Z",
+  "updated_at": "2027-01-01T23:05:10Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -318,6 +318,17 @@
       "last_tg": "2026-12-29"
     },
     {
+      "profile_id": 2934597,
+      "tag": "Sgt.Pepper",
+      "clan": "MZTK",
+      "cur_1v1": 2106,
+      "max_1v1": 2210,
+      "cur_tg": 1739,
+      "max_tg": 1747,
+      "last_1v1": "2027-01-01",
+      "last_tg": "2026-12-22"
+    },
+    {
       "profile_id": 9770338,
       "tag": "SynfonY",
       "clan": "CL",
@@ -327,22 +338,6 @@
       "max_tg": 2021,
       "last_1v1": "2026-11-17",
       "last_tg": "2026-12-28"
-    },
-    {
-      "profile_id": 2934597,
-      "tag": "Sgt.Pepper",
-      "clan": "MZTK",
-      "cur_1v1": 2097,
-      "max_1v1": 2210,
-      "cur_tg": 1739,
-      "max_tg": 1747,
-      "last_1v1": "2027-01-01",
-      "last_tg": "2026-12-22",
-      "live": {
-        "match": 531969339,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 2850920,
