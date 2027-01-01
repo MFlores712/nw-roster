@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T23:15:32Z",
+  "updated_at": "2027-01-01T23:20:10Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -123,7 +123,13 @@
       "cur_tg": 2175,
       "max_tg": 2254,
       "last_1v1": "2027-01-01",
-      "last_tg": "2027-01-01"
+      "last_tg": "2027-01-01",
+      "live": {
+        "match": 531976459,
+        "game": "Team Random Map",
+        "format": "2v2",
+        "account": "Winter"
+      }
     },
     {
       "profile_id": 4221810,
