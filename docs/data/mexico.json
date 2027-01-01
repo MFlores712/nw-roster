@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T17:20:25Z",
+  "updated_at": "2027-01-01T17:25:09Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -443,22 +443,6 @@
       "last_tg": "2026-12-27"
     },
     {
-      "profile_id": 6501299,
-      "tag": "ShutAzarquay",
-      "clan": "MZTK",
-      "cur_1v1": 1990,
-      "max_1v1": 2011,
-      "cur_tg": 1733,
-      "max_tg": 1750,
-      "last_tg": "2026-11-22",
-      "last_1v1": "2026-10-24",
-      "live": {
-        "match": 531885374,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4764520,
       "tag": "BooMBastic_",
       "clan": "KH",
@@ -468,6 +452,17 @@
       "max_tg": 1813,
       "last_tg": "2027-01-01",
       "last_1v1": "2026-12-31"
+    },
+    {
+      "profile_id": 6501299,
+      "tag": "ShutAzarquay",
+      "clan": "MZTK",
+      "cur_1v1": 1979,
+      "max_1v1": 2011,
+      "cur_tg": 1733,
+      "max_tg": 1750,
+      "last_tg": "2026-11-22",
+      "last_1v1": "2027-01-01"
     },
     {
       "profile_id": 13192381,
