@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2027-01-01T07:15:30Z",
+  "updated_at": "2027-01-01T07:30:20Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:16Z",
     "ranks": {
@@ -204,14 +204,14 @@
       },
       "tag": "Lelouch",
       "clan": "CTM",
-      "cur_1v1": 1865,
+      "cur_1v1": 1850,
       "max_1v1": 2222,
       "cur_tg": 1691,
       "max_tg": 1871,
       "last_tg": "2026-12-29",
       "last_1v1": "2027-01-01",
       "live": {
-        "match": 531787224,
+        "match": 531788773,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "CTM | Lelouch ELO bajito y zZzZ"
@@ -230,7 +230,12 @@
       "cur_tg": 1566,
       "max_tg": 1630,
       "last_1v1": "2027-01-01",
-      "last_tg": "2026-12-31"
+      "last_tg": "2026-12-31",
+      "live": {
+        "match": 531788361,
+        "game": "Quick Play Team Random Map",
+        "format": "4v4"
+      }
     }
   ],
   "show_top": 15
