@@ -1,6 +1,6 @@
 {
   "name": "new Wave",
-  "updated_at": "2027-01-02T02:25:08Z",
+  "updated_at": "2027-01-02T02:35:10Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -114,17 +114,12 @@
       "profile_id": 6501299,
       "tag": "ShutAzarquay",
       "country": "Mexico",
-      "cur_1v1": 1968,
+      "cur_1v1": 1955,
       "max_1v1": 2011,
       "cur_tg": 1733,
       "max_tg": 1750,
       "last_tg": "2026-11-22",
-      "last_1v1": "2027-01-01",
-      "live": {
-        "match": 532010158,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2027-01-02"
     }
   ]
 }

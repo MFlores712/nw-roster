@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-02T02:25:08Z",
+  "updated_at": "2027-01-02T02:35:10Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -74,17 +74,12 @@
       "profile_id": 5984120,
       "tag": "Smithy Weber Jeger Man Jensen",
       "clan": "Ux",
-      "cur_1v1": 2755,
+      "cur_1v1": 2764,
       "max_1v1": 2836,
       "cur_tg": 1838,
       "max_tg": 1885,
-      "last_1v1": "2027-01-01",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 532007949,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2027-01-02",
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 13099159,
@@ -166,13 +161,7 @@
       "cur_tg": 1820,
       "max_tg": 2072,
       "last_tg": "2026-12-30",
-      "last_1v1": "2027-01-01",
-      "live": {
-        "match": 532011392,
-        "game": "1v1 Random Map",
-        "format": "1v1",
-        "account": "Stevenash_"
-      }
+      "last_1v1": "2027-01-01"
     },
     {
       "profile_id": 2598146,
@@ -263,21 +252,6 @@
       "last_tg": "2026-12-23"
     },
     {
-      "profile_id": 5803221,
-      "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
-      "cur_1v1": 2270,
-      "max_1v1": 2296,
-      "cur_tg": 1683,
-      "max_tg": 1704,
-      "last_tg": "2026-12-24",
-      "last_1v1": "2027-01-02",
-      "live": {
-        "match": 532011392,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13138746,
       "tag": "FraKTal",
       "clan": "hK",
@@ -287,6 +261,16 @@
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
       "last_tg": "2027-01-01"
+    },
+    {
+      "profile_id": 5803221,
+      "tag": "Ben-Ja-MEAN-Netan-BOOMER-Hu",
+      "cur_1v1": 2259,
+      "max_1v1": 2296,
+      "cur_tg": 1683,
+      "max_tg": 1704,
+      "last_tg": "2026-12-24",
+      "last_1v1": "2027-01-02"
     },
     {
       "profile_id": 914665,
@@ -475,22 +459,6 @@
       "last_1v1": "2026-12-31"
     },
     {
-      "profile_id": 6501299,
-      "tag": "ShutAzarquay",
-      "clan": "MZTK",
-      "cur_1v1": 1968,
-      "max_1v1": 2011,
-      "cur_tg": 1733,
-      "max_tg": 1750,
-      "last_tg": "2026-11-22",
-      "last_1v1": "2027-01-01",
-      "live": {
-        "match": 532010158,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13192381,
       "tag": "niiino",
       "clan": "VL",
@@ -499,7 +467,24 @@
       "cur_tg": 1772,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 532014025,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "VL nino"
+      }
+    },
+    {
+      "profile_id": 6501299,
+      "tag": "ShutAzarquay",
+      "clan": "MZTK",
+      "cur_1v1": 1955,
+      "max_1v1": 2011,
+      "cur_tg": 1733,
+      "max_tg": 1750,
+      "last_tg": "2026-11-22",
+      "last_1v1": "2027-01-02"
     },
     {
       "profile_id": 3285258,
