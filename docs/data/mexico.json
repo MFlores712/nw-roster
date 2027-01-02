@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-02T00:20:10Z",
+  "updated_at": "2027-01-02T00:25:11Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -631,7 +631,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 531986445,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "James P. Solivan"
+      }
     },
     {
       "profile_id": 1708286,
