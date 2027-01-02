@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-02T00:30:11Z",
+  "updated_at": "2027-01-02T00:35:10Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -123,13 +123,7 @@
       "cur_tg": 2175,
       "max_tg": 2254,
       "last_1v1": "2027-01-01",
-      "last_tg": "2027-01-01",
-      "live": {
-        "match": 531982540,
-        "game": "Team Random Map",
-        "format": "2v2",
-        "account": "Winter"
-      }
+      "last_tg": "2027-01-01"
     },
     {
       "profile_id": 4221810,
@@ -202,15 +196,10 @@
       "clan": "hK",
       "cur_1v1": 2348,
       "max_1v1": 2409,
-      "cur_tg": 1791,
+      "cur_tg": 1799,
       "max_tg": 1974,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-31",
-      "live": {
-        "match": 531988345,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2027-01-02"
     },
     {
       "profile_id": 310739,
@@ -218,15 +207,10 @@
       "clan": "hK",
       "cur_1v1": 2329,
       "max_1v1": 2484,
-      "cur_tg": 1847,
+      "cur_tg": 1853,
       "max_tg": 1959,
       "last_1v1": "2026-12-30",
-      "last_tg": "2027-01-01",
-      "live": {
-        "match": 531988345,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2027-01-02"
     },
     {
       "profile_id": 9666666,
@@ -249,13 +233,7 @@
       "cur_tg": 1960,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2027-01-01",
-      "live": {
-        "match": 531987847,
-        "game": "Team Random Map",
-        "format": "2v2",
-        "account": "FlagPlayer"
-      }
+      "last_tg": "2027-01-01"
     },
     {
       "profile_id": 757886,
@@ -533,7 +511,12 @@
       "cur_tg": 1633,
       "max_tg": 1689,
       "last_1v1": "2027-01-02",
-      "last_tg": "2026-12-30"
+      "last_tg": "2026-12-30",
+      "live": {
+        "match": 531990700,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3285258,
