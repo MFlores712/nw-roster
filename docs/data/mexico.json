@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-02T00:40:10Z",
+  "updated_at": "2027-01-02T00:45:10Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -483,7 +483,13 @@
       "cur_tg": 1772,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 531992865,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "VL nino"
+      }
     },
     {
       "profile_id": 2986966,
@@ -620,7 +626,7 @@
       "last_tg": "2026-11-03",
       "last_1v1": "2026-11-03",
       "live": {
-        "match": 531986445,
+        "match": 531992134,
         "game": "Unranked",
         "format": "4v4",
         "account": "James P. Solivan"
