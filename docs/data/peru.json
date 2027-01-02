@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2027-01-02T05:55:08Z",
+  "updated_at": "2027-01-02T06:25:09Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -181,21 +181,6 @@
       "last_1v1": "2026-10-01"
     },
     {
-      "profile_id": 4234652,
-      "tag": "_The_Oldergold",
-      "cur_1v1": 1918,
-      "max_1v1": 1995,
-      "cur_tg": 1573,
-      "max_tg": 1719,
-      "last_1v1": "2027-01-02",
-      "last_tg": "2027-01-02",
-      "live": {
-        "match": 532047634,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 2366434,
       "via": {
         "id": 3265324,
@@ -209,6 +194,16 @@
       "max_tg": 1871,
       "last_tg": "2027-01-01",
       "last_1v1": "2027-01-01"
+    },
+    {
+      "profile_id": 4234652,
+      "tag": "_The_Oldergold",
+      "cur_1v1": 1897,
+      "max_1v1": 1995,
+      "cur_tg": 1573,
+      "max_tg": 1719,
+      "last_1v1": "2027-01-02",
+      "last_tg": "2027-01-02"
     },
     {
       "profile_id": 4229962,
