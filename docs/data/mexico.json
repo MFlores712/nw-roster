@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-02T02:05:31Z",
+  "updated_at": "2027-01-02T02:10:10Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -125,15 +125,10 @@
       "clan": "Ux",
       "cur_1v1": 2529,
       "max_1v1": 2703,
-      "cur_tg": 2175,
+      "cur_tg": 2177,
       "max_tg": 2254,
       "last_1v1": "2027-01-01",
-      "last_tg": "2027-01-01",
-      "live": {
-        "match": 532007907,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2027-01-02"
     },
     {
       "profile_id": 4221810,
@@ -256,15 +251,10 @@
       "clan": "VENÓN",
       "cur_1v1": 2300,
       "max_1v1": 2394,
-      "cur_tg": 1945,
+      "cur_tg": 1918,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2027-01-02",
-      "live": {
-        "match": 532003838,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2027-01-02"
     },
     {
       "profile_id": 757886,
