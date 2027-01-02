@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2027-01-02T00:55:08Z",
+  "updated_at": "2027-01-02T01:00:14Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -130,13 +130,18 @@
       "cur_tg": 1655,
       "max_tg": 1703,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 531991147,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Silver1612"
-      }
+      "last_tg": "2026-12-09"
+    },
+    {
+      "profile_id": 1359694,
+      "tag": "AtilA",
+      "clan": "MZTK",
+      "cur_1v1": 2019,
+      "max_1v1": 2151,
+      "cur_tg": 1581,
+      "max_tg": 1670,
+      "last_tg": "2026-12-29",
+      "last_1v1": "2027-01-02"
     },
     {
       "profile_id": 4167535,
@@ -148,22 +153,6 @@
       "max_tg": 1581,
       "last_1v1": "2026-12-28",
       "last_tg": "2026-11-19"
-    },
-    {
-      "profile_id": 1359694,
-      "tag": "AtilA",
-      "clan": "MZTK",
-      "cur_1v1": 2007,
-      "max_1v1": 2151,
-      "cur_tg": 1581,
-      "max_tg": 1670,
-      "last_tg": "2026-12-29",
-      "last_1v1": "2027-01-02",
-      "live": {
-        "match": 531993542,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 3034651,
@@ -240,7 +229,13 @@
       "cur_tg": 1575,
       "max_tg": 1630,
       "last_1v1": "2027-01-01",
-      "last_tg": "2027-01-02"
+      "last_tg": "2027-01-02",
+      "live": {
+        "match": 531995376,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "CTM | VaccumDestroyer"
+      }
     }
   ],
   "show_top": 15
