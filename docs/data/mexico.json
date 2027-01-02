@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-02T06:00:14Z",
+  "updated_at": "2027-01-02T06:05:09Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -101,13 +101,7 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 532047059,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "VENÓN | Mauricio"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 401359,
@@ -173,13 +167,7 @@
       "cur_tg": 2247,
       "max_tg": 2247,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-10-31",
-      "live": {
-        "match": 532047059,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "VENÓN | SiNisTeR"
-      }
+      "last_1v1": "2026-10-31"
     },
     {
       "profile_id": 2295504,
@@ -267,7 +255,12 @@
       "cur_tg": 1922,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2027-01-02"
+      "last_tg": "2027-01-02",
+      "live": {
+        "match": 532049175,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 5803221,
@@ -482,7 +475,7 @@
       "clan": "MZTK",
       "cur_1v1": 1955,
       "max_1v1": 1993,
-      "cur_tg": 1730,
+      "cur_tg": 1741,
       "max_tg": 1858,
       "last_1v1": "2027-01-02",
       "last_tg": "2027-01-02",
