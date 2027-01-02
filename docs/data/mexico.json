@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-02T05:15:09Z",
+  "updated_at": "2027-01-02T05:25:08Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -277,7 +277,12 @@
       "cur_tg": 1914,
       "max_tg": 2010,
       "last_1v1": "2026-11-29",
-      "last_tg": "2027-01-01"
+      "last_tg": "2027-01-01",
+      "live": {
+        "match": 532044253,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 5803221,
@@ -525,6 +530,16 @@
       "last_tg": "2026-12-23"
     },
     {
+      "profile_id": 3254820,
+      "tag": "__Chino",
+      "cur_1v1": 1931,
+      "max_1v1": 2058,
+      "cur_tg": 1633,
+      "max_tg": 1689,
+      "last_1v1": "2027-01-02",
+      "last_tg": "2026-12-30"
+    },
+    {
       "profile_id": 6501299,
       "tag": "ShutAzarquay",
       "clan": "MZTK",
@@ -534,21 +549,6 @@
       "max_tg": 1750,
       "last_tg": "2026-11-22",
       "last_1v1": "2027-01-02"
-    },
-    {
-      "profile_id": 3254820,
-      "tag": "__Chino",
-      "cur_1v1": 1911,
-      "max_1v1": 2058,
-      "cur_tg": 1633,
-      "max_tg": 1689,
-      "last_1v1": "2027-01-02",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 532040324,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 12472496,
@@ -635,7 +635,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 532042989,
+        "game": "Unranked",
+        "format": "3v3",
+        "account": "[GDL]CemenTox"
+      }
     },
     {
       "profile_id": 1708286,
