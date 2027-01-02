@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-02T01:25:09Z",
+  "updated_at": "2027-01-02T01:30:33Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -101,13 +101,7 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 531996481,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "VENÓN | Mauricio"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 401359,
@@ -118,12 +112,7 @@
       "cur_tg": 2010,
       "max_tg": 2190,
       "last_1v1": "2026-12-25",
-      "last_tg": "2027-01-02",
-      "live": {
-        "match": 531996481,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2027-01-02"
     },
     {
       "profile_id": 2920057,
@@ -260,13 +249,7 @@
       "cur_tg": 1960,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2027-01-01",
-      "live": {
-        "match": 531996481,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "FlagPlayer"
-      }
+      "last_tg": "2027-01-01"
     },
     {
       "profile_id": 757886,
@@ -545,7 +528,12 @@
       "cur_tg": 1678,
       "max_tg": 1858,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-31"
+      "last_tg": "2026-12-31",
+      "live": {
+        "match": 532001704,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 3254820,
@@ -647,7 +635,13 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03"
+      "last_1v1": "2026-11-03",
+      "live": {
+        "match": 531999558,
+        "game": "Unranked",
+        "format": "4v4",
+        "account": "James P. Solivan"
+      }
     },
     {
       "profile_id": 1708286,
