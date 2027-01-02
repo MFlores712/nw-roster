@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-02T01:00:14Z",
+  "updated_at": "2027-01-02T01:05:10Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -101,7 +101,13 @@
       "cur_tg": 2180,
       "max_tg": 2180,
       "last_1v1": "2026-11-27",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 531996481,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "VENÓN | Mauricio"
+      }
     },
     {
       "profile_id": 401359,
@@ -112,7 +118,12 @@
       "cur_tg": 2008,
       "max_tg": 2190,
       "last_1v1": "2026-12-25",
-      "last_tg": "2027-01-02"
+      "last_tg": "2027-01-02",
+      "live": {
+        "match": 531996481,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2920057,
@@ -196,15 +207,10 @@
       "clan": "hK",
       "cur_1v1": 2348,
       "max_1v1": 2409,
-      "cur_tg": 1799,
+      "cur_tg": 1807,
       "max_tg": 1974,
       "last_1v1": "2026-12-31",
-      "last_tg": "2027-01-02",
-      "live": {
-        "match": 531992466,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2027-01-02"
     },
     {
       "profile_id": 310739,
@@ -212,15 +218,10 @@
       "clan": "hK",
       "cur_1v1": 2329,
       "max_1v1": 2484,
-      "cur_tg": 1853,
+      "cur_tg": 1860,
       "max_tg": 1959,
       "last_1v1": "2026-12-30",
-      "last_tg": "2027-01-02",
-      "live": {
-        "match": 531992466,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2027-01-02"
     },
     {
       "profile_id": 9666666,
@@ -243,7 +244,13 @@
       "cur_tg": 1960,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2027-01-01"
+      "last_tg": "2027-01-01",
+      "live": {
+        "match": 531996481,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "FlagPlayer"
+      }
     },
     {
       "profile_id": 757886,
