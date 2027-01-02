@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-02T01:45:09Z",
+  "updated_at": "2027-01-02T01:50:10Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -156,7 +156,13 @@
       "cur_tg": 1820,
       "max_tg": 2072,
       "last_tg": "2026-12-30",
-      "last_1v1": "2027-01-01"
+      "last_1v1": "2027-01-01",
+      "live": {
+        "match": 532004896,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "Stevenash_"
+      }
     },
     {
       "profile_id": 2598146,
@@ -634,13 +640,7 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03",
-      "live": {
-        "match": 531999558,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "James P. Solivan"
-      }
+      "last_1v1": "2026-11-03"
     },
     {
       "profile_id": 1708286,
