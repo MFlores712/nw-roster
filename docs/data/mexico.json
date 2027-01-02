@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-02T02:15:10Z",
+  "updated_at": "2027-01-02T02:20:09Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -128,7 +128,12 @@
       "cur_tg": 2177,
       "max_tg": 2254,
       "last_1v1": "2027-01-01",
-      "last_tg": "2027-01-02"
+      "last_tg": "2027-01-02",
+      "live": {
+        "match": 532011316,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4221810,
@@ -163,7 +168,7 @@
       "last_tg": "2026-12-30",
       "last_1v1": "2027-01-01",
       "live": {
-        "match": 532004896,
+        "match": 532011392,
         "game": "1v1 Random Map",
         "format": "1v1",
         "account": "Stevenash_"
@@ -265,7 +270,12 @@
       "cur_tg": 1683,
       "max_tg": 1704,
       "last_tg": "2026-12-24",
-      "last_1v1": "2027-01-02"
+      "last_1v1": "2027-01-02",
+      "live": {
+        "match": 532011392,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13138746,
@@ -630,13 +640,7 @@
       "cur_tg": 1689,
       "max_tg": 1689,
       "last_tg": "2026-11-03",
-      "last_1v1": "2026-11-03",
-      "live": {
-        "match": 532009676,
-        "game": "Unranked",
-        "format": "4v4",
-        "account": "[GDL]CemenTox"
-      }
+      "last_1v1": "2026-11-03"
     },
     {
       "profile_id": 1708286,
