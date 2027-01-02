@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2027-01-01T23:55:09Z",
+  "updated_at": "2027-01-02T00:00:15Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -152,14 +152,14 @@
       "profile_id": 1359694,
       "tag": "AtilA",
       "clan": "MZTK",
-      "cur_1v1": 2009,
+      "cur_1v1": 2017,
       "max_1v1": 2151,
       "cur_tg": 1581,
       "max_tg": 1670,
       "last_tg": "2026-12-29",
       "last_1v1": "2027-01-01",
       "live": {
-        "match": 531981221,
+        "match": 531984910,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -244,7 +244,13 @@
       "cur_tg": 1579,
       "max_tg": 1630,
       "last_1v1": "2027-01-01",
-      "last_tg": "2027-01-01"
+      "last_tg": "2027-01-01",
+      "live": {
+        "match": 531984298,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "CTM | VaccumDestroyer"
+      }
     }
   ],
   "show_top": 15

@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T23:55:09Z",
+  "updated_at": "2027-01-02T00:00:15Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:14Z",
     "ranks": {
@@ -236,15 +236,10 @@
       "clan": "VENÓN",
       "cur_1v1": 2300,
       "max_1v1": 2394,
-      "cur_tg": 1956,
+      "cur_tg": 1960,
       "max_tg": 2099,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-31",
-      "live": {
-        "match": 531981505,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2027-01-01"
     },
     {
       "profile_id": 757886,
@@ -489,7 +484,13 @@
       "cur_tg": 1772,
       "max_tg": 1824,
       "last_1v1": "2026-10-25",
-      "last_tg": "2026-12-25"
+      "last_tg": "2026-12-25",
+      "live": {
+        "match": 531984603,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "VL nino"
+      }
     },
     {
       "profile_id": 2986966,
